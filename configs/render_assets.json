@@ -1,0 +1,72 @@
+[
+  {
+    "path": "presentation/assets/physics_audit.json",
+    "bytes": 10318,
+    "sha256": "50a0743340ff6299a74de0ea5d21f0f34fbfd324158acf9e51aeed1da16251b7",
+    "origin": "training/demo/human_first_v6/native_intro/physics_demo_audit.json",
+    "downloadable": false
+  },
+  {
+    "path": "presentation/assets/outcomes.json",
+    "bytes": 526641,
+    "sha256": "c4d3f176a6b0984a0d4dd36c4cc16f7934336ea94a237718719ba19563d0ca63",
+    "origin": "training/demo/human_first_v5/action_outcome_evidence.json",
+    "downloadable": false
+  },
+  {
+    "path": "presentation/assets/room.jpg",
+    "bytes": 421009,
+    "sha256": "02e39444a89d3f28b662cc14e2c0af8f70d5bfc94a95d3852822090c3da023e6",
+    "origin": "roomscan/frame_00080.jpg",
+    "downloadable": false
+  },
+  {
+    "path": "presentation/assets/pickup.csv",
+    "bytes": 87667,
+    "sha256": "fd950fd972c48f34cf5cbdbc87c994360563c5bdca981a502a55af604138c0b6",
+    "origin": "training/demo/human_first_v3/original_continuous_grab_lift_8to16s.csv",
+    "downloadable": false
+  },
+  {
+    "path": "presentation/assets/semantic/static_rgb.png",
+    "bytes": 2263383,
+    "sha256": "d29507d8e575dc0cba1ec06554b73281aedd8f8ff1ffb0334ef57fa304249829",
+    "origin": "training/demo/human_first_v2/value_model_capture_v2/semantic_pass/static_rgb.png",
+    "downloadable": false
+  },
+  {
+    "path": "presentation/assets/semantic/human_mask.png",
+    "bytes": 4391,
+    "sha256": "de2ec59af2c19ecc34f1052f5bca4621fb5a1f8e095397befbafdc2709b4ba20",
+    "origin": "training/demo/human_first_v2/value_model_capture_v2/semantic_pass/human_mask.png",
+    "downloadable": false
+  },
+  {
+    "path": "presentation/assets/semantic/desk_mask.png",
+    "bytes": 7219,
+    "sha256": "a8a64c332807323f677d92989e8bd9d8ae784785d77b499aa3646977f8c46580",
+    "origin": "training/demo/human_first_v2/value_model_capture_v2/semantic_pass/desk_mask.png",
+    "downloadable": false
+  },
+  {
+    "path": "presentation/assets/semantic/chair_mask.png",
+    "bytes": 6932,
+    "sha256": "539726b9005b8b08d70cb04c3eb17378cd2cbef39dc44fd276163b1b793e6214",
+    "origin": "training/demo/human_first_v2/value_model_capture_v2/semantic_pass/chair_mask.png",
+    "downloadable": false
+  },
+  {
+    "path": "presentation/assets/semantic/bottle_mask.png",
+    "bytes": 3201,
+    "sha256": "468492db67e76417cca4b9a4c60985260ef916b20a727428b5f209ed678ce47c",
+    "origin": "training/demo/human_first_v2/value_model_capture_v2/semantic_pass/bottle_mask.png",
+    "downloadable": false
+  },
+  {
+    "path": "presentation/assets/semantic/wet_hazard_mask.png",
+    "bytes": 4107,
+    "sha256": "c21a8c177a15788a511d60bc3a708f3a0dc59b49fa2761a2fb99d831a025fd84",
+    "origin": "training/demo/human_first_v2/value_model_capture_v2/semantic_pass/wet_hazard_mask.png",
+    "downloadable": false
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "schema": "observed_shoulder_usd_anchor_reach_bound_v1",
+  "method": "Use source49 observed world shoulder_pitch_link origin (shoulder joint child anchor zero), sum norms of USD joint localPos0+localPos1 through shoulderroll,yaw,elbow,wristroll,pitch,yaw,fixedpalm. Triangle inequality gives orientation-independent UPPER bound, ignoring limits and desired palm orientation. No fabricated FK.",
+  "source": "observable_reset_49s robot.link_reference_root13 + original41 robot_sole_frozen.usdc",
+  "root_current_xyz": [
+    1.8106821775,
+    0.1881878078,
+    0.7719902992
+  ],
+  "root_desired_translation_xyz": [
+    1.66,
+    0.22,
+    0.7719902992
+  ],
+  "goals": {
+    "left": [
+      1.35894255,
+      0.12,
+      0.7971959536
+    ],
+    "right": [
+      1.35894255,
+      0.32,
+      0.7971959536
+    ],
+    "clearance_z": 0.8968959536
+  },
+  "left": {
+    "observed_shoulder_xyz": [
+      1.89205074,
+      0.17230435,
+      1.06967723
+    ],
+    "chain_upper_bound_m": 0.452091109,
+    "anchor_segments_m": [
+      0.040438801,
+      0.103388481,
+      0.082050301,
+      0.100516491,
+      0.037999999,
+      0.046,
+      0.041697036
+    ],
+    "current_support_distance_m": 0.600987636,
+    "current_support_excess_m": 0.148896527,
+    "current_clearance_distance_m": 0.562844082,
+    "current_clearance_excess_m": 0.110752973,
+    "desired_root_same_pose_support_distance_m": 0.477044335,
+    "desired_root_same_pose_support_excess_m": 0.024953226,
+    "desired_root_same_pose_clearance_distance_m": 0.427993715
+  },
+  "right": {
+    "observed_shoulder_xyz": [
+      1.71392703,
+      0.26294488,
+      1.05456364
+    ],
+    "chain_upper_bound_m": 0.452091668,
+    "current_support_distance_m": 0.442162182,
+    "current_clearance_distance_m": 0.39259186,
+    "desired_root_same_pose_support_distance_m": 0.32956754,
+    "desired_root_same_pose_clearance_distance_m": 0.259298547
+  },
+  "bounds_interpretation": [
+    "Current left goals both provably unreachable by arm-only motion while shoulder fixed, even with unrestricted joints.",
+    "At desired rootXY and unchanged torso/waist/height/orientation, left supportgoal still outside maximum armchain bound by2.50cm; highclearancegoal no longer excluded but may still fail actual jointlimits/orientation.",
+    "Right lowgoal inside upperbound is only a necessary condition, not proof of attainability or safe contact.",
+    "Torso lean/waist motion or root reorientation can alter shoulder position; desired-root numbers assume only translation and must not be represented as a full controller rollout."
+  ],
+  "conclusion": "Position-first addresses task competition but is not sufficient for bilateral support from this shoulder geometry. Under current fixed desired rootXY, source height/orientation retained, left low supportgoal cannot be reached.",
+  "no_control_or_physics_changes": true,
+  "no_kit_started": true
+}

@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-11-16T12:29:53.183709+00:00",
+  "scope": "Read-only frozen production controller/reward/PPO audit; model70 CPU preterminal trace; live GPU log through iteration84. No source or running process changes.",
+  "findings": [
+    {
+      "priority": 1,
+      "finding": "No observed recovery progress, but PPO is updating and finite",
+      "evidence": "latest saved model80:11010048 samples, RSI bank0, cumulative successes0. Live iteration84:11534336 steps, actorKL0.0097, actor gradient1.23, clipped gradient~1, actorstd0.1068; reward-70.55, episode length125.64(~2.51s). No NaN/nonfinite/fatal/Traceback observed.",
+      "action": "Fix feasibility and phase control before spending another long identical training budget; preserve existing run as control."
+    },
+    {
+      "priority": 1,
+      "finding": "Standing/retraction phases are effectively absent from sampled experience",
+      "evidence": "Standing requires clock>4s and2s uninterrupted balance; earliest success~6s. Prior retract requires clock>5s AND support_seen AND upright base. Model70 falls2.52s; live mean episode~2.5s; RSI bank0.",
+      "action": "After reach feasibility verified, collect physically valid supported/balanced states for RSI or a staged curriculum; keep final cold-start full-strength evaluation distinct."
+    },
+    {
+      "priority": 1,
+      "finding": "Persistent table-seeking conflicts with release-to-stand objective",
+      "evidence": "Before5s, or whenever support_seen false, IK keeps both palms at fixed table targets. Standing requires BOTH palm forces<8N; reach reward and support reward remain active throughout. Retract requires both-palm>12N for>=0.12s at least once; success itself does not require bimanual support. Thus direct standing is possible by success definition but controller keeps seeking table indefinitely without support latch.",
+      "action": "Use measured stability/load-transfer state for a smooth support-to-retract phase; change hand goals and reach/support shaping with phase. Avoid requiring a never-achieved latch to unlock standing control."
+    },
+    {
+      "priority": 1,
+      "finding": "Model70 fails before arm feasibility is established",
+      "evidence": "Preterminal126steps: left hand0N, right peak93.45N; neither simultaneous>12N nor support latch. Left outside-edge raise branch126/126steps; right46/126. Body x1.81->1.72 versus commanded1.58. End pelvis z0.376; fall terminal.",
+      "action": "Coordinate with IK audit: verify both palm goals, edge clearance, arm joint limits and body approach under actual contact before reward tuning."
+    },
+    {
+      "priority": 2,
+      "finding": "Reward permits unilateral support and early release shortcuts",
+      "evidence": "support reward=sum(clamp(force/50,0,1)); reach reward=sum(exp(-8*distance)); no minimum-hand or balanced-support term. release latch(distance>0.15m) earns+2/s forever; model70 release0.24s. Failure-80 dominates ~2.5s of running shaping.",
+      "action": "Add bounded per-hand progress/minimum-hand shaping and contact duration; tie release reward to safe disposal/stable phase if intended. Avoid increasing force rewards that encourage overload."
+    },
+    {
+      "priority": 2,
+      "finding": "Sparse delayed outcome has weak local credit despite healthy optimizer",
+      "evidence": "64step rollouts=1.28s; gamma0.995,lambda0.97 => GAE decay0.96515 per step (~0.56s e-fold); failure~2.5s and success>=6s. Dense support shaping currently dominates local positive signal.",
+      "action": "First supply reachable staged states and phase-specific dense progress; adjust rollout/advantage horizon only after stable contacts and actual standing samples exist."
+    }
+  ],
+  "interpretation": "Not a proof that task is mathematically unlearnable. Evidence shows rare/no prerequisite experience and mismatched persistent support objectives. Cumulative counts inherit resumed history; no independent full-strength success rate inferred.",
+  "source_lines": {
+    "env_compute_targets": "env.py:255-308",
+    "env_measure_success_failure": "env.py:341-365",
+    "env_reward": "env.py:416-430",
+    "ppo_config": "train.py:18-26"
+  }
+}

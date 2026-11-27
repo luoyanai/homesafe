@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "no_Kit": true,
+  "legacy_controller_exact": true,
+  "explicit_candidate_flags": [
+    "humanlike_support_orientation",
+    "smooth_support_release"
+  ],
+  "before_reset_preserved": true,
+  "table_chair_readback_preserved": true
+}

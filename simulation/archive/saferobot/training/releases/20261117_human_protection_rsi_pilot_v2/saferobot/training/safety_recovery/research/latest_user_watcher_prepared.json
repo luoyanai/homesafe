@@ -1,0 +1,25 @@
+{
+  "old_watcher_pid": 479122,
+  "old_status": "waiting_checkpoint",
+  "children_before_stop": [],
+  "old_watcher_exited": true,
+  "training_pid": 478021,
+  "training_signaled": false,
+  "training_alive_after": true,
+  "archive": "/home/ly/saferobot/training/logs/migrations/20261116_safety_teacher_support_recovery_v2/old_waiting_watcher_archive_20261116T133900Z",
+  "new_script": "/home/ly/saferobot/training/safety_recovery/research/watch_v2_user_latest_recovery_20261116T133900Z.py",
+  "new_script_sha256": "dadedbdc7008891d080620b4421117448c741e073720b09137edec5688b1216d",
+  "new_config": "/home/ly/saferobot/training/logs/migrations/20261116_safety_teacher_support_recovery_v2/qualification_user_latest_config_20261116T133900Z.json",
+  "new_config_sha256": "3576735afadf875e6124f241d20ac077f6d546020e7017f3332f1686d72fdc57",
+  "latest_at_start": {
+    "iteration_label": 75,
+    "cumulative_optimizer_updates": 3200,
+    "path": "/home/ly/saferobot/training/logs/safety_recovery/teacher_support_recovery_v2_gpu2048_20261116T132101Z/model_75.pt",
+    "sha256": "3f0134b2fb0b03f8ae692ca1837cbd21757029a884d156136c3e862c3f01cb80"
+  },
+  "check_only": {
+    "config_valid": true,
+    "entries_pinned": 13,
+    "will_start_Kit": false
+  }
+}

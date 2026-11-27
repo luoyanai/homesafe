@@ -1,0 +1,11 @@
+{
+  "checkpoint": "/home/ly/saferobot/training/logs/safety_recovery/parallel_contact_training_20261116/gpu2048/model_10.pt",
+  "finite_tensor_count": 131,
+  "nonfinite_paths": [],
+  "optimizer_updates": 440,
+  "std_min": 0.09923920780420303,
+  "std_max": 0.10239878296852112,
+  "root_cause_confirmed": false,
+  "likely_unobserved_chain": "new rollout state/reward/GAE or PPO likelihood intermediate overflow; saved model10 itself finite",
+  "candidate_guard_aborts_polluted_rollouts": true
+}

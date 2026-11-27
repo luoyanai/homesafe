@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "no_Kit": true,
+  "legacy_controller_exact": true,
+  "only_new_controller_field": "humanlike_support_orientation=True",
+  "source": "actual_trained_eval_v1",
+  "max_steps": 999,
+  "original_before_reset_mechanism_preserved": true,
+  "table_chair_readback_preserved": true
+}

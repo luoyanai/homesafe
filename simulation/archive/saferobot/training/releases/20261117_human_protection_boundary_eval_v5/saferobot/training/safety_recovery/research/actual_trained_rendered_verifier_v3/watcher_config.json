@@ -1,0 +1,25 @@
+{
+  "run": "/home/ly/saferobot/training/logs/safety_recovery/natural_recovery_v3_gpu2048_20261116T152941Z",
+  "training_pid": 494001,
+  "release": "/home/ly/saferobot/training/releases/20261116_safety_natural_recovery_v3",
+  "bundle": "/home/ly/saferobot/training/releases/20261116_safety_natural_recovery_v3/saferobot/training",
+  "manifest_sha256": "45bfe59516ec40f24edd537ab7f36efb4224a2faf43535f16ddbb3239914ea13",
+  "target_iteration": 120,
+  "target_optimizer_updates": 5040,
+  "python_entry": "/home/ly/saferobot/training/releases/20261116_safety_natural_recovery_v3/saferobot/training/run_python.sh",
+  "record_entry": "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/record_checkpoint_low_vram.py",
+  "visual_scene": "/home/ly/saferobot/training/safety_recovery/assets/room_eval_visual.usdc",
+  "visual_audit": "/home/ly/saferobot/training/safety_recovery/assets/room_eval_visual.audit.json",
+  "previous_failed_candidate06_report": "/home/ly/saferobot/training/logs/paper_assets/smooth_candidate06_strict_video_20261116T152529Z/recording/recording_report.json",
+  "pinned_files": {
+    "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/evaluate_checkpoint.py": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+    "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/controller_configuration.py": "c9b86628ba4f611b780e14474013f37ea2677b4f9446ccabc697d16986407b8d",
+    "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/watch_once.py": "9314478627ad18c6f268619f8a96afa7e9e6c808f5c5bfc57c5d73c420765f66",
+    "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/candidate_manifest_verifier.py": "9597f88a14d642116c43ef058d3cda78d71120100add3aa5ff368cf6fa6d7e1d",
+    "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/static_contract.json": "0524a6305b8e71345e74bb09e9cb5ee00f11db5b4ce1204e3d3f86fb69b78117",
+    "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/surface_support_readback.py": "ddca7291fa81827f3f525c88081eaa179fbe61bf9b39426469688d6cc37eaf37",
+    "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/record_checkpoint.py": "9dbda77212ee71241df1b21f68772db4ba4de70d503de2a0c3112401272c37d5",
+    "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/evaluation_visuals.py": "ab7d1f816b8eb45b6565c3a5586e77023d4b48671765779d8da903bc98bb5a9b",
+    "/home/ly/saferobot/training/safety_recovery/research/actual_trained_rendered_verifier_v3/record_checkpoint_low_vram.py": "7612a595d5eec8b9004db02afc38069f3f00dcb2121bba1dca03978dcdef4ac8"
+  }
+}

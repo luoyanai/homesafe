@@ -1,0 +1,36 @@
+{
+  "schema": "safe-rsi.native-source-audit.v1",
+  "source_root": "/home/ly/saferobot",
+  "source_files": 243,
+  "source_bytes": 3222759,
+  "relocation": {
+    "host": "simulation/archive/saferobot",
+    "guest": "/home/ly/saferobot",
+    "method": "bubblewrap mount namespace; byte-identical source",
+    "vendor_symlinks": "Each archived release training/vendor -> ../../../../vendor"
+  },
+  "recorded_isaac_version": "5.1.0-rc.19+release.26219.9c81211b.gl",
+  "native_entries": [
+    "training/demo/human_first_v6/native_intro/capture_v2/capture_intro.py",
+    "scene_variants/seated_delivery_v4_continuous/run_delivery_final41.py",
+    "training/demo/native_hd_v2/run_trial_hd.py"
+  ],
+  "modes": {
+    "intro": "independent native object physics; policy_called=false; no robot/human",
+    "original": "frozen original policy and continuous physical rollout",
+    "baseline": "balance_only ablation; actor not called; observable49 cold reset",
+    "rsi": "12-update selected hybrid policy inference; evaluation RSI false; observable49 cold reset"
+  },
+  "not_trajectory_replay": true,
+  "film_scope": "Rendered from existing native video recordings with explicit editorial interpolation/speed changes; memory thumbnail is illustrative, not literal replay-bank entry.",
+  "selected_checkpoint_sha256": "08b92b35171352848e2fa8e6bbba875237da36b9a16d7ecf6400201f6818cf93",
+  "source_manifest": "simulation/source_manifest.json",
+  "required_assets": "simulation/required_assets.json",
+  "validation": {
+    "source_syntax": "passed",
+    "launcher_print_command": "passed",
+    "native_runtime": "pending complete assets and explicit GPU slot coordination",
+    "namespace_mount": "PASS: historical archive entry present, original workspace AGENTS.md absent, writable output bind probe passed; no Kit started",
+    "input_bundle_sha256": "Initial 264 entries PASS; recheck after vendor download required (teacher currently being restored after git clone)."
+  }
+}

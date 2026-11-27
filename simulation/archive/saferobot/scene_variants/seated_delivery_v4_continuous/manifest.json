@@ -1,0 +1,23 @@
+{
+  "version": "v4_continuous_native",
+  "parent_scene": "/home/ly/saferobot/scene_variants/seated_delivery_v3_reactive",
+  "training_enabled": false,
+  "natural_initialization": true,
+  "phase_resets_allowed": false,
+  "snapshot_initialization": false,
+  "render": "native RGB only, no text, no panel, no debug boundary",
+  "human_turn": "existing finite torque D6 joint targets; physical response required",
+  "scope": "existing grasp/walk actors + analytic placement + explicit physical floor hazard; not retrained policy",
+  "source_sha256": {
+    "placement_controller.py": "19737ffcd9c01a55d162c0550e3140db22209ba60a033ff99bb667d3e7ab1193",
+    "build_reactive_human.py": "1113469c966ce0c4706d530bcfcc1ce3160f201cbe10ffacdeea88e9c5db7394",
+    "launch_native.py": "9d3d1d04a0fe2206d5ea8773d69ccd5762e50dc8f6d5a316401c446729117825",
+    "run_delivery.py": "ecfbc9a67dc5211c9dace8c69e8d33bbca835542f10caf7b3ce6f5b8d072b1a1",
+    "reactive_human.py": "eaeffecba4e7f3356408286876841a22fb7aa3723e3cc9530cbb7feb32159473",
+    "sliding_floor.py": "bb8daac37f40aa5a211f6e0d4fa959869ca3f5248ab585e3528356774602de27",
+    "human_turn.py": "32232c7dba8857bc8d88d488db14ce70fd313e8160d75d3f32906063e9cbd725",
+    "build_scene.py": "3c351c511b1c64c2696cbc0350567732b5bc07643283a42b59365497dd44d438",
+    "reactive_human_sensors.py": "805a7dfa7e21e9babc7f000f6cb1c116d8690ce4ccdb6294313bdaeea18312e7",
+    "audit_continuous.py": "cc5b2f298676a1b32b924b17b4d0fbec251382d242c68a300b2e7b69495b3bf8"
+  }
+}

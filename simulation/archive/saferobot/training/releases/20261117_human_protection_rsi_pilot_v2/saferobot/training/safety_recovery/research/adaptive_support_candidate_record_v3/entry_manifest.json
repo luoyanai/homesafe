@@ -1,0 +1,12 @@
+{
+  "purpose": "Full-horizon hybrid settled-balance handoff candidate; controlled residuals explicitly declared",
+  "files": {
+    "evaluate_checkpoint.py": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+    "controller_configuration.py": "c9b86628ba4f611b780e14474013f37ea2677b4f9446ccabc697d16986407b8d",
+    "candidate_manifest_verifier.py": "9597f88a14d642116c43ef058d3cda78d71120100add3aa5ff368cf6fa6d7e1d",
+    "static_contract.json": "2b10f56a1ef9beecbe8c5e49ae8f46c5444e081227dfbdd8d2698fc6209b89e9",
+    "surface_support_readback.py": "ddca7291fa81827f3f525c88081eaa179fbe61bf9b39426469688d6cc37eaf37",
+    "evaluation_visuals.py": "ab7d1f816b8eb45b6565c3a5586e77023d4b48671765779d8da903bc98bb5a9b",
+    "record_checkpoint_low_vram.py": "19d7b7e35650bfdb67bae7c9a0ade81a5bbd02208a999c04080e9bbf2c66950e"
+  }
+}

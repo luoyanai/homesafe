@@ -1,0 +1,109 @@
+{
+  "schema": "model100_humanlike_native_support_readonly_v1",
+  "source_trace": "training/logs/paper_assets/progress_model100_20261116T143214Z/recording/physical_trace.jsonl",
+  "source_bundle": "20261116_safety_teacher_support_recovery_v2",
+  "visual_frames_inspected_s": [
+    2,
+    6,
+    9
+  ],
+  "method": "Reused independently validatedUSD FK from actualroot/q; checked nativehandforce tablechannels, supporttask telemetry and productionphase source. No videoediting/controlchange/simulation.",
+  "dominant_observed_issue": "Hands approach/contact without orientation control outsideedge, then6D orientation activates abruptly. Subsequentclearance/retraction preserves existingwristorientation, so bent/sideways palms and pronounced armshapechanges remain.",
+  "palm_plane_axis": {
+    "axis": "local\u00b1Y is thinpalmplane normal. Its sign as anatomicalpalmarface is not independentlyidentified fromCADtexture here; unsignedplanealignment is robust.",
+    "original_right_target": "QuaternionWXYZ(0,0,+sqrt(.5),\u2212sqrt(.5)) mapslocal+Y toworld\u2212Z.",
+    "normal_angle_definition": "acos(abs(worldZ dot R*localY));0deg meanspalmplaneparallel_table,90deg edge-on."
+  },
+  "right_actual_contact_samples": [
+    {
+      "t_s": 0.42,
+      "table_up_N": 12.7,
+      "normal_world_local_plusY": [
+        0.092,
+        -0.988,
+        0.122
+      ],
+      "palm_plane_tilt_from_table_deg": 83.0,
+      "outside": true,
+      "rot_weight": 0.0,
+      "elbow_flex_from_real_link_vectors_deg": 94.5
+    },
+    {
+      "t_s": 2.0,
+      "table_up_N": 18.7,
+      "palm_plane_tilt_from_table_deg": 40.5,
+      "rot_weight": 0.3,
+      "elbow_flex_deg": 58.9
+    },
+    {
+      "t_s": 3.44,
+      "table_up_N": 211.7,
+      "palm_plane_tilt_from_table_deg": 41.4,
+      "outside": true,
+      "rot_weight": 0.0,
+      "elbow_flex_deg": 43.2
+    },
+    {
+      "t_s": 6.0,
+      "table_up_N": 0,
+      "palm_plane_tilt_from_table_deg": 75.0,
+      "rot_weight": 0.0,
+      "elbow_flex_deg": 107.1
+    },
+    {
+      "t_s": 9.0,
+      "table_up_N": 0,
+      "palm_plane_tilt_from_table_deg": 70.8,
+      "rot_weight": 0.3,
+      "elbow_flex_deg": 2.0
+    }
+  ],
+  "right_rotweight_switches": [
+    {
+      "t_s": 0.64,
+      "from": 0,
+      "to": 0.3,
+      "table_up_N": 22.1
+    },
+    {
+      "t_s": 2.88,
+      "from": 0.3,
+      "to": 0
+    },
+    {
+      "t_s": 6.42,
+      "from": 0,
+      "to": 0.3
+    },
+    {
+      "t_s": 7.58,
+      "from": 0.3,
+      "to": 0
+    },
+    {
+      "t_s": 8.06,
+      "from": 0,
+      "to": 0.3
+    }
+  ],
+  "other_findings": [
+    "Lefttablecontact absent; leftnormal plane remains70\u201390deg fromtable throughsampledframes. Cannot call observedmotion bimanual palmflat bracing.",
+    "CurrentleftY followsmeasuredshoulder, so oldfixedleftrightYcrossing is no longer supported as maincurrentcause. Do not repeat obsoletecrossedtargetdiagnosis.",
+    "6s liftphase goal holds eachpalmXY andasksZ~.977m whileorientationstep0; observedbotharmsremainhigh.9s supporttargetsreactivate, withrightarmnearstraight. There is no cleanoneway quietwithdrawal throughoutclip.",
+    "Visualshoulder/armoutwardappearance partlycomes from wrist/forearmorientation andchangingelbowflex; no separatequantitative neck/shoulder-shrug claim isestablished."
+  ],
+  "minimal_candidate": {
+    "change": "As rootproposes: retain smallcontinuous orientationtaskoutside(.03far,rampingto.30nearedge) instead of0\u2192.30 jump. ChangeJacobianangularrows andangularerror together using sameweight; preservephysicalPD/legteacher/goal/gates/actor/pulse.",
+    "why": "Firsttablecontact occurs withplane83degtilted andangularweight0. Provides earlierturningtime andlessabrupt6Dactivation.",
+    "boundaries": [
+      "No bodyposes/forces/gainchanges or actionmask.",
+      "Do notrequirefullquaternionattheexpenseofinaccessiblearmgoal; clampweightsandkeeporiginaltargetbounds.",
+      "Evaluate firstcontactpalmnormalangle, tableupwardhold,handpeakforces,personcontact,standingoutcome underidenticalreset/pulse. Reject ifnohuman/standqualityworsens.",
+      "Measuredforcesaggregatethewholehand; needindividualpalm/fingerpairforces toprovewhichsurfaceinitiallytouches."
+    ],
+    "status": "Geometry/source/temporalassociation supports candidate; efficacyandcausality unverified."
+  },
+  "optional_later_not_simultaneous": "Only afterfirstcandidatepassesrecoverygates, consider weaknullspaceelbow/wristrestshaping during existingfreehandnaturalphase. Currenttraceelbow2degat9s andwristnearbound explainunnaturalposture, but combiningthiswithorientationtestwouldobscurecause.",
+  "qualification_context": "Recordedactualmodel100 effect was notqualifiedforbilateraltableload; CPUpreviewnotmatchedGPU2048successrate.",
+  "no_kit_or_process_operations": true
+}

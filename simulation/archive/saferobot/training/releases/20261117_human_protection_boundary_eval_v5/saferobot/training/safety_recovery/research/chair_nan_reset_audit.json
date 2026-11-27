@@ -1,0 +1,87 @@
+{
+  "status": "reset_root_cause_not_yet_proven",
+  "observed_failures": [
+    {
+      "path": "training/logs/safety_recovery/chair_failure_preserved_resume2048_20261116_0/numerical_failure.json",
+      "stage": "physical_pretermination",
+      "fields": [
+        {
+          "name": "chair_root",
+          "env_ids": [
+            907
+          ]
+        },
+        {
+          "name": "chair_q",
+          "env_ids": [
+            907
+          ]
+        },
+        {
+          "name": "chair_qd",
+          "env_ids": [
+            907
+          ]
+        }
+      ],
+      "invalid_env_ids": [
+        907
+      ],
+      "training_aborted": true,
+      "polluted_rollout_reused": false,
+      "nan_to_num_used": false
+    },
+    {
+      "path": "training/logs/safety_recovery/numeric_guard_resume2048_after_video_20261116/numerical_failure.json",
+      "stage": "physical_pretermination",
+      "fields": [
+        {
+          "name": "chair_root",
+          "env_ids": [
+            1580
+          ]
+        }
+      ],
+      "invalid_env_ids": [
+        1580
+      ],
+      "training_aborted": true,
+      "polluted_rollout_reused": false,
+      "nan_to_num_used": false
+    }
+  ],
+  "different_failing_clones": true,
+  "derived_reset_validation": {
+    "max_anchor_error_m": 1.9706358134623495e-07,
+    "max_off_axis_quaternion_vector_norm": 6.608623627089196e-08,
+    "max_relative_omega_off_axis_rad_s": 3.441258565799505e-08
+  },
+  "usd_observed": {
+    "self_collision": false,
+    "solver_iterations": [
+      32,
+      4
+    ],
+    "all10_revolute_limits": "unbounded",
+    "angular_drive_stiffness": 0,
+    "angular_drive_target_velocity": 0,
+    "swivel_damping": 0.0006981316837482154,
+    "axle_damping": 0.0010471974965184927
+  },
+  "conclusions": [
+    "NativeChairResetAdapter orders source joints by actual native names and writes only root/q/qd; no independent articulated-link setters.",
+    "Authored reset geometry has submicron joint anchor consistency; no evidence of broken joint reconstruction.",
+    "Passive stiffness0 means principal-angle wrapping or stale position targets cannot create a position spring torque.",
+    "No public per-articulation contact cache clearing API identified; invalidating whole physics views is not a valid reset repair."
+  ],
+  "required_native_evidence": [
+    "For failing env only: last16pre-substep root/q/qd/all11link poses+velocities, finite/maxabs and exactfirstbad field.",
+    "Per-env reset serial and absolute/control/substep time plus elapsed since reset.",
+    "All10 native drive stiffness/damping/velocitytarget/maxforce before/after reset; ensure actual native matches authored passive USD.",
+    "Immediately after all root/q/qd setters, direct update_articulations_kinematic then read link transforms/velocities vs predicted reconstructed state, all joint anchor residuals.",
+    "Contact actor pair identifiers/points/normals/separation/impulses around reset and first divergence, chair/human floor relative positions."
+  ],
+  "minimal_candidate": "After all actors in a reset batch are written, explicitly update_articulations_kinematic without advancing time, assert finite native link state and anchor consistency before next physics step; not claimed root-cause fix until controlled pre/post-reset contact evidence.",
+  "physical_parameters_modified": false,
+  "Kit_started": false
+}

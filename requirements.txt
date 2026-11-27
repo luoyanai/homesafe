@@ -1,0 +1,4 @@
+# Optional film-composition dependencies only.
+# CPU-only tests and scripts/verify.py use the Python standard library.
+# For Isaac/PPO, follow docs/SETUP_ISAAC.md and scripts/setup_isaac_env.sh.
+-r configs/render_requirements.txt

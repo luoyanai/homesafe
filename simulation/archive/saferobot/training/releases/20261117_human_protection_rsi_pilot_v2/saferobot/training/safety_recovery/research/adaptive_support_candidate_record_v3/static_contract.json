@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "no_Kit": true,
+  "zero_fallback_fixture": 0,
+  "one_fallback_fixture": 1,
+  "two_fallback_fixture": 2,
+  "success_seen_separate_from_final_qualified": true,
+  "complete998steps_required": true,
+  "first_failure_stops": true,
+  "legacy_bimanual_bit_not_gate": true,
+  "hybrid_policy_handoff_explicit": true,
+  "action_intervention": true,
+  "raw_actor_trace_preserved": true
+}

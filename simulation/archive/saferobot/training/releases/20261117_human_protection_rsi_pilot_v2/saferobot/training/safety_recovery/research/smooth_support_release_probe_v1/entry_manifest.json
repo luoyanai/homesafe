@@ -1,0 +1,10 @@
+{
+  "purpose": "Old trained model100 with untrained orientation and smooth-release controls",
+  "files": {
+    "evaluate_checkpoint.py": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+    "controller_configuration.py": "da5a0f9a3a8cbe714136c811097942de49481b03990b6d980c551649f2a6e374",
+    "entry.py": "367001eec2e311b373e130717f33ad137acac7dc4bad3f3c6af7e61a23a66a9c",
+    "surface_support_readback.py": "ddca7291fa81827f3f525c88081eaa179fbe61bf9b39426469688d6cc37eaf37",
+    "cpu_static_contract.json": "5e254c2d709b65d67c3314a2f5298631810bcaa4ba8d4c87c2d811fec3348f3d"
+  }
+}

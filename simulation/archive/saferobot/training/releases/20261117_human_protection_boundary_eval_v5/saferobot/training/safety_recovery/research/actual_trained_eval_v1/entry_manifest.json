@@ -1,0 +1,17 @@
+{
+  "status": "CPU_COMPILE_AND_MOCK_ONLY",
+  "Kit_started": false,
+  "recording_started": false,
+  "training_started": false,
+  "files": {
+    "evaluate_checkpoint.py": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+    "controller_configuration.py": "da5a0f9a3a8cbe714136c811097942de49481b03990b6d980c551649f2a6e374",
+    "entry.py": "945d7e4701050bd3ffc607731fa0b745f0321da06f09ade89343810fd84fb205",
+    "surface_support_readback.py": "ddca7291fa81827f3f525c88081eaa179fbe61bf9b39426469688d6cc37eaf37"
+  },
+  "production_helpers_exact": true,
+  "controller_metadata_exact_roundtrip": true,
+  "zero_arm_cli_absent_in_A": true,
+  "table_chair_vector_force_separation_mock_pass": true,
+  "B_requires_matching_passed_actual_A_report": true
+}

@@ -1,0 +1,21 @@
+{
+  "status": "CPU_COMPILE_ONLY_NOT_RUN",
+  "entry": "/home/ly/saferobot/training/safety_recovery/research/surface_contact_diagnostic_v3.py",
+  "sha256": "289f72aecad4fa4a4c05854ce0f089d89cbc4f87313e55699419596e7271e019",
+  "base": "surface_contact_diagnostic_v2.py remains unchanged",
+  "mode": "gpu_solver_cpu_tensor",
+  "read_only_instrumentation": {
+    "hook": "before original _apply_action, original called exactly once",
+    "expected_samples_for20_control_steps": 80,
+    "extra_step_or_reset": false,
+    "initial_sample": "immediately after sole explicit env.reset, before first action",
+    "properties": "conditional native getters; available/error fields retained, source41 equivalent arrays and SHA"
+  },
+  "outputs": [
+    "physics_substeps.jsonl",
+    "initial_native_FK_properties.json",
+    "physical_trace.jsonl",
+    "diagnostic_report.json"
+  ],
+  "safety": "No optimizer, no mass/drive/geometry changes. Initialization bounce is a simulator/reset-contract failure to investigate, not a learning result."
+}

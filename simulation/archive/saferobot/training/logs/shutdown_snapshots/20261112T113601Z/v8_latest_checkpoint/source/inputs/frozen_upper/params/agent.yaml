@@ -1,0 +1,63 @@
+seed: 42
+device: cuda:0
+num_steps_per_env: 32
+max_iterations: 100
+empirical_normalization: true
+policy:
+  class_name: ActorCritic
+  init_noise_std: 0.08
+  noise_std_type: scalar
+  actor_hidden_dims:
+  - 256
+  - 256
+  - 128
+  critic_hidden_dims:
+  - 256
+  - 256
+  - 128
+  activation: elu
+algorithm:
+  class_name: PPO
+  num_learning_epochs: 5
+  num_mini_batches: 4
+  learning_rate: 0.0003
+  schedule: adaptive
+  gamma: 0.9998
+  lam: 0.95
+  entropy_coef: 0.0003
+  desired_kl: 0.01
+  max_grad_norm: 1.0
+  value_loss_coef: 1.0
+  use_clipped_value_loss: true
+  clip_param: 0.2
+  normalize_advantage_per_mini_batch: false
+  symmetry_cfg: null
+  rnd_cfg: null
+  critic_warmup_steps: 0
+  l2c2_cfg: null
+  reward_normalization_cfg: null
+clip_actions: null
+enable_entropy_coef_annealing: false
+entropy_coef_annealing_start_progress: 0.1
+enable_entropy_coef_annealing_success_rate: 0.8
+entropy_annealing_decay_rate: null
+save_interval: 25
+experiment_name: saferobot_right_pick_robust_reset_v1
+run_name: skills_pick_round02_parallel4096
+logger: tensorboard
+neptune_project: isaaclab
+wandb_project: isaaclab
+resume: true
+load_run: .*
+load_checkpoint: /home/ly/saferobot/training/logs/rsl_rl/saferobot_right_pick_robust_reset_v1/2026-11-12_18-30-56-810822_skills_pick_round01_parallel4096/model_494.pt
+enable_evaluation: false
+start_eval_iter: 1000
+load_optimizer: true
+right_return_horizon:
+  version: right_single_horizon_v2
+  gamma: 0.9998
+  lambda: 0.95
+  control_dt_s: 0.02
+  efold_horizon_s: 99.99
+  parent_gamma: 0.99
+  warm_start: actor_only_fresh_critic_and_optimizer

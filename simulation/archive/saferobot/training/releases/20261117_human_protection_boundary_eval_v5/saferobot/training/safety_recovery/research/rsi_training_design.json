@@ -1,0 +1,157 @@
+{
+  "status": "design_only_not_launched",
+  "training_started": false,
+  "kit_started": false,
+  "original_bundle_modified": false,
+  "scope": "New independent full-body safe recovery policy. Release bottle, use real hand support on safe table/chair surfaces when feasible, avoid person, return to standing. No claim of demonstrated feasibility or injury prevention.",
+  "model_preference": "Sol for routine implementation; no model or training process started by this design",
+  "canonical_reference": {
+    "run": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture",
+    "seed": 191,
+    "start_time_s": 49.0,
+    "start_status": "provisional per current instruction; do not mix 47s until clarified",
+    "alternative_47s": "pending clarification",
+    "trace_timing": "post_physics_continuous_no_automatic_reset",
+    "joint_count": 43,
+    "reference_is_full_checkpoint": false,
+    "prefix_policy_sha256": "ef0cbd324cc11d0fcdff3d571354e11256b052756a6f99198be282ca66a409b5",
+    "physics_dt_s": 0.005,
+    "control_dt_s": 0.02
+  },
+  "local_api_evidence": [
+    {
+      "path": "training/vendor/IsaacLab/source/isaaclab/isaaclab/envs/direct_rl_env.py",
+      "lines": [
+        345,
+        410,
+        607,
+        634,
+        647,
+        659,
+        668,
+        689,
+        698
+      ],
+      "finding": "DirectRLEnv supports subclass scene/action/observation/reward/done/reset hooks. Per-substep _apply_action precedes write_data_to_sim; automatic training resets happen before returned observations."
+    },
+    {
+      "path": "training/vendor/IsaacLab/source/isaaclab_rl/isaaclab_rl/rsl_rl/vecenv_wrapper.py",
+      "finding": "Accepts DirectRLEnv; infers action count from single_action_space when no action_manager; constructor resets environment; TensorDict observation API."
+    },
+    {
+      "path": "training/vendor/IsaacLab/scripts/reinforcement_learning/rsl_rl/train.py",
+      "finding": "Requires installed rsl-rl-lib >=3.0.1; OnPolicyRunner and RslRlVecEnvWrapper after AppLauncher. Verify actual runtime package versions and avoid mixing external IsaacLab versions."
+    }
+  ],
+  "minimal_new_layout": [
+    "training/safety_recovery/env.py",
+    "training/safety_recovery/env_cfg.py",
+    "training/safety_recovery/agents/rsl_rl_ppo_cfg.py",
+    "training/safety_recovery/train.py",
+    "training/safety_recovery/evaluate.py",
+    "training/safety_recovery/rsi/manifest.json",
+    "training/safety_recovery/research/rsi_training_design.json"
+  ],
+  "action_contract": {
+    "dimension": 43,
+    "source": "Exact canonical articulation.joint_names order, assert all names unique and all 43 mapped",
+    "coverage": [
+      "12 leg joints",
+      "3 waist joints",
+      "14 arm joints",
+      "14 hand joints"
+    ],
+    "semantics": "Bounded joint position targets with original joint stiffness/damping/effort limits and original mechanical joint limits; scale by joint group, rate-limit targets. All groups policy controlled, no frozen hand/arm DLS overriding policy.",
+    "handover": "At49s latch original targets and blend to bounded policy targets over finite interval; evaluate separately whether blend affects first hazard. No root force, pose overwrite, grasp weld or bottle deletion.",
+    "release": "Learned hand opening using existing hand motors; retain physical bottle contacts and gravity. Opening is not teleporting or force detachment."
+  },
+  "observation_contract": {
+    "actor": [
+      "gravity projection",
+      "root linear/angular velocity in body frame",
+      "all43 q and qd normalized by limits",
+      "previous43 actions",
+      "hand and foot poses/velocities relative to pelvis",
+      "table/chair support surface relative geometry",
+      "person relative body geometry/velocity",
+      "bottle relative pose/velocity and measured grasp/contact",
+      "foot/palm contact and slip estimates",
+      "elapsed recovery time and floor pulse phase"
+    ],
+    "critic": "Actor plus privileged native contact impulses, person body states, support geometry and environment parameters. Do not leak future trajectories or reward labels to actor.",
+    "support": "Contact must be load bearing on designated table/chair geometry; do not reward proximity alone. Chair can move on unchanged casters; support selection must consider stability and person clearance."
+  },
+  "rsi_contract": {
+    "reset_only_state_writes": true,
+    "rollout_state_writes": false,
+    "required_native_state": [
+      "robot root pose+twist and43joint q/qd",
+      "both bottle pose+twist",
+      "all dynamic human body pose+twist",
+      "chair and all caster/fork pose+twist or articulation q/qd as represented",
+      "simulation/controller clocks and floor pulse state",
+      "human_turn activation/freeze/targets",
+      "motor position+velocity targets",
+      "contact modification/numerical settings manifest",
+      "RNG state; recurrent hidden state only if used"
+    ],
+    "trace_gap": "41 trace includes robot43 q/qd and body states, bottle roots, human body/seat/caster samples and controller reports, but does not prove full resettable native constraint/contact/drive state or physics warm-start caches. Never claim bitwise exact restoration from JSON alone.",
+    "shortest_reliable_seed": "First reproduce original41 prefix once and capture complete supported state and controller state at49.00s. Keep no-reset evaluation continuation as canonical baseline; compare restored state continuation against it before bulk RSI.",
+    "validation": "Assert native readback q/qd/root and all dynamic actor state match saved state, same time phase/drive targets; run short no-action-change continuation and quantify divergence/contact deltas. Reject interpenetrating or inconsistent states; no hidden settling that silently changes canonical start.",
+    "initial_bank": "Canonical49s only, then small reset-time perturbations validated for contact consistency; expand with accepted on-policy states. Keep47s separate until resolved."
+  },
+  "reward_and_constraints": {
+    "priority": [
+      "avoid human contact and bottle strike trajectory",
+      "controlled bottle release with hands clear",
+      "establish safe real palm support without excessive force/slip",
+      "stabilize COM/base and recover upright standing",
+      "reduce effort/action slew and joint limit violations"
+    ],
+    "terms": [
+      "person normal impulse peak and integral penalty with body-part labels",
+      "bottle-person contact penalty",
+      "palm support normal force within bounded range plus low tangential slip",
+      "upright/root-height progress gated by human-clearance and stable support",
+      "standing success requires sustained upright pose, reasonable height, low base velocities and stable foot contacts for >=2s",
+      "terminal penalty for head/torso floor contact, unsafe person contact threshold, invalid state, persistent failure"
+    ],
+    "caveat": "Force thresholds are engineering evaluation thresholds to document and calibrate, not validated human injury limits. No reward for merely staying at reset pose; do not terminate on first ordinary balance loss before recoverable behavior can learn."
+  },
+  "self_iteration": {
+    "algorithm": "New PPO via local OnPolicyRunner, not fine-tuning original delivery bundle",
+    "stages": [
+      "Validate action mapping/reset and sensors without optimizer",
+      "Learn controlled release+safe support from nearby validated49s states",
+      "Train balance recovery and stand while release/support remain in reward",
+      "Expand RSI bank with successful and recoverable rollout states; cap sampling so canonical49s remains represented",
+      "Evaluate locked canonical49s+held-out disturbances/seeds; only promote if safety metrics and standing success improve"
+    ],
+    "acceptance": "Pre-register held-out seeds and metrics. Compare to unmodified41 continuation and prior candidate. Save failed trials and never select only attractive video. Avoid repeated reward edits against held-out tests.",
+    "minimum_metrics": [
+      "person contact peak/impulse by body",
+      "bottle-person collision",
+      "bottle release time and clearance",
+      "real palm support impulse/slip",
+      "standing sustained success rate",
+      "falls/head-ground contacts",
+      "full43 action saturation and joint-limit events",
+      "prefix continuity and resets count"
+    ],
+    "evaluation": "One continuous physical run, no reset after49s until success/failure/horizon, no training optimizer, original41 canonical scene/human/caster/floor settings retained."
+  },
+  "blockers_before_training": [
+    "Resolve49s versus47s instruction;49s remains current provisional basis",
+    "Obtain complete validated RSI capture; current41 JSON alone insufficient for exact checkpoint claim",
+    "Verify local runtime IsaacLab/RSL-RL version compatibility and CUDA/PhysX supported scene features",
+    "Verify43 joint order and actual finger DOF count from native articulation",
+    "Establish safe reachable table/chair palm support surfaces and person-clearance sensor mapping",
+    "Confirm new controller owns every43 target without legacy DLS/fallen guard overrides"
+  ],
+  "not_proven": [
+    "This design has not been instantiated or trained",
+    "Recovery from this state may be dynamically infeasible under unchanged motor limits and scene geometry",
+    "Dynamic-human/caster replication and isolated batched contacts require native testing",
+    "No claimed safety guarantee or learned success"
+  ]
+}

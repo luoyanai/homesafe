@@ -1,0 +1,61 @@
+{
+  "schema": "bimanual_support_geometry_audit_v1",
+  "scope": "read-only currentenv, frozen eval_model10, native visible video trace, USD joint limits; no Kit/control edits",
+  "prior_geometry": {
+    "table_edge_x": 1.41394255,
+    "palm_target_x": 1.35894255,
+    "palm_target_y_LR": [
+      0.12,
+      0.32
+    ],
+    "contact_goal_z": 0.7971959536,
+    "outside_gate": "if palm.x>edge-.012, goal.z=tabletop+.12=.8968959536",
+    "retract_gate": "clock>5s AND support_seen AND upright; cannot explain failure2.58s",
+    "IK": "6D position+fixed quaternion with orientation rows and error weighted.30; dampedLS.06, armdelta\u00b1.06rad/tick, actor residual added afterprior, target slew3rad/s"
+  },
+  "video_geometry_evidence": {
+    "initial_left_right_xy_error_m": [
+      0.64692282,
+      0.1927652
+    ],
+    "at2s_left_right_xy_error_m": [
+      0.52001258,
+      0.09084219
+    ],
+    "left_palm_min_x_before_fall": 1.85109508,
+    "left_never_crossed_edge": true,
+    "left_wrist_pitch_at2s_rad": 1.58420753,
+    "USD_left_wrist_pitch_upper_limit_rad": 1.61442956,
+    "left_prior_mechanism": "Distant leftpalm remains outside table; clearance gate never transitions to support height. Arm spends substantial motion on fixed wrist orientation while palm remains~.5m short. Saturated wrist is measured; exact IK tradeoff causality requires proposed singlefactor test."
+  },
+  "contact_evidence": {
+    "evaluation_episode_env_pairs": 20,
+    "left_positive_support_records": 0,
+    "eval_right_peak_N": 9706.69433594,
+    "eval_peak_episode": 1,
+    "eval_peak_env": 1,
+    "eval_peak_elapsed_s": 2.55999827,
+    "eval_peak_root_z_m": 0.35603234,
+    "eval_peak_torso_up": 0.8163113,
+    "visible_video_right_peak_N": 143.14506531,
+    "visible_video_peak_elapsed_s": 2.55999827,
+    "visible_video_first_failure_s": 2.57999825,
+    "metric_definition": "sum positive worldZ pairforce over all hand collider rigidbodies against Table1/Top/Collider PLUS Chair1; not isolated palm-normal or table-only force",
+    "direction_limit": "trace saves summed positiveZ only, no pair force vectors or palm quaternions. Cannot independently identify palm face direction or distinguish table/chair origin of9706N."
+  },
+  "fall_interpretation": "At1\u20132s the moving contact surface transports loaded feet while left arm remains far from table. Right support is intermittent. At2.58s video root is.350m high and torso_up.524; support geometry has not established bilateral loadbearing. High9706N in separate eval episode coincides with falling, so evidence does not prove right-hand prior initiated the fall.",
+  "one_bounded_test": {
+    "change": "While palm remains outside edge-.012, solve translation-only IK: zero angular rows and angular residual; restore original full6D orientation solve only once palm is inside. Do not merely zero rot_error while retaining angular rows, which would still constrain rotation.",
+    "why": "Removes measured wrist-orientation near-limit competition during the long left-arm approach, while preserving current edge-clearance position target and post-entry orientation.",
+    "keep_identical": [
+      "surface schedule SHA60eaf67dea4d92f3e75544a0876ff3a93654262ad56e75ca08ee21ef5c7378e5",
+      "surface direction/amplitude/timing",
+      "physical geometry/mass/gains/limits",
+      "actorcheckpoint/reset/seed",
+      "right/left support target coordinates"
+    ],
+    "acceptance": "Prior to rising pulse, actual left palm crosses table edge and produces table-filtered positiveZ contact without new impulsive impact; leftwrist avoids upperlimit. Compare sameinitialization and report failure if not achieved.",
+    "status": "proposed test only; no implemented or native-validated fix"
+  },
+  "no_kit_started": true
+}

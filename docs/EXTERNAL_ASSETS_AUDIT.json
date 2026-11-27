@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "audited_at": "2026-11-18",
+  "scope": "V6 film chain, CPU/filesystem only; no Kit, no training",
+  "download_manifest": "manifests/downloads.json",
+  "public_dependencies": [
+    {
+      "group": "vendors",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE",
+      "url": "https://github.com/nvidia-isaac/WBC-AGILE.git",
+      "commit": "ad4ff6ee6b38da207592b3e71dcee4c118049f6d",
+      "license": "Apache-2.0 except agile/algorithms/rsl_rl BSD-3-Clause"
+    },
+    {
+      "group": "vendors",
+      "path": "simulation/archive/saferobot/training/vendor/IsaacLab",
+      "url": "https://github.com/isaac-sim/IsaacLab.git",
+      "commit": "37ddf626871758333d6ed89cf64ad702aef127d0",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "download_file_count": 40,
+  "sources": [
+    "scene_variants/seated_delivery_v4_continuous/lighting_assets/provenance.json",
+    "scene_variants/seated_delivery_v4_continuous/visual_room_assets/provenance.json",
+    "scene_variants/seated_delivery_v2_realistic/source/asset_provenance.json",
+    "training/vendor/WBC-AGILE/downloads/g1_download_manifest.json"
+  ],
+  "custom_assets": [
+    {
+      "path": "training/safety_recovery/assets/room_eval_visual.usdc",
+      "bytes": 3508395,
+      "sha256": "94b887bfd4babe42bfa6a7863e69f34e270c116857a77a9a48f0663a8d5ca3c4",
+      "public_release": "withhold_pending_rights_review",
+      "reason": "Visual USD includes third-party NVIDIA character geometry; collision USD is locally authored derivative scene. Original room scan/photograph rights and project license require owner confirmation."
+    },
+    {
+      "path": "training/safety_recovery/assets/room_training_collision.usdc",
+      "bytes": 50533,
+      "sha256": "1272ad879b00838e1598b9db391b1ce087ee675858ed2db272bef73a1e3c8a6d",
+      "public_release": "withhold_pending_rights_review",
+      "reason": "Visual USD includes third-party NVIDIA character geometry; collision USD is locally authored derivative scene. Original room scan/photograph rights and project license require owner confirmation."
+    },
+    {
+      "path": "completed_scene/layouts/20261112_aisle_plus45_v1/textures/oak.png",
+      "bytes": 218875,
+      "sha256": "0d9b4f4748fe2b48c0d6f2629f95a4b946c1e93ac448cde30375a96f1793c3e5",
+      "public_release": "withhold_pending_rights_review",
+      "reason": "Visual USD includes third-party NVIDIA character geometry; collision USD is locally authored derivative scene. Original room scan/photograph rights and project license require owner confirmation."
+    }
+  ],
+  "local_bundle_policy": "Keep custom scene/room scan/photo-derived textures and trained project checkpoints in a separately shared local bundle. Never auto-upload.",
+  "rights_unknown": [
+    "Room scan source roomscan/room.usdz, 94 source camera frames, photograph-derived oak/window textures: owner consent and redistribution permission not evidenced.",
+    "Flattened visual scene contains NVIDIA F_Business_02 skin/skeleton; do not apply repository code license to it. Rebuild from user-downloaded assets or privately share only when terms permit.",
+    "Locally trained checkpoints require owner release/license decision; no public download URL currently exists."
+  ],
+  "requires_user_provision": [
+    "Custom room scene and photo texture bundle; user must confirm ownership and permitted sharing.",
+    "Project trained checkpoint bundle: no upstream URL; preserve exact recorded SHA256.",
+    "Isaac Sim 5.1 installation and SDK-bundled OmniGlass.mdl/OmniGlass_Opacity.mdl/OmniPBRBase.mdl: obtain through licensed installation, not this repository."
+  ],
+  "not_needed": [
+    "MotionBricks 734253102-byte ONNX model is disabled/not part of V6 baseline/RSI dependency chain; exclude."
+  ],
+  "verification": {
+    "local_sha256": "Manifest file checksums come from saved provenance; teacher checksum computed from installed bytes.",
+    "network": "All listed download endpoints HEAD-probed 2026-11-18; pinned upstream license files GET 200; Poly Haven CC0 page browser verified.",
+    "upstream_mutability": "Isaac 5.1 and Poly Haven URLs are versioned/named but not immutable; SHA256 is mandatory.",
+    "http_head": [
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/g1.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_base.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_physics.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_physics_simplified.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_robot.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_sensor.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_left_hand_inspire_left_physics.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_left_hand_three_finger_hand_physics_left.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_right_hand_inspire_right_physics.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_right_hand_three_finger_hand_physics_right.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_hand.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_hand.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_left_hand.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_right_hand.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_base.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_physics.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_robot.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_base.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_physics.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_robot.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_base_left.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_base_right.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_physics_left.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_physics_right.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_left_hand_robot.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_right_hand_robot.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Characters/F_Business_02/F_Business_02.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Characters/F_Business_02/textures/female_adult_business_02_ORM.png",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Characters/F_Business_02/textures/female_adult_business_02_Normal.png",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Characters/F_Business_02/textures/female_adult_business_02_BaseColor.png",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Animations/type_keyboard.skelanim.usd",
+        "status": 200
+      },
+      {
+        "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Animations/Sit.skelanim.usd",
+        "status": 200
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_diff_1k.jpg",
+        "status": 200
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_rough_1k.jpg",
+        "status": 200
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_nor_gl_1k.jpg",
+        "status": 200
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_diff_1k.jpg",
+        "status": 200
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_rough_1k.jpg",
+        "status": 200
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_nor_gl_1k.jpg",
+        "status": 200
+      },
+      {
+        "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/urban_courtyard_02_2k.hdr",
+        "status": 200
+      },
+      {
+        "url": "https://media.githubusercontent.com/media/nvidia-isaac/WBC-AGILE/ad4ff6ee6b38da207592b3e71dcee4c118049f6d/agile/data/policy/velocity_height_g1/unitree_g1_velocity_height_teacher.pt",
+        "status": 200
+      }
+    ],
+    "local_manifest_hash_failures": []
+  },
+  "runtime": {
+    "isaac_sim": "5.1 (licensed binary install; not redistributed)",
+    "isaac_lab": "v2.3.2",
+    "wbc_agile": "v1.2",
+    "rsl_rl": "WBC-bundled rsl-rl-lib 2.3.3; do not substitute unrelated PyPI build",
+    "install_reference": "https://github.com/nvidia-isaac/WBC-AGILE/blob/ad4ff6ee6b38da207592b3e71dcee4c118049f6d/docs/source/getting-started.md",
+    "install_commands": [
+      "IsaacLab: ln -s /path/to/isaac-sim _isaac_sim",
+      "IsaacLab: ./isaaclab.sh --conda agile_env",
+      "conda activate agile_env",
+      "IsaacLab: ./isaaclab.sh --install",
+      "WBC-AGILE: export ISAACLAB_PATH=/path/to/IsaacLab",
+      "WBC-AGILE: ./scripts/setup/install_deps_local.sh",
+      "WBC-AGILE: python scripts/verify_rsl_rl.py"
+    ],
+    "note": "These are upstream installation commands, not executed by this audit; installed package exact lock must be captured separately."
+  },
+  "custom_directory_sizes_bytes": {
+    "completed_scene/layouts/20261112_aisle_plus45_v1/textures": 4794506,
+    "scene_variants/seated_delivery_v4_continuous/visual_assets": 3993086,
+    "scene_variants/seated_delivery_v4_continuous/visual_room_assets": 7709636,
+    "scene_variants/seated_delivery_v4_continuous/restore_table_assets": 79074
+  }
+}

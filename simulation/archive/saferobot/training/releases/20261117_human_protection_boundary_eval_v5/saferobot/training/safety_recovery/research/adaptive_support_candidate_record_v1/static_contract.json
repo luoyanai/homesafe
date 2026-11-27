@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "no_Kit": true,
+  "five_ticks_rejected": true,
+  "six_ticks_pass": true,
+  "same_hand_continuous_required": true,
+  "dual_support_separate": true,
+  "only_override": "adaptive_support_recovery=True",
+  "old_schema_exact_roundtrip": true,
+  "max_steps": 998,
+  "first_failure_stops": true,
+  "final_even_frame_natural_stand2s_zerohuman": true
+}

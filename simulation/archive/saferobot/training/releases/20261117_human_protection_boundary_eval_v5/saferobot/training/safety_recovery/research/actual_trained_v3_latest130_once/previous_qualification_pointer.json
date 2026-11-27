@@ -1,0 +1,21 @@
+{
+  "status": "needs_targeted_diagnosis",
+  "training_run": "/home/ly/saferobot/training/logs/safety_recovery/natural_recovery_v3_gpu2048_20261116T152941Z",
+  "training_pid": 494001,
+  "watcher_pid": 494520,
+  "target_iteration": 120,
+  "target_optimizer_updates": 5040,
+  "max_rendered_verifications": 1,
+  "no_candidate_overrides": true,
+  "verification_is_recording": true,
+  "previous_failed_candidate06_report": "/home/ly/saferobot/training/logs/paper_assets/smooth_candidate06_strict_video_20261116T152529Z/recording/recording_report.json",
+  "started_utc": "2026-11-16T15:31:15.442223+00:00",
+  "updated_utc": "2026-11-16T16:10:48.584504+00:00",
+  "checkpoint": "/home/ly/saferobot/training/logs/safety_recovery/natural_recovery_v3_gpu2048_20261116T152941Z/model_120.pt",
+  "checkpoint_sha256": "033618298fdf6cd5e7db94f4b6bbf37e344a00a1734da4de0a44b4b97bc35ad3",
+  "cpu_child_group": null,
+  "output": "/home/ly/saferobot/training/logs/paper_assets/natural_v3_trained120_20261116T160947Z",
+  "private_recording_report": "/home/ly/saferobot/training/logs/paper_assets/natural_v3_trained120_20261116T160947Z/recording_report.json",
+  "video_approved": false,
+  "no_automatic_retry": true
+}

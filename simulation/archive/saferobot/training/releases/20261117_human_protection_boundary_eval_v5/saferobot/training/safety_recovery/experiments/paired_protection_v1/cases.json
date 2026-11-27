@@ -1,0 +1,42 @@
+{
+  "schema": "saferobot.paired_protection_cases.v1",
+  "initialization": "observable49",
+  "rsi_at_evaluation": false,
+  "duration_s": 8.0,
+  "disturbance": "native fixed_difficulty multiplies pinned source49 schedule; direction/timing/waveform unchanged",
+  "intervention_delay_s": null,
+  "delay_status": "unsupported by native interface; no synthetic waveform shift",
+  "actual_training_strengths": [
+    1.0
+  ],
+  "test_cases": [
+    {
+      "id": "test_strength070",
+      "split": "test",
+      "fixed_difficulty": 0.7,
+      "seed": 191,
+      "training_relation": "untrained_lower_intensity"
+    },
+    {
+      "id": "test_strength085",
+      "split": "test",
+      "fixed_difficulty": 0.85,
+      "seed": 191,
+      "training_relation": "untrained_lower_intensity"
+    },
+    {
+      "id": "test_strength100",
+      "split": "test",
+      "fixed_difficulty": 1.0,
+      "seed": 191,
+      "training_relation": "in_training_intensity"
+    }
+  ],
+  "comparison_labels": [
+    "zero_reflex",
+    "actor130_hybrid_unretrained",
+    "stand_hold_no_rsi_trained",
+    "stand_hold_rsi_trained"
+  ],
+  "scope": "One source49 observable cold reset, one-dimensional lower-intensity coverage pilot. Actual v2 training fixed intensity1.0; test1.0 overlaps training intensity and is not held out. .70/.85 are untrained lower intensities. Not a population robustness rate or a broad held-out sweep."
+}

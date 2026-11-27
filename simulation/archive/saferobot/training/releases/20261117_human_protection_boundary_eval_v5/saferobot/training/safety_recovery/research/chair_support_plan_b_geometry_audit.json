@@ -1,0 +1,193 @@
+{
+  "schema": "chair_support_plan_b_geometry_v1",
+  "mass_main_kg": 10.25,
+  "chair_is_free_articulation": "fivepassivecasters; do not treat asfixedanchor",
+  "cases": [
+    {
+      "label": "source49",
+      "left_shoulder_world_m": [
+        1.8920507389149164,
+        0.1723043892650757,
+        1.069677237445555
+      ],
+      "pad_candidates": [
+        {
+          "name": "ArmPad0",
+          "measured_collider_world_aabb_m": [
+            [
+              1.3968231973263427,
+              -0.3346921914336428,
+              0.6689995399623696
+            ],
+            [
+              1.858869183387853,
+              -0.2686778071144989,
+              0.7039998722804264
+            ]
+          ],
+          "palm_target_height_m": 0.7242998722804264,
+          "shoulder_to_entire_pad_min_distance_m": 0.5611165988627995,
+          "left_chain_upperbound_m": 0.452091109,
+          "nearest_sample_point_m": [
+            1.848869183387853,
+            -0.2736778071144989,
+            0.7242998722804264
+          ],
+          "constrained_position_IK_best_error_m": 0.14044143111785848,
+          "best_position_IK_q_rad": [
+            -0.7499238829300348,
+            0.13702386434126984,
+            1.4307049913440653,
+            1.379587606737555,
+            0.12187129362041191,
+            0.042165922819356015,
+            -0.07191422586632858
+          ],
+          "largest_human_AABB_clearance_sample_m": [
+            1.4068231973263428,
+            -0.2736778071144989,
+            0.7242998722804264
+          ],
+          "largest_human_AABB_clearance_distance_m": 0.13280743448085205,
+          "nearest_human_at_that_sample": "R_hand",
+          "conservative_hand_clearance_after50mm_envelope_m": 0.08280743448085205
+        },
+        {
+          "name": "ArmPad1",
+          "measured_collider_world_aabb_m": [
+            [
+              1.3979737190496138,
+              -0.8585232260888955,
+              0.6690001032752516
+            ],
+            [
+              1.860019705111124,
+              -0.7925088417697516,
+              0.7040004355933085
+            ]
+          ],
+          "palm_target_height_m": 0.7243004355933085,
+          "shoulder_to_entire_pad_min_distance_m": 1.0252685956197471,
+          "left_chain_upperbound_m": 0.452091109,
+          "nearest_sample_point_m": [
+            1.850019705111124,
+            -0.7975088417697516,
+            0.7243004355933085
+          ],
+          "constrained_position_IK_best_error_m": 0.5975790943233203,
+          "best_position_IK_q_rad": [
+            -1.007653956191208,
+            0.36089083338652406,
+            1.427683145076504,
+            1.379463770225664,
+            0.0972600835105787,
+            0.04186550375858837,
+            -0.07025340091811881
+          ],
+          "largest_human_AABB_clearance_sample_m": [
+            1.4079737190496138,
+            -0.8535232260888955,
+            0.7243004355933085
+          ],
+          "largest_human_AABB_clearance_distance_m": 0.12895608814053258,
+          "nearest_human_at_that_sample": "L_hand",
+          "conservative_hand_clearance_after50mm_envelope_m": 0.07895608814053258
+        }
+      ]
+    },
+    {
+      "label": "model70_cpu_t1_8",
+      "left_shoulder_world_m": [
+        1.7852105711869306,
+        0.11547641346634376,
+        1.0533729561881455
+      ],
+      "pad_candidates": [
+        {
+          "name": "ArmPad0",
+          "measured_collider_world_aabb_m": [
+            [
+              1.3951903147921016,
+              -0.33466934485232436,
+              0.668999950091452
+            ],
+            [
+              1.85722857089482,
+              -0.26871061069843233,
+              0.7039999776514729
+            ]
+          ],
+          "palm_target_height_m": 0.7242999776514729,
+          "shoulder_to_entire_pad_min_distance_m": 0.5058544205001906,
+          "left_chain_upperbound_m": 0.452091109,
+          "nearest_sample_point_m": [
+            1.7735555282110336,
+            -0.27371061069843233,
+            0.7242999776514729
+          ],
+          "constrained_position_IK_best_error_m": 0.08430400899038612,
+          "best_position_IK_q_rad": [
+            -0.8324877533499904,
+            0.1380324555905825,
+            1.4439206362911674,
+            1.378956718898301,
+            0.1205974976817534,
+            0.04130030338312389,
+            -0.07209146527110563
+          ],
+          "largest_human_AABB_clearance_sample_m": [
+            1.4051903147921017,
+            -0.27371061069843233,
+            0.7242999776514729
+          ],
+          "largest_human_AABB_clearance_distance_m": 0.13810783959528578,
+          "nearest_human_at_that_sample": "R_hand",
+          "conservative_hand_clearance_after50mm_envelope_m": 0.08810783959528577
+        },
+        {
+          "name": "ArmPad1",
+          "measured_collider_world_aabb_m": [
+            [
+              1.3962777380701954,
+              -0.8585005142944827,
+              0.6689998065738563
+            ],
+            [
+              1.8583159941729135,
+              -0.7925417801405907,
+              0.7039998341338773
+            ]
+          ],
+          "palm_target_height_m": 0.7242998341338773,
+          "shoulder_to_entire_pad_min_distance_m": 0.9658085522399062,
+          "left_chain_upperbound_m": 0.452091109,
+          "nearest_sample_point_m": [
+            1.774642951489127,
+            -0.7975417801405907,
+            0.7242998341338773
+          ],
+          "constrained_position_IK_best_error_m": 0.5396432342282546,
+          "best_position_IK_q_rad": [
+            -1.1630172970609902,
+            0.3070051654240895,
+            1.4062266504479697,
+            1.379507087348041,
+            0.11472670056997003,
+            0.04218327237960412,
+            -0.07095249237136866
+          ],
+          "largest_human_AABB_clearance_sample_m": [
+            1.4062777380701954,
+            -0.8535005142944827,
+            0.7242998341338773
+          ],
+          "largest_human_AABB_clearance_distance_m": 0.1255403702093839,
+          "nearest_human_at_that_sample": "L_hand",
+          "conservative_hand_clearance_after50mm_envelope_m": 0.07554037020938391
+        }
+      ]
+    }
+  ],
+  "method": "Source colliders transformed by measuredbodyposes; conservative humanworldAABBs from exactcollider localbounds; positionIK uses independently observedvalidatedFK.",
+  "conclusion": "Do not recommend chair support unless a reachablecandidate also has verified human/bodypathclearance. Current samples remain armreach-limited; no physics locking or humanloadbearing permitted."
+}

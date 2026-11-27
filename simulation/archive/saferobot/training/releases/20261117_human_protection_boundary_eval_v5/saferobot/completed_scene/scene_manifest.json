@@ -1,0 +1,345 @@
+{
+  "scene": "office_completed.usdc",
+  "original_scene": "../reconstruction/office_room.usd",
+  "up_axis": "Z",
+  "units": "meters",
+  "source_frames": 94,
+  "floor_z": 0,
+  "ceiling_z": 2.66,
+  "geometry_method": "Semantic reconstruction from aligned RoomPlan envelopes; closed modeled solids replace the damaged scan surfaces.",
+  "provenance": {
+    "layout": "roomscan/room.usdz + reconstruction/arkit_to_isaac.npy",
+    "appearance": "Original RGB photos, procedural material approximations",
+    "unobserved_surfaces": "inferred; not measured",
+    "physical_properties": "estimated; not calibrated to real hardware"
+  },
+  "interactive_items": [
+    {
+      "name": "入户门",
+      "object_name": "DoorPivot",
+      "prim_path": "/World/Architecture/DoorPivot",
+      "joint_path": "/World/Joints/EntryDoor",
+      "kind": "revolute",
+      "axis": "Z",
+      "min": -95,
+      "max": 0,
+      "unit": "degrees",
+      "mass_kg_estimate": 22
+    },
+    {
+      "name": "书柜玻璃门",
+      "object_name": "CabinetDoorPivot",
+      "prim_path": "/World/Furniture/CabinetDoorPivot",
+      "joint_path": "/World/Joints/BookcaseDoor",
+      "kind": "revolute",
+      "axis": "Z",
+      "min": -95,
+      "max": 0,
+      "unit": "degrees",
+      "mass_kg_estimate": 3
+    },
+    {
+      "name": "边柜抽屉",
+      "object_name": "Drawer",
+      "prim_path": "/World/Furniture/Drawer",
+      "joint_path": "/World/Joints/SideDrawer",
+      "kind": "prismatic",
+      "axis": "Y",
+      "min": -0.3,
+      "max": 0,
+      "unit": "meters",
+      "mass_kg_estimate": 2.5
+    }
+  ],
+  "assets": [
+    {
+      "name": "Table1",
+      "prim_path": "/World/Furniture/Table1",
+      "category": "desk",
+      "dimensions_m": [
+        2.2543944716157966,
+        1.1078851204922344,
+        0.7768959536018372
+      ],
+      "center_xy_m": [
+        0.5658505657464445,
+        -0.32785915187881187
+      ],
+      "appearance_source": "roomscan/frame_00086.jpg",
+      "geometry": "completed from measured envelope",
+      "mass_kg_estimate": null
+    },
+    {
+      "name": "Table0",
+      "prim_path": "/World/Furniture/Table0",
+      "category": "side_table",
+      "dimensions_m": [
+        0.5535891858795833,
+        0.6511901364353151,
+        0.5609896183013916
+      ],
+      "center_xy_m": [
+        -2.3355567356794893,
+        -0.3149888401417513
+      ],
+      "appearance_source": "roomscan/frame_00059.jpg",
+      "geometry": "completed from measured envelope",
+      "mass_kg_estimate": null
+    },
+    {
+      "name": "Sofa0",
+      "prim_path": "/World/Furniture/Sofa0",
+      "category": "sofa",
+      "dimensions_m": [
+        1.8491210420130058,
+        0.7889722107075472,
+        0.7889025933204508
+      ],
+      "center_xy_m": [
+        -1.3992218872755586,
+        -1.0870234852223177
+      ],
+      "appearance_source": "roomscan/frame_00059.jpg",
+      "geometry": "completed from measured envelope",
+      "mass_kg_estimate": null
+    },
+    {
+      "name": "Chair0",
+      "prim_path": "/World/Furniture/Chair0",
+      "category": "office_chair",
+      "dimensions_m": [
+        0.5903320484697165,
+        0.6804199387104622,
+        0.9992685914039612
+      ],
+      "center_xy_m": [
+        -0.49879800559901605,
+        -1.9140481504689717
+      ],
+      "appearance_source": "roomscan/frame_00026.jpg",
+      "geometry": "completed from measured envelope",
+      "mass_kg_estimate": 14
+    },
+    {
+      "name": "Chair1",
+      "prim_path": "/World/Furniture/Chair1",
+      "category": "office_chair",
+      "dimensions_m": [
+        0.5738322981341889,
+        0.7019043160363202,
+        1.043877363204956
+      ],
+      "center_xy_m": [
+        0.23644919188322433,
+        -0.023248541870572126
+      ],
+      "appearance_source": "roomscan/frame_00085.jpg",
+      "geometry": "completed from measured envelope",
+      "mass_kg_estimate": 14
+    },
+    {
+      "name": "Chair2",
+      "prim_path": "/World/Furniture/Chair2",
+      "category": "visitor_chair",
+      "dimensions_m": [
+        0.5738322863196407,
+        0.7019044033809456,
+        1.0438770625664517
+      ],
+      "center_xy_m": [
+        1.2779010632783354,
+        -0.2186788206486483
+      ],
+      "appearance_source": "roomscan/frame_00072.jpg",
+      "geometry": "completed from measured envelope",
+      "mass_kg_estimate": 8
+    },
+    {
+      "name": "Storage1",
+      "prim_path": "/World/Furniture/Storage1",
+      "category": "glass_bookcase",
+      "dimensions_m": [
+        1.6779083112262634,
+        0.512483668633306,
+        2.034599542617798
+      ],
+      "center_xy_m": [
+        -1.293255200073105,
+        0.9455139155001859
+      ],
+      "appearance_source": "roomscan/frame_00047.jpg",
+      "geometry": "completed from measured envelope",
+      "mass_kg_estimate": null
+    },
+    {
+      "name": "Refrigerator0",
+      "prim_path": "/World/Furniture/Refrigerator0",
+      "category": "white_filing_cabinet",
+      "dimensions_m": [
+        0.75027339339441,
+        0.5204332602954111,
+        1.912726879119873
+      ],
+      "center_xy_m": [
+        -0.02247814594207398,
+        2.360384237250827
+      ],
+      "appearance_source": "roomscan/frame_00044.jpg",
+      "geometry": "completed from measured envelope",
+      "mass_kg_estimate": null
+    },
+    {
+      "name": "Storage0",
+      "prim_path": "/World/Furniture/Storage0",
+      "category": "side_cabinet",
+      "dimensions_m": [
+        0.7661133731313182,
+        0.5178223453402683,
+        0.7122365236282349
+      ],
+      "center_xy_m": [
+        0.4244690635949553,
+        1.1711166615100126
+      ],
+      "appearance_source": "roomscan/frame_00050.jpg",
+      "geometry": "completed from measured envelope",
+      "mass_kg_estimate": null
+    },
+    {
+      "name": "Bottle0",
+      "prim_path": "/World/Props/Bottle0",
+      "category": "bottle",
+      "mass_kg_estimate": 0.45,
+      "position_m": [
+        0.5855096559171706,
+        -0.8957546077072738,
+        0.8988959536018372
+      ],
+      "geometry": "photo-informed parametric approximation"
+    },
+    {
+      "name": "Bottle1",
+      "prim_path": "/World/Props/Bottle1",
+      "category": "bottle",
+      "mass_kg_estimate": 0.45,
+      "position_m": [
+        0.36824915984131507,
+        -1.1306968917790714,
+        0.8988959536018372
+      ],
+      "geometry": "photo-informed parametric approximation"
+    },
+    {
+      "name": "UnitreeG1",
+      "prim_path": "/World/UnitreeG1",
+      "category": "humanoid_robot",
+      "geometry": "referenced original G1 with articulated arms and fingers"
+    }
+  ],
+  "manipulation_setup": {
+    "prim_path": "/World/UnitreeG1",
+    "asset": "robots/g1_nologo.usdc",
+    "source_asset": "scene/assets/g1_usd/g1_nologo.usdc",
+    "removed_chair": "Chair3",
+    "position_m": [
+      0.8146089685668745,
+      -1.325537683293172,
+      0.756626553749831
+    ],
+    "yaw_degrees": 137.23921280048225,
+    "forward": [
+      -0.7341946971470256,
+      0.6789389859782596,
+      0.0
+    ],
+    "standing_offset_from_original_chair_m": 0.4113431825934922,
+    "bottle_midpoint_m": [
+      0.4768794078792428,
+      -1.0132257497431727,
+      0.8988959536018372
+    ],
+    "bottle_spacing_m": 0.32,
+    "table_edge_to_pelvis_m": 0.3060574397538828,
+    "base_mode": "fixed pelvis for initial standing/manipulation setup",
+    "base_joint_path": "/World/UnitreeG1/Physics/root_joint",
+    "driven_revolute_joints": 37,
+    "grasp_and_delivery_controller": "not implemented in this layout change"
+  },
+  "cameras": [
+    {
+      "name": "Overview",
+      "eye": [
+        1.25,
+        -1.55,
+        1.65
+      ],
+      "target": [
+        -0.45,
+        0.35,
+        1.05
+      ]
+    },
+    {
+      "name": "Desk",
+      "eye": [
+        -0.75,
+        -1.55,
+        1.55
+      ],
+      "target": [
+        0.65,
+        0.3,
+        1.02
+      ]
+    },
+    {
+      "name": "Storage",
+      "eye": [
+        1.65,
+        0.0,
+        1.65
+      ],
+      "target": [
+        -0.9,
+        1.0,
+        1.15
+      ]
+    },
+    {
+      "name": "Manipulation",
+      "eye": [
+        2.1247945574713043,
+        -0.9250139047560069,
+        1.55
+      ],
+      "target": [
+        0.5576408245654156,
+        -1.0879090382007812,
+        0.81
+      ]
+    }
+  ],
+  "validation_drop_position": [
+    1.8,
+    -1.05,
+    1.25
+  ],
+  "raw_mesh_diagnostics": {
+    "boundary_edges": 43501,
+    "boundary_connected_components": 1986
+  },
+  "assumptions": [
+    "RoomPlan envelope dimensions retained; floor raised 16 mm to z=0.",
+    "Ceiling at observed 2.66 m; inferred wall thickness 0.12 m extends outward from measured interior planes.",
+    "Door and window openings retained; glass is an intentional transparent surface.",
+    "RoomPlan Refrigerator0 relabeled white filing cabinet from photographs.",
+    "Small props, unseen furniture surfaces, texture grain and cabinet mechanisms are approximate.",
+    "Chair0 shifted 2 cm forward to remove its measured envelope overlap with the wall; desk modesty panel placed centrally for seat clearance.",
+    "Side table width reduced 14 cm to clear its measured box overlap with the sofa arm.",
+    "White filing cabinet width reduced 3 cm to clear the adjacent column.",
+    "Window context uses captured RGB on non-colliding flat backdrops; hide /World/Backdrops for metric exterior depth or outdoor navigation.",
+    "G1 uses a fixed pelvis and estimated joint PD drives for stable initial positioning; release the world anchor only with a balance/walking controller.",
+    "Chair3 removed; G1 aligns with its lateral position and stands back from the desktop to keep body/finger clearance.",
+    "Browser interaction is kinematic; Isaac uses USD rigid bodies and joints."
+  ]
+}

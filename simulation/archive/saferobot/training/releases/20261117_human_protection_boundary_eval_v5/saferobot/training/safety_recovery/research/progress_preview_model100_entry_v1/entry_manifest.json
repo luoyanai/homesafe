@@ -1,0 +1,13 @@
+{
+  "purpose": "User-requested current progress preview, NOT bimanual qualified",
+  "base_entry_sha256": "5588698ec03f5c9c88a1c1e87683b7c1907c540ca612f1b5870c5f4cc4002989",
+  "files": {
+    "evaluate_checkpoint.py": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+    "controller_configuration.py": "da5a0f9a3a8cbe714136c811097942de49481b03990b6d980c551649f2a6e374",
+    "surface_support_readback.py": "ddca7291fa81827f3f525c88081eaa179fbe61bf9b39426469688d6cc37eaf37",
+    "record_checkpoint.py": "9dbda77212ee71241df1b21f68772db4ba4de70d503de2a0c3112401272c37d5",
+    "evaluation_visuals.py": "ab7d1f816b8eb45b6565c3a5586e77023d4b48671765779d8da903bc98bb5a9b",
+    "record_checkpoint_low_vram.py": "fc9e1e983337456f7b043c0e6dfdecae3e12e885a46c73c69b0b330b208ba7ce"
+  },
+  "allowed_difference": "Completed matching A permitted without bimanual pass; preview labels only; all physics/actions/source checks unchanged"
+}

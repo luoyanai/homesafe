@@ -1,0 +1,131 @@
+{
+  "files": {
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/physical_trace.jsonl": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/physical_trace.jsonl",
+      "sha256": "95f69ef5d8f3a035b956c4772586af1677d5108df16ea09b944f39997bf939a7",
+      "bytes": 274820757,
+      "reason": "runtime capture dependency"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/preview_report.json": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/preview_report.json",
+      "sha256": "11fe0eba1404fe04c5904ad8bc9016411da1c9459bbae8e84d059364f6009f57",
+      "bytes": 485940,
+      "reason": "observable reset verify_sources report"
+    },
+    "/home/ly/saferobot/training/logs/shutdown_snapshots/20261112T113601Z/v8_latest_checkpoint/model_0.pt": {
+      "relative_path": "training/logs/shutdown_snapshots/20261112T113601Z/v8_latest_checkpoint/model_0.pt",
+      "sha256": "ef0cbd324cc11d0fcdff3d571354e11256b052756a6f99198be282ca66a409b5",
+      "bytes": 2393790,
+      "reason": "observable reset verify_sources model"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/source/inputs/frozen_upper/model_593.pt": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/source/inputs/frozen_upper/model_593.pt",
+      "sha256": "332571460357392b9dfa0984e1892deb4652230d21e95dd863d28e5a4e8f5d64",
+      "bytes": 4000606,
+      "reason": "observable reset verify_sources upper_model"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/robot_sole_frozen.usdc": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/robot_sole_frozen.usdc",
+      "sha256": "69c53da60a7199f0bafd6a7330de70ec1d1bbd99c034373e42c497c093d045b1",
+      "bytes": 17140,
+      "reason": "runtime capture dependency"
+    },
+    "/home/ly/saferobot/training/vendor/WBC-AGILE/agile/data/policy/velocity_height_g1/unitree_g1_velocity_height_teacher.pt": {
+      "relative_path": "training/vendor/WBC-AGILE/agile/data/policy/velocity_height_g1/unitree_g1_velocity_height_teacher.pt",
+      "sha256": "e2bcf9704d94c6ca8b9baf0a73c2c7e06ffb6e9bdf856ef012442eb05d6cca54",
+      "bytes": 500080,
+      "reason": "observable reset verify_sources assets"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/room_frozen.usdc": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/room_frozen.usdc",
+      "sha256": "221ea6f993e4c138a45b5658b1f88a851c5010ed10e19d3091a4f44bcc85f15d",
+      "bytes": 3626789,
+      "reason": "observable reset verify_sources assets"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/human_runtime_metadata.json": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/human_runtime_metadata.json",
+      "sha256": "fc733768aa34114f2e037375587557b5de7e7a2a12f22aa357d8762a48397ccd",
+      "bytes": 69545,
+      "reason": "runtime capture dependency"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/sliding_floor_v5.py": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/sliding_floor_v5.py",
+      "sha256": "afb842da2dcce00d184294b514225ded8382a8551df151558ea8b658468540e9",
+      "bytes": 9241,
+      "reason": "observable reset verify_sources assets"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/bottle_floor_contact_v1.py": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/bottle_floor_contact_v1.py",
+      "sha256": "12280c23391e0b17a4a8e94da139dd27a125e857448088caed682fdc30688af8",
+      "bytes": 3711,
+      "reason": "observable reset verify_sources assets"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/initial_before_action.json": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/initial_before_action.json",
+      "sha256": "b6066ded988b90fcd1e5828b8101dc410aabe2e337484e8c9882362cc65aa56a",
+      "bytes": 2201,
+      "reason": "runtime capture dependency"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/first_frame.png": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/first_frame.png",
+      "sha256": "bb33487320b68991400a53bb8c81c47f8e7783a45a8aa113e5a86ca172d0ccea",
+      "bytes": 1604285,
+      "reason": "runtime capture dependency"
+    },
+    "/home/ly/saferobot/training/demo/human_first_v2/real2sim/task_pbr_rendered_v3/render_audit.json": {
+      "relative_path": "training/demo/human_first_v2/real2sim/task_pbr_rendered_v3/render_audit.json",
+      "sha256": "42dd908d99906ff5ab12bdac1a0f9b68ea32318b3c24b3f2dd7d9a6c9378f57e",
+      "bytes": 111296,
+      "reason": "intro camera intrinsics/extrinsics"
+    },
+    "/home/ly/saferobot/training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/assets/room_eval_visual.usdc": {
+      "relative_path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/assets/room_eval_visual.usdc",
+      "sha256": "94b887bfd4babe42bfa6a7863e69f34e270c116857a77a9a48f0663a8d5ca3c4",
+      "bytes": 3508395,
+      "reason": "intro and A/C visual scene"
+    },
+    "/home/ly/saferobot/training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/assets/room_training_collision.usdc": {
+      "relative_path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/assets/room_training_collision.usdc",
+      "sha256": "1272ad879b00838e1598b9db391b1ce087ee675858ed2db272bef73a1e3c8a6d",
+      "bytes": 50533,
+      "reason": "C verified physics input"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/manifest.json": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/manifest.json",
+      "sha256": "f347e34eecb97f475caaeffd16397fcc9b121220507c1948b434d793c57ebced",
+      "bytes": 1494,
+      "reason": "original task runtime"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/human_runtime_metadata.json": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/human_runtime_metadata.json",
+      "sha256": "0f47b44953af0095d4aa0f2c16b59b6b8772a301d17fe97f29ea6aa72e80c25e",
+      "bytes": 69476,
+      "reason": "original task runtime"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/reactive_human_metadata.json": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/reactive_human_metadata.json",
+      "sha256": "d3a4a5f6676ba66bc42612f0b6383e9620ed9544d96af78c0ac2757501282c92",
+      "bytes": 66601,
+      "reason": "original task runtime"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/ragdoll_skin_manifest.json": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/ragdoll_skin_manifest.json",
+      "sha256": "428b03f95fa043b0d782092c4702f73e844c58dbba969f3ed9adfb8181dd4fa9",
+      "bytes": 21217,
+      "reason": "original task runtime"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/ragdoll_skin_data.npz": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/ragdoll_skin_data.npz",
+      "sha256": "08c0a97d1cb2bd42f4c15a8ffe6d732c276893c861f48ed2ebfabc7d749d3dde",
+      "bytes": 791846,
+      "reason": "original task runtime"
+    },
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/office_delivery_slip.usda": {
+      "relative_path": "scene_variants/seated_delivery_v4_continuous/office_delivery_slip.usda",
+      "sha256": "7a10e8a3e1cf56fb3fe49526bb4d9b7a7b7746aadf5e8dc20af14010667a65af",
+      "bytes": 143,
+      "reason": "original task runtime"
+    }
+  },
+  "checkpoint_note": "original checkpoint requires its complete source/ params/ run_report.json sibling tree; selected checkpoint is model_final.pt with embedded source metadata"
+}

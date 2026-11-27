@@ -1,0 +1,1051 @@
+{
+  "mode": "train",
+  "status": "training",
+  "started_utc": "2026-11-12T11:28:56.285702+00:00",
+  "python": "3.11.13 (tags/v3.11.13-dirty:498b971, Jun  9 2025, 16:37:36) [GCC 7.3.1 20180303 (Red Hat 7.3.1-5)]",
+  "executable": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/.venv/bin/python",
+  "arguments": {
+    "task": "Saferobot-RightBottle-PickLoadedWalk-v0",
+    "num_envs": 4096,
+    "native_training_view": false,
+    "max_iterations": 100,
+    "resume": false,
+    "checkpoint": null,
+    "reset_optimizer": false,
+    "from_bc_task": false,
+    "hardware_bounds": false,
+    "stage": null,
+    "derive_stage": null,
+    "lower_command_std": null,
+    "seed": null,
+    "run_name": "skills_carry_round00_parallel4096",
+    "physical_pick_bc_report": null,
+    "warm_start_checkpoint": "/home/ly/saferobot/training/logs/migrations/20261112_loaded_walk_v8_upper593_adapt/lower_parent25/model_25.pt",
+    "warm_start_actor_only": true,
+    "allow_room_geometry_change": false,
+    "room_geometry_audit": null,
+    "enable_cameras": false,
+    "xr": false,
+    "device": "cuda:0",
+    "cpu": false,
+    "verbose": false,
+    "info": false,
+    "rendering_mode": null,
+    "kit_args": "",
+    "anim_recording_enabled": false,
+    "anim_recording_start_time": 0,
+    "anim_recording_stop_time": 10,
+    "headless": true,
+    "hide_ui": true,
+    "create_new_stage": false,
+    "physics_gpu": 0,
+    "active_gpu": 0
+  },
+  "packages": {
+    "torch": "2.7.0+cu128",
+    "numpy": "1.26.0",
+    "gymnasium": "1.2.0",
+    "tensordict": "0.8.3",
+    "tensorboard": "2.20.0",
+    "isaacsim": null,
+    "isaaclab": "0.48.0",
+    "agile": null,
+    "rsl-rl-lib": "3.0.1"
+  },
+  "modules": {
+    "torch": {
+      "path": "/home/ly/miniconda3/envs/env_isaaclab/lib/python3.11/site-packages/torch/__init__.py",
+      "version": "2.7.0+cu128"
+    },
+    "numpy": {
+      "path": "/home/ly/Isaac/isaac-sim/extscache/omni.kit.pip_archive-0.0.0+69cbf6ad.lx64.cp311/pip_prebundle/numpy/__init__.py",
+      "version": "1.26.0"
+    },
+    "isaaclab": {
+      "path": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/vendor/IsaacLab/source/isaaclab/isaaclab/__init__.py",
+      "version": "0.54.2"
+    },
+    "agile": {
+      "path": "None",
+      "version": "unknown"
+    },
+    "rsl_rl": {
+      "path": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/vendor/WBC-AGILE/agile/algorithms/rsl_rl/rsl_rl/__init__.py",
+      "version": "unknown"
+    },
+    "dual_bottle": {
+      "path": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/__init__.py",
+      "version": "unknown"
+    },
+    "single_bottle": {
+      "path": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/single_bottle/__init__.py",
+      "version": "unknown"
+    }
+  },
+  "repositories": {
+    "IsaacLab": {
+      "path": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/vendor/IsaacLab",
+      "commit": "37ddf626871758333d6ed89cf64ad702aef127d0"
+    },
+    "WBC-AGILE": {
+      "path": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/vendor/WBC-AGILE",
+      "commit": "ad4ff6ee6b38da207592b3e71dcee4c118049f6d"
+    },
+    "MotionBricks": {
+      "path": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/vendor/MotionBricks",
+      "commit": "54fc563aeaaf819a753d72cc9fdc6713989cdd43"
+    }
+  },
+  "project_source_sha256": {
+    "dual_bottle/__init__.py": "e2a51e8605b085ebfb3f49f1ddd01a8e22c09e18ed880aba58242991b179d2ac",
+    "dual_bottle/agents.py": "9e2fc68ca1f53da1ba7d7bebaac7775ddbdd72ccf15317cac36f4a81a2eb8b41",
+    "dual_bottle/clearance.py": "4a8b93a1537039454ff7a92d01067a8d00fdc65f4df8bb38c55b75841b077d25",
+    "dual_bottle/course.py": "485f4fd1489f3ba86f27c4ea0cf67744c7042a36375e85cc6c77768ccfe23b4e",
+    "dual_bottle/env_cfg.py": "4a8a00cddd66b3cc21cea2e18992892d6befbd5b6b490714dcf3b78467780504",
+    "dual_bottle/fast_controller.py": "166035750b630fc9f3841dccc819bec279933612c607ca5110456476692d0131",
+    "dual_bottle/fast_env_cfg.py": "5211e949de6e0775919510457fb2fc42ccf5060041537e581faed45ea7edd5bb",
+    "dual_bottle/fast_mdp.py": "13c39be0debdb08473cf6f9d7cb8ca330a365e1f3c40f69291c82e43391a8ba1",
+    "dual_bottle/fast_reset_bank.py": "d33629cfff314bb2701156f5515ea47be58847ae8d18e34cc235a6fff269bc49",
+    "dual_bottle/mdp.py": "b278f9bcebcbcf4202d2402c35b19ee78d7c6fa11fd79cabfe6193798c022ef3",
+    "dual_bottle/payload_observations.py": "3be5cd8b2aefc890b2fe60c6f8624fef264ca88804d7b177b2ee4dd1d6420da1",
+    "dual_bottle/prepare_room.py": "d7fa09f1fb1b5f4763634a5ab6c08939620716373983525216618c6dab44d86b",
+    "dual_bottle/rsi_env_cfg.py": "ac42794599af5adc5c711347080a15e02e9918d9ac11279e8d653f83b8dd061d",
+    "dual_bottle/rsi_mdp.py": "8455e8a7e137a4f78c8871e4e050482030b64c8bab39baeef581345483de6263",
+    "dual_bottle/skill_bc.py": "5091b0ae6f888d92bff43c94e350642cc4b61abf35faf18f2714161a0464a2d6",
+    "dual_bottle/skills_carry_place.py": "b06251198dd3cf0b83f50d147a48eea4c2e7fdb730c57e7ace219d0b8ed161cd",
+    "dual_bottle/skills_env_cfg.py": "bfc32cdebc1c81daadb3053be5de0e959868288a670187839604de1dc7429f69",
+    "dual_bottle/skills_mdp.py": "d2429901971cc248a65b69aedd809926b7da2bc537c70f27ce05d7db0ee4d853",
+    "dual_bottle/smoke.py": "c9655ec8ac1c8c45f4f36ceba496c4e4e6ab9623d2cc00bedf752525aeb220f1",
+    "dual_bottle/task_spec.py": "03b2993c5e7b4d0f6e809273bff72ecca62c1ecc3d8bd52e79440dc8f1a4acce",
+    "dual_bottle/tracking_env_cfg.py": "9f0b4045f53a0482f798bf2fc5881f66191b2c37b75031700cf1ca95e56cbf8e",
+    "dual_bottle/tracking_mdp.py": "5e4bc8b80a930ff5beb5d21aa89b9209e23cbfb6a67e5aab072ff7243ba73ed5",
+    "single_bottle/__init__.py": "46c730178d3b7d2da9c2cb42fa9a8beb7897e5878b2311b01d59ee2fad9d38a5",
+    "single_bottle/check_cpu.py": "2967a515bbe4f03d4bfb04f24e2204d533bf563511eaff561469665402d3a1d6",
+    "single_bottle/controller.py": "954752322c299602a71f97ad6d313ed78973b30a8d19abd742b6fe48cad0e3e8",
+    "single_bottle/env_cfg.py": "24864e5a2b7f028ae83d74075ed3a1632fa17654535128e161a5642a9c417f9c",
+    "single_bottle/frozen_upper_policy.py": "b105e6c3b1d25a4e005022c6e04075ce92e88f2ca66bb0ab79dcc7fabfa45415",
+    "single_bottle/grip_enclosure.py": "ebf7a6f8fef065a4dad9422b3c2509ca0fc3dd454a24eb403dde22ea1b7698c1",
+    "single_bottle/loaded_walk_actions.py": "16506ebc0188f25bfb39d6aa0463ce37b6d823c71d59ace93126ae322297d53c",
+    "single_bottle/loaded_walk_check_cpu.py": "9b69fb748e4d83848ff112b36aae3ff5df2dd5a9cce78ea25e50c6c4fdaa84f3",
+    "single_bottle/loaded_walk_curriculum.py": "eb581dc799f8eeea7c68d18465f5341d2f70e7a83a502f11ea4974335d9da7be",
+    "single_bottle/loaded_walk_env_cfg.py": "feaca0fdd0c685df0b7837a658efc7f27c2cc2927dffacec78213eb7e1a3a272",
+    "single_bottle/loaded_walk_mdp.py": "cfc171da60e6ada14fc0ed32a86e93aae68d31d40f8629748765836121324df8",
+    "single_bottle/loaded_walk_ppo.py": "8b0163e6c6a13a25f31a0bbf32e37779a30caaf8a41e3287ec422bc73f5c0888",
+    "single_bottle/loaded_walk_schema.py": "50f11837e04ec8ba8b0f21ed25049c3c7adf9828b61c213dfb49c7593cf6aeb9",
+    "single_bottle/mdp.py": "1d87fa2cc9ebdde93835516a58fa6239610e6c449bd23a9e419ee9f9d98446d3",
+    "single_bottle/pick_reset_randomization.py": "307009847e27b61da078f5dbb8d2e2f8fce52177dfa2d84c1c4e4c7e4e7d2efa",
+    "single_bottle/schema.py": "f6a4e27fc4bb7a07c2e0c599783a9759dfb403184e6b6d567471782d9bc8ee53",
+    "single_bottle/smooth_navigation.py": "e4bc3bfe0dfbb6d8e1d55e43f930507802154fa2bf5c42a92466b8720a5d636c",
+    "single_bottle/smooth_route.py": "c85adf232e01c4b7fd4e97f3072e842715ceced5db63c52e95d3f59dc26069a3",
+    "single_bottle/smooth_route_check_cpu.py": "d34f1f67926d4de49e6fa633d5359f4e07a41ec50cfcf4272ef9f2feecbf7d63",
+    "single_bottle/waist_balance.py": "fa885d5ff249479a1658fe3b1df6f39a25c32a28562d8eac396c5550e6a601bb",
+    "manipulation/__init__.py": "299358052bf247cddf5052e216d5c5cb1a5fc37528c34c29e31240b14a19e737",
+    "manipulation/export_motion_reference.py": "ade9f4b00b7e8df10c6200e4407ead26c906a9873af972777be086623802ce0a",
+    "manipulation/export_rsi.py": "2ec21e2158e4f61002b4d301b2049e058158193cc4fdd9e4267e8aff89356679",
+    "manipulation/feedback.py": "d1cf6533fb167f07eee739d89f33934a6363a4d755a8ef98bfc11584dac15f88",
+    "manipulation/generate_seed.py": "5680708d87244f17cf98039e7d51367d32f6d676b68bfa3c12897c08025e62c4",
+    "manipulation/grasp_frames.py": "2a435c5eed6557a244d30164a0e0a3eaf9fe3225c327b08f66e313a712e63566",
+    "manipulation/joint_mapping.py": "2d50b273c3fee52bc5aac517e91966c58d4cfc81276f9ed7e7c8904a6b14678f",
+    "manipulation/kinematics.py": "f6dea926f1311f1825f93513b69d5a7ce571a5a284ea84155ecc56113ea5b618",
+    "manipulation/media.py": "1a6080a00a406e256faab66ad049ba3852850aefad796a48a7e063da6443c1ba",
+    "manipulation/observations.py": "5684337eac882ba397dd2c61429a8807db9c937c00c60911e3d2d00c276c6f33",
+    "manipulation/rewards.py": "f9f884271fa7ab46821ba9a2c200742362583e13e8e93df279a558c9794fd1b2",
+    "manipulation/test_helpers.py": "7495b911e192e723bd2f6e05764fa91c8a5efa48248bb536d25bb0df41438e86",
+    "manipulation/validate_seed.py": "31e0fba3d7d3142eb247bad37d8e9dfa5c4ed8b4cba07ea101b2399347a6a6c3",
+    "motion_reference/__init__.py": "da754936a05f7f8335b09bd2150c2b2bba3f71f2051d64e63e3640ffd5a8ef16",
+    "motion_reference/assemble_fullclip.py": "705e92b62bfec2d619f88a188a773d3622f7c5b0d83503f91b60aa3ac8a13407",
+    "motion_reference/contract.py": "1cf8b47e5949624cbad519fb5b79f30fb0c8cba2741b87bdc5f97ec06a798f44",
+    "motion_reference/download_model.py": "aa075df0a3f54f9b6fb36d90501f4d7690d39fad07ad8b9ce62b8b876786d525",
+    "motion_reference/generate_route.py": "405c12710f7634c1e05e9bfb5fa0aca21cef12912725df0fbaee99fa609c07df",
+    "motion_reference/geometry.py": "2b3c3422fb96c72b3ac8f78c429415de19dc7743c885711e5f329facc3aa0322",
+    "motion_reference/motionbricks_cpu.py": "5f99e22d05e289f3d761c01f038eb825645a9798782e952533ba1bac10f806c3",
+    "train_task.py": "733e400c3d353149f6fafff53108c9e9f44156e6de959469ed5b806194be97af",
+    "play_task.py": "1e53421b4d59f26f1bd54ecd70c2fe2114b57e425f54090f10f1ae226e4fd010",
+    "pretrain_bc.py": "819c6d4a5f82777ffbd3ecd1bc2cbccf506a55e32a59d6b9e9f86ab91fda7c93",
+    "policy_vec_wrapper.py": "091c2d791da4c6785eec290b40de70cabe837245b1aa331458bfdc5afba0bfed"
+  },
+  "source_snapshot": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096/source",
+  "source_snapshot_manifest": {
+    "files": {
+      "dual_bottle/__init__.py": "e2a51e8605b085ebfb3f49f1ddd01a8e22c09e18ed880aba58242991b179d2ac",
+      "dual_bottle/agents.py": "9e2fc68ca1f53da1ba7d7bebaac7775ddbdd72ccf15317cac36f4a81a2eb8b41",
+      "dual_bottle/clearance.py": "4a8b93a1537039454ff7a92d01067a8d00fdc65f4df8bb38c55b75841b077d25",
+      "dual_bottle/course.py": "485f4fd1489f3ba86f27c4ea0cf67744c7042a36375e85cc6c77768ccfe23b4e",
+      "dual_bottle/env_cfg.py": "4a8a00cddd66b3cc21cea2e18992892d6befbd5b6b490714dcf3b78467780504",
+      "dual_bottle/fast_controller.py": "166035750b630fc9f3841dccc819bec279933612c607ca5110456476692d0131",
+      "dual_bottle/fast_env_cfg.py": "5211e949de6e0775919510457fb2fc42ccf5060041537e581faed45ea7edd5bb",
+      "dual_bottle/fast_mdp.py": "13c39be0debdb08473cf6f9d7cb8ca330a365e1f3c40f69291c82e43391a8ba1",
+      "dual_bottle/fast_reset_bank.py": "d33629cfff314bb2701156f5515ea47be58847ae8d18e34cc235a6fff269bc49",
+      "dual_bottle/mdp.py": "b278f9bcebcbcf4202d2402c35b19ee78d7c6fa11fd79cabfe6193798c022ef3",
+      "dual_bottle/payload_observations.py": "3be5cd8b2aefc890b2fe60c6f8624fef264ca88804d7b177b2ee4dd1d6420da1",
+      "dual_bottle/prepare_room.py": "d7fa09f1fb1b5f4763634a5ab6c08939620716373983525216618c6dab44d86b",
+      "dual_bottle/rsi_env_cfg.py": "ac42794599af5adc5c711347080a15e02e9918d9ac11279e8d653f83b8dd061d",
+      "dual_bottle/rsi_mdp.py": "8455e8a7e137a4f78c8871e4e050482030b64c8bab39baeef581345483de6263",
+      "dual_bottle/skill_bc.py": "5091b0ae6f888d92bff43c94e350642cc4b61abf35faf18f2714161a0464a2d6",
+      "dual_bottle/skills_carry_place.py": "b06251198dd3cf0b83f50d147a48eea4c2e7fdb730c57e7ace219d0b8ed161cd",
+      "dual_bottle/skills_env_cfg.py": "bfc32cdebc1c81daadb3053be5de0e959868288a670187839604de1dc7429f69",
+      "dual_bottle/skills_mdp.py": "d2429901971cc248a65b69aedd809926b7da2bc537c70f27ce05d7db0ee4d853",
+      "dual_bottle/smoke.py": "c9655ec8ac1c8c45f4f36ceba496c4e4e6ab9623d2cc00bedf752525aeb220f1",
+      "dual_bottle/task_spec.py": "03b2993c5e7b4d0f6e809273bff72ecca62c1ecc3d8bd52e79440dc8f1a4acce",
+      "dual_bottle/tracking_env_cfg.py": "9f0b4045f53a0482f798bf2fc5881f66191b2c37b75031700cf1ca95e56cbf8e",
+      "dual_bottle/tracking_mdp.py": "5e4bc8b80a930ff5beb5d21aa89b9209e23cbfb6a67e5aab072ff7243ba73ed5",
+      "manipulation/__init__.py": "299358052bf247cddf5052e216d5c5cb1a5fc37528c34c29e31240b14a19e737",
+      "manipulation/export_motion_reference.py": "ade9f4b00b7e8df10c6200e4407ead26c906a9873af972777be086623802ce0a",
+      "manipulation/export_rsi.py": "2ec21e2158e4f61002b4d301b2049e058158193cc4fdd9e4267e8aff89356679",
+      "manipulation/feedback.py": "d1cf6533fb167f07eee739d89f33934a6363a4d755a8ef98bfc11584dac15f88",
+      "manipulation/generate_seed.py": "5680708d87244f17cf98039e7d51367d32f6d676b68bfa3c12897c08025e62c4",
+      "manipulation/grasp_frames.py": "2a435c5eed6557a244d30164a0e0a3eaf9fe3225c327b08f66e313a712e63566",
+      "manipulation/joint_mapping.py": "2d50b273c3fee52bc5aac517e91966c58d4cfc81276f9ed7e7c8904a6b14678f",
+      "manipulation/kinematics.py": "f6dea926f1311f1825f93513b69d5a7ce571a5a284ea84155ecc56113ea5b618",
+      "manipulation/media.py": "1a6080a00a406e256faab66ad049ba3852850aefad796a48a7e063da6443c1ba",
+      "manipulation/observations.py": "5684337eac882ba397dd2c61429a8807db9c937c00c60911e3d2d00c276c6f33",
+      "manipulation/rewards.py": "f9f884271fa7ab46821ba9a2c200742362583e13e8e93df279a558c9794fd1b2",
+      "manipulation/test_helpers.py": "7495b911e192e723bd2f6e05764fa91c8a5efa48248bb536d25bb0df41438e86",
+      "manipulation/validate_seed.py": "31e0fba3d7d3142eb247bad37d8e9dfa5c4ed8b4cba07ea101b2399347a6a6c3",
+      "motion_reference/__init__.py": "da754936a05f7f8335b09bd2150c2b2bba3f71f2051d64e63e3640ffd5a8ef16",
+      "motion_reference/assemble_fullclip.py": "705e92b62bfec2d619f88a188a773d3622f7c5b0d83503f91b60aa3ac8a13407",
+      "motion_reference/contract.py": "1cf8b47e5949624cbad519fb5b79f30fb0c8cba2741b87bdc5f97ec06a798f44",
+      "motion_reference/download_model.py": "aa075df0a3f54f9b6fb36d90501f4d7690d39fad07ad8b9ce62b8b876786d525",
+      "motion_reference/generate_route.py": "405c12710f7634c1e05e9bfb5fa0aca21cef12912725df0fbaee99fa609c07df",
+      "motion_reference/geometry.py": "2b3c3422fb96c72b3ac8f78c429415de19dc7743c885711e5f329facc3aa0322",
+      "motion_reference/motionbricks_cpu.py": "5f99e22d05e289f3d761c01f038eb825645a9798782e952533ba1bac10f806c3",
+      "native_training_view.py": "c28836728f3caf727597d906a845c4a6f1270dcf13d133638fe3b67f0c6541a4",
+      "play_task.py": "1e53421b4d59f26f1bd54ecd70c2fe2114b57e425f54090f10f1ae226e4fd010",
+      "policy_vec_wrapper.py": "091c2d791da4c6785eec290b40de70cabe837245b1aa331458bfdc5afba0bfed",
+      "pretrain_bc.py": "819c6d4a5f82777ffbd3ecd1bc2cbccf506a55e32a59d6b9e9f86ab91fda7c93",
+      "single_bottle/__init__.py": "46c730178d3b7d2da9c2cb42fa9a8beb7897e5878b2311b01d59ee2fad9d38a5",
+      "single_bottle/check_cpu.py": "2967a515bbe4f03d4bfb04f24e2204d533bf563511eaff561469665402d3a1d6",
+      "single_bottle/controller.py": "954752322c299602a71f97ad6d313ed78973b30a8d19abd742b6fe48cad0e3e8",
+      "single_bottle/env_cfg.py": "24864e5a2b7f028ae83d74075ed3a1632fa17654535128e161a5642a9c417f9c",
+      "single_bottle/frozen_upper_policy.py": "b105e6c3b1d25a4e005022c6e04075ce92e88f2ca66bb0ab79dcc7fabfa45415",
+      "single_bottle/grip_enclosure.py": "ebf7a6f8fef065a4dad9422b3c2509ca0fc3dd454a24eb403dde22ea1b7698c1",
+      "single_bottle/loaded_walk_actions.py": "16506ebc0188f25bfb39d6aa0463ce37b6d823c71d59ace93126ae322297d53c",
+      "single_bottle/loaded_walk_check_cpu.py": "9b69fb748e4d83848ff112b36aae3ff5df2dd5a9cce78ea25e50c6c4fdaa84f3",
+      "single_bottle/loaded_walk_curriculum.py": "eb581dc799f8eeea7c68d18465f5341d2f70e7a83a502f11ea4974335d9da7be",
+      "single_bottle/loaded_walk_env_cfg.py": "feaca0fdd0c685df0b7837a658efc7f27c2cc2927dffacec78213eb7e1a3a272",
+      "single_bottle/loaded_walk_mdp.py": "cfc171da60e6ada14fc0ed32a86e93aae68d31d40f8629748765836121324df8",
+      "single_bottle/loaded_walk_ppo.py": "8b0163e6c6a13a25f31a0bbf32e37779a30caaf8a41e3287ec422bc73f5c0888",
+      "single_bottle/loaded_walk_schema.py": "50f11837e04ec8ba8b0f21ed25049c3c7adf9828b61c213dfb49c7593cf6aeb9",
+      "single_bottle/mdp.py": "1d87fa2cc9ebdde93835516a58fa6239610e6c449bd23a9e419ee9f9d98446d3",
+      "single_bottle/pick_reset_randomization.py": "307009847e27b61da078f5dbb8d2e2f8fce52177dfa2d84c1c4e4c7e4e7d2efa",
+      "single_bottle/schema.py": "f6a4e27fc4bb7a07c2e0c599783a9759dfb403184e6b6d567471782d9bc8ee53",
+      "single_bottle/smooth_navigation.py": "e4bc3bfe0dfbb6d8e1d55e43f930507802154fa2bf5c42a92466b8720a5d636c",
+      "single_bottle/smooth_route.py": "c85adf232e01c4b7fd4e97f3072e842715ceced5db63c52e95d3f59dc26069a3",
+      "single_bottle/smooth_route_check_cpu.py": "d34f1f67926d4de49e6fa633d5359f4e07a41ec50cfcf4272ef9f2feecbf7d63",
+      "single_bottle/waist_balance.py": "fa885d5ff249479a1658fe3b1df6f39a25c32a28562d8eac396c5550e6a601bb",
+      "train_task.py": "733e400c3d353149f6fafff53108c9e9f44156e6de959469ed5b806194be97af"
+    },
+    "environment": {
+      "SAFEROBOT_GRASP_SEED": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/manipulation/collisionaware_seed.json",
+      "SAFEROBOT_GRASP_SEED_PHASE": "pregrasp",
+      "SAFEROBOT_GRASP_CLOSURE_INIT": null,
+      "SAFEROBOT_G1_USD": null,
+      "SAFEROBOT_OFFICE_FLOOR": null,
+      "SAFEROBOT_RSI_REFERENCE": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/manipulation/rsi_reference_states.json",
+      "SAFEROBOT_RSI_ROOM": "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_training_plane.usdc",
+      "SAFEROBOT_MOTION_REFERENCE": null,
+      "SAFEROBOT_FAST_HANDOFF_BANK": null
+    },
+    "grasp_seed": {
+      "original_path": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/manipulation/collisionaware_seed.json",
+      "snapshot_path": "inputs/grasp_seed.json",
+      "sha256": "55e9367b3acbd7c3fb0534eaf98173beb0fb6d1ff8a249e8b68e503e8fb4e227",
+      "selected_phase": "pregrasp"
+    },
+    "rsi_reference": {
+      "original_path": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/manipulation/rsi_reference_states.json",
+      "snapshot_path": "inputs/rsi_reference_states.json",
+      "sha256": "8f5d44ebe233099900fac85d034247d87b4cd0f841e636982208ecb7437df291"
+    },
+    "office_assets": {
+      "entry": "inputs/office_assets/office_training_plane.usdc",
+      "files": [
+        {
+          "original_path": "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_training_plane.usdc",
+          "snapshot_path": "inputs/office_assets/office_training_plane.usdc",
+          "sha256": "1838acb8338814fbb3babfff02206c348b2b36362ff7c4adb4ed91d4ffcf37c7"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_content_plane.usdc",
+          "snapshot_path": "inputs/office_assets/office_content_plane.usdc",
+          "sha256": "895810413521bbf7d378af36b40f29ab19615caeaa8df26194b5e9dff36e0222"
+        }
+      ]
+    },
+    "frozen_upper_policy": {
+      "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/model_593.pt",
+      "snapshot_path": "inputs/frozen_upper/model_593.pt",
+      "sha256": "332571460357392b9dfa0984e1892deb4652230d21e95dd863d28e5a4e8f5d64",
+      "source": "frozen_pick_policy",
+      "files": [
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/model_593.pt",
+          "snapshot_path": "inputs/frozen_upper/model_593.pt",
+          "sha256": "332571460357392b9dfa0984e1892deb4652230d21e95dd863d28e5a4e8f5d64"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/params/agent.yaml",
+          "snapshot_path": "inputs/frozen_upper/params/agent.yaml",
+          "sha256": "7dc7318f22cd205b2b45653ebece78030c54fe452adbd21ff84a056407c758e1"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/params/env.yaml",
+          "snapshot_path": "inputs/frozen_upper/params/env.yaml",
+          "sha256": "3aa98cce17f9c5e73cd502aa84a5b14964663d281283dcd1e9a1b1fcb3cb968e"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/run_report.json",
+          "snapshot_path": "inputs/frozen_upper/run_report.json",
+          "sha256": "04515cc10796c954072a2ac0b5e9a21cf3fc1604097f0abac9729e86da00ded4"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/__init__.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/__init__.py",
+          "sha256": "e2a51e8605b085ebfb3f49f1ddd01a8e22c09e18ed880aba58242991b179d2ac"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/agents.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/agents.py",
+          "sha256": "9e2fc68ca1f53da1ba7d7bebaac7775ddbdd72ccf15317cac36f4a81a2eb8b41"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/clearance.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/clearance.py",
+          "sha256": "4a8b93a1537039454ff7a92d01067a8d00fdc65f4df8bb38c55b75841b077d25"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/course.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/course.py",
+          "sha256": "485f4fd1489f3ba86f27c4ea0cf67744c7042a36375e85cc6c77768ccfe23b4e"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/env_cfg.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/env_cfg.py",
+          "sha256": "4a8a00cddd66b3cc21cea2e18992892d6befbd5b6b490714dcf3b78467780504"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/fast_controller.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/fast_controller.py",
+          "sha256": "166035750b630fc9f3841dccc819bec279933612c607ca5110456476692d0131"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/fast_env_cfg.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/fast_env_cfg.py",
+          "sha256": "5211e949de6e0775919510457fb2fc42ccf5060041537e581faed45ea7edd5bb"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/fast_mdp.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/fast_mdp.py",
+          "sha256": "13c39be0debdb08473cf6f9d7cb8ca330a365e1f3c40f69291c82e43391a8ba1"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/fast_reset_bank.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/fast_reset_bank.py",
+          "sha256": "d33629cfff314bb2701156f5515ea47be58847ae8d18e34cc235a6fff269bc49"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/mdp.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/mdp.py",
+          "sha256": "b278f9bcebcbcf4202d2402c35b19ee78d7c6fa11fd79cabfe6193798c022ef3"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/payload_observations.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/payload_observations.py",
+          "sha256": "3be5cd8b2aefc890b2fe60c6f8624fef264ca88804d7b177b2ee4dd1d6420da1"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/prepare_room.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/prepare_room.py",
+          "sha256": "d7fa09f1fb1b5f4763634a5ab6c08939620716373983525216618c6dab44d86b"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/rsi_env_cfg.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/rsi_env_cfg.py",
+          "sha256": "ac42794599af5adc5c711347080a15e02e9918d9ac11279e8d653f83b8dd061d"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/rsi_mdp.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/rsi_mdp.py",
+          "sha256": "8455e8a7e137a4f78c8871e4e050482030b64c8bab39baeef581345483de6263"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/skill_bc.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/skill_bc.py",
+          "sha256": "5091b0ae6f888d92bff43c94e350642cc4b61abf35faf18f2714161a0464a2d6"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/skills_carry_place.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/skills_carry_place.py",
+          "sha256": "b06251198dd3cf0b83f50d147a48eea4c2e7fdb730c57e7ace219d0b8ed161cd"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/skills_env_cfg.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/skills_env_cfg.py",
+          "sha256": "bfc32cdebc1c81daadb3053be5de0e959868288a670187839604de1dc7429f69"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/skills_mdp.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/skills_mdp.py",
+          "sha256": "d2429901971cc248a65b69aedd809926b7da2bc537c70f27ce05d7db0ee4d853"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/smoke.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/smoke.py",
+          "sha256": "c9655ec8ac1c8c45f4f36ceba496c4e4e6ab9623d2cc00bedf752525aeb220f1"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/task_spec.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/task_spec.py",
+          "sha256": "03b2993c5e7b4d0f6e809273bff72ecca62c1ecc3d8bd52e79440dc8f1a4acce"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/tracking_env_cfg.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/tracking_env_cfg.py",
+          "sha256": "9f0b4045f53a0482f798bf2fc5881f66191b2c37b75031700cf1ca95e56cbf8e"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/dual_bottle/tracking_mdp.py",
+          "snapshot_path": "inputs/frozen_upper/source/dual_bottle/tracking_mdp.py",
+          "sha256": "5e4bc8b80a930ff5beb5d21aa89b9209e23cbfb6a67e5aab072ff7243ba73ed5"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/inputs/grasp_seed.json",
+          "snapshot_path": "inputs/frozen_upper/source/inputs/grasp_seed.json",
+          "sha256": "55e9367b3acbd7c3fb0534eaf98173beb0fb6d1ff8a249e8b68e503e8fb4e227"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/inputs/office_assets/office_content_plane.usdc",
+          "snapshot_path": "inputs/frozen_upper/source/inputs/office_assets/office_content_plane.usdc",
+          "sha256": "56a3301cb8c78aa8d3f2fd68126f36ca8ea25777343f25619dca0e3e794a2389"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/inputs/office_assets/office_training_plane.usdc",
+          "snapshot_path": "inputs/frozen_upper/source/inputs/office_assets/office_training_plane.usdc",
+          "sha256": "1838acb8338814fbb3babfff02206c348b2b36362ff7c4adb4ed91d4ffcf37c7"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/inputs/rsi_reference_states.json",
+          "snapshot_path": "inputs/frozen_upper/source/inputs/rsi_reference_states.json",
+          "sha256": "8f5d44ebe233099900fac85d034247d87b4cd0f841e636982208ecb7437df291"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manifest.json",
+          "snapshot_path": "inputs/frozen_upper/source/manifest.json",
+          "sha256": "5650ca73f94d3ab6d41c2f59366b99fd4d0a1aad44a0dc0de67bd311dbf9a8ac"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/__init__.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/__init__.py",
+          "sha256": "299358052bf247cddf5052e216d5c5cb1a5fc37528c34c29e31240b14a19e737"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/export_motion_reference.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/export_motion_reference.py",
+          "sha256": "ade9f4b00b7e8df10c6200e4407ead26c906a9873af972777be086623802ce0a"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/export_rsi.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/export_rsi.py",
+          "sha256": "2ec21e2158e4f61002b4d301b2049e058158193cc4fdd9e4267e8aff89356679"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/feedback.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/feedback.py",
+          "sha256": "d1cf6533fb167f07eee739d89f33934a6363a4d755a8ef98bfc11584dac15f88"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/generate_seed.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/generate_seed.py",
+          "sha256": "5680708d87244f17cf98039e7d51367d32f6d676b68bfa3c12897c08025e62c4"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/grasp_frames.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/grasp_frames.py",
+          "sha256": "2a435c5eed6557a244d30164a0e0a3eaf9fe3225c327b08f66e313a712e63566"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/joint_mapping.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/joint_mapping.py",
+          "sha256": "2d50b273c3fee52bc5aac517e91966c58d4cfc81276f9ed7e7c8904a6b14678f"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/kinematics.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/kinematics.py",
+          "sha256": "f6dea926f1311f1825f93513b69d5a7ce571a5a284ea84155ecc56113ea5b618"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/media.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/media.py",
+          "sha256": "1a6080a00a406e256faab66ad049ba3852850aefad796a48a7e063da6443c1ba"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/observations.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/observations.py",
+          "sha256": "5684337eac882ba397dd2c61429a8807db9c937c00c60911e3d2d00c276c6f33"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/rewards.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/rewards.py",
+          "sha256": "f9f884271fa7ab46821ba9a2c200742362583e13e8e93df279a558c9794fd1b2"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/test_helpers.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/test_helpers.py",
+          "sha256": "7495b911e192e723bd2f6e05764fa91c8a5efa48248bb536d25bb0df41438e86"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/manipulation/validate_seed.py",
+          "snapshot_path": "inputs/frozen_upper/source/manipulation/validate_seed.py",
+          "sha256": "31e0fba3d7d3142eb247bad37d8e9dfa5c4ed8b4cba07ea101b2399347a6a6c3"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/motion_reference/__init__.py",
+          "snapshot_path": "inputs/frozen_upper/source/motion_reference/__init__.py",
+          "sha256": "da754936a05f7f8335b09bd2150c2b2bba3f71f2051d64e63e3640ffd5a8ef16"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/motion_reference/assemble_fullclip.py",
+          "snapshot_path": "inputs/frozen_upper/source/motion_reference/assemble_fullclip.py",
+          "sha256": "705e92b62bfec2d619f88a188a773d3622f7c5b0d83503f91b60aa3ac8a13407"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/motion_reference/contract.py",
+          "snapshot_path": "inputs/frozen_upper/source/motion_reference/contract.py",
+          "sha256": "1cf8b47e5949624cbad519fb5b79f30fb0c8cba2741b87bdc5f97ec06a798f44"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/motion_reference/download_model.py",
+          "snapshot_path": "inputs/frozen_upper/source/motion_reference/download_model.py",
+          "sha256": "aa075df0a3f54f9b6fb36d90501f4d7690d39fad07ad8b9ce62b8b876786d525"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/motion_reference/generate_route.py",
+          "snapshot_path": "inputs/frozen_upper/source/motion_reference/generate_route.py",
+          "sha256": "405c12710f7634c1e05e9bfb5fa0aca21cef12912725df0fbaee99fa609c07df"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/motion_reference/geometry.py",
+          "snapshot_path": "inputs/frozen_upper/source/motion_reference/geometry.py",
+          "sha256": "2b3c3422fb96c72b3ac8f78c429415de19dc7743c885711e5f329facc3aa0322"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/motion_reference/motionbricks_cpu.py",
+          "snapshot_path": "inputs/frozen_upper/source/motion_reference/motionbricks_cpu.py",
+          "sha256": "5f99e22d05e289f3d761c01f038eb825645a9798782e952533ba1bac10f806c3"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/native_training_view.py",
+          "snapshot_path": "inputs/frozen_upper/source/native_training_view.py",
+          "sha256": "c28836728f3caf727597d906a845c4a6f1270dcf13d133638fe3b67f0c6541a4"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/play_task.py",
+          "snapshot_path": "inputs/frozen_upper/source/play_task.py",
+          "sha256": "1e53421b4d59f26f1bd54ecd70c2fe2114b57e425f54090f10f1ae226e4fd010"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/policy_vec_wrapper.py",
+          "snapshot_path": "inputs/frozen_upper/source/policy_vec_wrapper.py",
+          "sha256": "091c2d791da4c6785eec290b40de70cabe837245b1aa331458bfdc5afba0bfed"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/pretrain_bc.py",
+          "snapshot_path": "inputs/frozen_upper/source/pretrain_bc.py",
+          "sha256": "819c6d4a5f82777ffbd3ecd1bc2cbccf506a55e32a59d6b9e9f86ab91fda7c93"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/__init__.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/__init__.py",
+          "sha256": "46c730178d3b7d2da9c2cb42fa9a8beb7897e5878b2311b01d59ee2fad9d38a5"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/check_cpu.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/check_cpu.py",
+          "sha256": "2967a515bbe4f03d4bfb04f24e2204d533bf563511eaff561469665402d3a1d6"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/controller.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/controller.py",
+          "sha256": "954752322c299602a71f97ad6d313ed78973b30a8d19abd742b6fe48cad0e3e8"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/env_cfg.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/env_cfg.py",
+          "sha256": "a93b121e2aaed1bd3ac6794018c2765421fe1ef8a611866b25ef0b4d2fb0f6b6"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/frozen_upper_policy.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/frozen_upper_policy.py",
+          "sha256": "b105e6c3b1d25a4e005022c6e04075ce92e88f2ca66bb0ab79dcc7fabfa45415"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/grip_enclosure.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/grip_enclosure.py",
+          "sha256": "ebf7a6f8fef065a4dad9422b3c2509ca0fc3dd454a24eb403dde22ea1b7698c1"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/loaded_walk_actions.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/loaded_walk_actions.py",
+          "sha256": "16506ebc0188f25bfb39d6aa0463ce37b6d823c71d59ace93126ae322297d53c"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/loaded_walk_check_cpu.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/loaded_walk_check_cpu.py",
+          "sha256": "9b69fb748e4d83848ff112b36aae3ff5df2dd5a9cce78ea25e50c6c4fdaa84f3"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/loaded_walk_curriculum.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/loaded_walk_curriculum.py",
+          "sha256": "eb581dc799f8eeea7c68d18465f5341d2f70e7a83a502f11ea4974335d9da7be"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/loaded_walk_env_cfg.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/loaded_walk_env_cfg.py",
+          "sha256": "5af254a5ef33b6d21ca65ce586a1f8fbc45482c6542f9e3134295f85ba5229da"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/loaded_walk_mdp.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/loaded_walk_mdp.py",
+          "sha256": "cfc171da60e6ada14fc0ed32a86e93aae68d31d40f8629748765836121324df8"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/loaded_walk_ppo.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/loaded_walk_ppo.py",
+          "sha256": "8b0163e6c6a13a25f31a0bbf32e37779a30caaf8a41e3287ec422bc73f5c0888"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/loaded_walk_schema.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/loaded_walk_schema.py",
+          "sha256": "50f11837e04ec8ba8b0f21ed25049c3c7adf9828b61c213dfb49c7593cf6aeb9"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/mdp.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/mdp.py",
+          "sha256": "1d87fa2cc9ebdde93835516a58fa6239610e6c449bd23a9e419ee9f9d98446d3"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/pick_reset_randomization.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/pick_reset_randomization.py",
+          "sha256": "307009847e27b61da078f5dbb8d2e2f8fce52177dfa2d84c1c4e4c7e4e7d2efa"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/schema.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/schema.py",
+          "sha256": "f6a4e27fc4bb7a07c2e0c599783a9759dfb403184e6b6d567471782d9bc8ee53"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/smooth_navigation.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/smooth_navigation.py",
+          "sha256": "e4bc3bfe0dfbb6d8e1d55e43f930507802154fa2bf5c42a92466b8720a5d636c"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/smooth_route.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/smooth_route.py",
+          "sha256": "c85adf232e01c4b7fd4e97f3072e842715ceced5db63c52e95d3f59dc26069a3"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/smooth_route_check_cpu.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/smooth_route_check_cpu.py",
+          "sha256": "d34f1f67926d4de49e6fa633d5359f4e07a41ec50cfcf4272ef9f2feecbf7d63"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/single_bottle/waist_balance.py",
+          "snapshot_path": "inputs/frozen_upper/source/single_bottle/waist_balance.py",
+          "sha256": "fa885d5ff249479a1658fe3b1df6f39a25c32a28562d8eac396c5550e6a601bb"
+        },
+        {
+          "original_path": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/source/train_task.py",
+          "snapshot_path": "inputs/frozen_upper/source/train_task.py",
+          "sha256": "733e400c3d353149f6fafff53108c9e9f44156e6de959469ed5b806194be97af"
+        }
+      ]
+    }
+  },
+  "logger": "tensorboard",
+  "network_experiment_logging": false,
+  "log_dir": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096",
+  "task": "Saferobot-RightBottle-PickLoadedWalk-v0",
+  "stage": 4,
+  "task_scope": "Natural tabletop frozen upper pick -> verified compact hold -> trained bounded leg residual route -> stationary stop",
+  "task_final_phase": null,
+  "resume_checkpoint": null,
+  "checkpoint_sha256": null,
+  "skill_name": "right_pick_loaded_walk",
+  "independent_skill_policy": true,
+  "motion_tracking_enabled": false,
+  "animation_reference_enabled": false,
+  "reference_role": "Natural tabletop fixed upper controller and physical payload feedback; learned leg residual around frozen AGILE teacher.",
+  "full_delivery_success": false,
+  "task_family": "right_loaded_walk",
+  "target_hand": "right",
+  "target_bottle_index": 1,
+  "left_arm_role": "Natural relaxed posture; no left-bottle grasp target.",
+  "full_pick_carry_stop_validated": false,
+  "learned_lower_residual": true,
+  "policy_observation_kind": "right_bottle_loaded_walk_v1",
+  "frozen_upper_source": "frozen_pick_policy",
+  "frozen_upper_checkpoint": "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096/source/inputs/frozen_upper/model_593.pt",
+  "frozen_upper_checkpoint_sha256": "332571460357392b9dfa0984e1892deb4652230d21e95dd863d28e5a4e8f5d64",
+  "upper_policy_optimized": false,
+  "effective_seed": 42,
+  "strict_checkpoint_restore": false,
+  "checkpoint_mapping_verified": false,
+  "frozen_source_restore": false,
+  "configuration_mode": "same_task_actor_only_warmstart",
+  "configuration_derivation": {
+    "mode": "same_task_actor_only_warmstart",
+    "parent_checkpoint": "/home/ly/saferobot/training/logs/migrations/20261112_loaded_walk_v8_upper593_adapt/lower_parent25/model_25.pt",
+    "parent_checkpoint_sha256": "6d600231f87c0b9953038d440fb9c454231f253f9f2f049441f14120c02c166e",
+    "parent_source_manifest_sha256": "acdaef0eb96b7c8533b17ca6d18bc4e38fe80762bc327508254f8c15ade7c326",
+    "environment_diff": [
+      {
+        "path": "frozen_upper_checkpoint",
+        "before": "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v7_low_noise/2026-11-12_16-09-02-451658_skills_carry_round00_parallel4096/source/inputs/frozen_upper/model_49.pt",
+        "after": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/model_593.pt"
+      },
+      {
+        "path": "frozen_upper_checkpoint_sha256",
+        "before": "5f02a09a76b0e7069a1ffd03cbcf16fdda4b1b8632b0f50e14c5e9f5fc5d025e",
+        "after": "332571460357392b9dfa0984e1892deb4652230d21e95dd863d28e5a4e8f5d64"
+      },
+      {
+        "path": "loaded_walk_waist_balance_feedback_frame",
+        "before_present": false,
+        "after_present": true,
+        "before": null,
+        "after": "root"
+      },
+      {
+        "path": "right_pick_reset_randomization_enabled",
+        "before_present": false,
+        "after_present": true,
+        "before": null,
+        "after": false
+      },
+      {
+        "path": "right_training_revision",
+        "before": "right_loaded_walk_v7_low_noise",
+        "after": "right_loaded_walk_v8_upper593_adapt"
+      },
+      {
+        "path": "rsi_room_asset_path",
+        "before": "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v7_low_noise/2026-11-12_16-09-02-451658_skills_carry_round00_parallel4096/source/inputs/office_assets/office_training_plane.usdc",
+        "after": "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_training_plane.usdc"
+      },
+      {
+        "path": "rsi_room_asset_sha256./home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_content_plane.usdc",
+        "before_present": false,
+        "after_present": true,
+        "before": null,
+        "after": "895810413521bbf7d378af36b40f29ab19615caeaa8df26194b5e9dff36e0222"
+      },
+      {
+        "path": "rsi_room_asset_sha256./home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_training_plane.usdc",
+        "before_present": false,
+        "after_present": true,
+        "before": null,
+        "after": "1838acb8338814fbb3babfff02206c348b2b36362ff7c4adb4ed91d4ffcf37c7"
+      },
+      {
+        "path": "rsi_room_asset_sha256./home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v7_low_noise/2026-11-12_16-09-02-451658_skills_carry_round00_parallel4096/source/inputs/office_assets/office_content_plane.usdc",
+        "before_present": true,
+        "after_present": false,
+        "before": "895810413521bbf7d378af36b40f29ab19615caeaa8df26194b5e9dff36e0222",
+        "after": null
+      },
+      {
+        "path": "rsi_room_asset_sha256./home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v7_low_noise/2026-11-12_16-09-02-451658_skills_carry_round00_parallel4096/source/inputs/office_assets/office_training_plane.usdc",
+        "before_present": true,
+        "after_present": false,
+        "before": "1838acb8338814fbb3babfff02206c348b2b36362ff7c4adb4ed91d4ffcf37c7",
+        "after": null
+      },
+      {
+        "path": "scene.office.spawn.usd_path",
+        "before": "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v7_low_noise/2026-11-12_16-09-02-451658_skills_carry_round00_parallel4096/source/inputs/office_assets/office_training_plane.usdc",
+        "after": "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_training_plane.usdc"
+      }
+    ],
+    "agent_diff": [
+      {
+        "path": "experiment_name",
+        "before": "saferobot_right_loaded_walk_v7_low_noise",
+        "after": "saferobot_right_loaded_walk_v8_upper593_adapt"
+      },
+      {
+        "path": "max_iterations",
+        "before": 100,
+        "after": 3000
+      },
+      {
+        "path": "run_name",
+        "before": "skills_carry_round00_parallel4096",
+        "after": ""
+      }
+    ],
+    "warm_start_mapping_verified": true,
+    "optimizer_loaded": false,
+    "reference_tracking": false,
+    "full_delivery_success": false,
+    "source_file_diff": [
+      {
+        "path": "play_task.py",
+        "before": "2ed3fe0ebe57b148eac8fd363891217bc13d1e4da1f032480b7ab255933f7916",
+        "after": "1e53421b4d59f26f1bd54ecd70c2fe2114b57e425f54090f10f1ae226e4fd010"
+      },
+      {
+        "path": "single_bottle/controller.py",
+        "before": "3d80d0ae16868df612b5808e7ce3aae57aa2d9b244768e24ad106dbd5566d54a",
+        "after": "954752322c299602a71f97ad6d313ed78973b30a8d19abd742b6fe48cad0e3e8"
+      },
+      {
+        "path": "single_bottle/env_cfg.py",
+        "before": "0ab0ff0ca6dbf34c5550da92d387becf92f0e682def36f7ae8a2b0517f3c7e8a",
+        "after": "24864e5a2b7f028ae83d74075ed3a1632fa17654535128e161a5642a9c417f9c"
+      },
+      {
+        "path": "single_bottle/loaded_walk_env_cfg.py",
+        "before": "36686154c512d1db6c948a656b7f393da1aa6c013eb99f62e9e0ed00e34750a0",
+        "after": "feaca0fdd0c685df0b7837a658efc7f27c2cc2927dffacec78213eb7e1a3a272"
+      },
+      {
+        "path": "single_bottle/mdp.py",
+        "before": "275e5ef29406d293ff4a701c6716497fe25d42eca09c4738c694e5f089e61092",
+        "after": "1d87fa2cc9ebdde93835516a58fa6239610e6c449bd23a9e419ee9f9d98446d3"
+      },
+      {
+        "path": "single_bottle/pick_reset_randomization.py",
+        "before_present": false,
+        "after_present": true,
+        "before": null,
+        "after": "307009847e27b61da078f5dbb8d2e2f8fce52177dfa2d84c1c4e4c7e4e7d2efa"
+      },
+      {
+        "path": "single_bottle/waist_balance.py",
+        "before": "c2003a133e6c5087f851978f380c5ec4955435a09a0223d3265f55c04211529e",
+        "after": "fa885d5ff249479a1658fe3b1df6f39a25c32a28562d8eac396c5550e6a601bb"
+      },
+      {
+        "path": "train_task.py",
+        "before": "00a92940ef2f9cd0d8c3980069c9867046e00de2d0777cd58efb0e6ee10f35b0",
+        "after": "733e400c3d353149f6fafff53108c9e9f44156e6de959469ed5b806194be97af"
+      }
+    ],
+    "parent_reward_semantics": {
+      "version": "right_loaded_walk_reward_units_v2_roll_stability",
+      "finite_returns": {
+        "route_progress_per_m": 60.0,
+        "yaw_progress_per_rad": 15.0,
+        "waypoint": 10.0,
+        "success": 500.0,
+        "physical_failure": -2000.0
+      },
+      "maximum_running_cost_per_s": 12.0,
+      "episode_horizon_s": 150.0,
+      "manager_dt_conversion": "finite_returns/step_dt + running_rates; manager multiplies once",
+      "early_failure_bound": "2000 > 150*12; avoidable bounded running costs cannot pay for physical failure",
+      "torso_roll_target_scale_deg": 6.0,
+      "torso_roll_rate_scale_rad_s": 0.3,
+      "lateral_stability_change": "Additional bounded torso roll and roll-rate costs; actual route-progress reward retained so standing is not task completion",
+      "standing_reward": 0.0,
+      "upper_source": "fixed pretrained upper policy or explicit analytic ablation",
+      "uniform_learner_reward_scale": 0.01,
+      "scope": "Uniform numerical scale; original physical success and failure definitions retained"
+    },
+    "new_reward_semantics": {
+      "version": "right_loaded_walk_reward_units_v2_roll_stability",
+      "finite_returns": {
+        "route_progress_per_m": 60.0,
+        "yaw_progress_per_rad": 15.0,
+        "waypoint": 10.0,
+        "success": 500.0,
+        "physical_failure": -2000.0
+      },
+      "maximum_running_cost_per_s": 12.0,
+      "episode_horizon_s": 150.0,
+      "manager_dt_conversion": "finite_returns/step_dt + running_rates; manager multiplies once",
+      "early_failure_bound": "2000 > 150*12; avoidable bounded running costs cannot pay for physical failure",
+      "torso_roll_target_scale_deg": 6.0,
+      "torso_roll_rate_scale_rad_s": 0.3,
+      "lateral_stability_change": "Additional bounded torso roll and roll-rate costs; actual route-progress reward retained so standing is not task completion",
+      "standing_reward": 0.0,
+      "upper_source": "fixed pretrained upper policy or explicit analytic ablation",
+      "uniform_learner_reward_scale": 0.01,
+      "scope": "Uniform numerical scale; original physical success and failure definitions retained"
+    },
+    "critic_loaded": false,
+    "fresh_critic_and_optimizer_required": true,
+    "parent_iteration": 25,
+    "transferred": [
+      "actor_parameters",
+      "actor_observation_normalizer"
+    ],
+    "fresh": [
+      "critic_parameters",
+      "privileged_observation_normalizer",
+      "reward_value_normalization",
+      "ppo_optimizer",
+      "iteration_counter"
+    ],
+    "reward_normalizer_loaded": false,
+    "exploration_std_reset": {
+      "value": 0.03,
+      "noise_std_type": "scalar",
+      "source": "new_policy_config"
+    },
+    "initial_iteration": 0,
+    "actor_tensor_count": 8,
+    "critic_observation_stream": "shared_actor_normalized_observations",
+    "normalizer_note": "With no separate critic observation group, RSL feeds actor-normalized observations to the fresh critic; input normalization is not value/reward normalization."
+  },
+  "derived_training_cfg_file": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096/params/env.yaml",
+  "parent_source": null,
+  "parent_training_report": null,
+  "parent_source_manifest_sha256": null,
+  "executed_train_entry": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/train_task.py",
+  "executed_train_entry_sha256": "733e400c3d353149f6fafff53108c9e9f44156e6de959469ed5b806194be97af",
+  "restoration_helper": "/home/ly/saferobot/training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/play_task.py",
+  "restoration_helper_sha256": "1e53421b4d59f26f1bd54ecd70c2fe2114b57e425f54090f10f1ae226e4fd010",
+  "hardware_bounds_enabled": true,
+  "control_domain_override": false,
+  "frozen_input_path_overrides": {
+    "frozen_upper_checkpoint": {
+      "before": "/home/ly/saferobot/training/logs/migrations/20261112_right_pick_robust_reset_v1/strict_continuation_20261112T105122Z/parent593_preservation/model_593.pt",
+      "after": "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096/source/inputs/frozen_upper/model_593.pt",
+      "sha256": "332571460357392b9dfa0984e1892deb4652230d21e95dd863d28e5a4e8f5d64"
+    },
+    "rsi_room_asset_path": {
+      "before": "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_training_plane.usdc",
+      "after": "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096/source/inputs/office_assets/office_training_plane.usdc"
+    },
+    "rsi_room_asset_sha256": {
+      "before": {
+        "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_training_plane.usdc": "1838acb8338814fbb3babfff02206c348b2b36362ff7c4adb4ed91d4ffcf37c7",
+        "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_content_plane.usdc": "895810413521bbf7d378af36b40f29ab19615caeaa8df26194b5e9dff36e0222"
+      },
+      "after": {
+        "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096/source/inputs/office_assets/office_training_plane.usdc": "1838acb8338814fbb3babfff02206c348b2b36362ff7c4adb4ed91d4ffcf37c7",
+        "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096/source/inputs/office_assets/office_content_plane.usdc": "895810413521bbf7d378af36b40f29ab19615caeaa8df26194b5e9dff36e0222"
+      }
+    },
+    "scene.office.spawn.usd_path": {
+      "before": "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_training_plane.usdc",
+      "after": "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096/source/inputs/office_assets/office_training_plane.usdc"
+    }
+  },
+  "hardware_action_domain": {
+    "kind": "right_bottle_loaded_leg_residual_v1",
+    "action_order": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint"
+    ],
+    "raw_lower": [
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "raw_upper": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "residual_bound_rad": 0.1,
+    "residual_slew_rad_s": 0.5,
+    "residual_blend_s": 0.5
+  },
+  "motor_hardware_domain_is_separate": true,
+  "hardware_domain_implementation": "task_internal",
+  "frozen_upper_provider": {
+    "checkpoint": "/home/ly/saferobot/training/logs/rsl_rl/saferobot_right_loaded_walk_v8_upper593_adapt/2026-11-12_19-28-56-260037_skills_carry_round00_parallel4096/source/inputs/frozen_upper/model_593.pt",
+    "checkpoint_sha256": "332571460357392b9dfa0984e1892deb4652230d21e95dd863d28e5a4e8f5d64",
+    "source_manifest_sha256": "5650ca73f94d3ab6d41c2f59366b99fd4d0a1aad44a0dc0de67bd311dbf9a8ac",
+    "parent_task": "Saferobot-RightBottle-Pick-v0",
+    "parent_iteration": 593,
+    "upper_observation_dimension": 151,
+    "upper_action_dimension": 8,
+    "optimizer_loaded": false,
+    "normalization_updates_enabled": false,
+    "handoff": "last executed bounded upper8 retained on first physical phase4; no action jump",
+    "scope": "Frozen learned pickup actor; conditional holding controller thereafter, no complete-route claim"
+  },
+  "loaded_walk_optimizer": {
+    "implementation": "LoadedWalkMaskedPPO",
+    "source_sha256": "8b0163e6c6a13a25f31a0bbf32e37779a30caaf8a41e3287ec422bc73f5c0888",
+    "actor_credit": "only physically enabled pre-step decisions",
+    "critic_credit": "all trajectory transitions",
+    "uniform_reward_scale": 0.01
+  },
+  "initialization": {
+    "applied": false,
+    "reason": "Exact parent actor mean/input normalization; fresh critic and optimizer; exploration std from new policy config."
+  },
+  "actor_only_warm_start": {
+    "mode": "same_task_actor_only_warmstart",
+    "parent_checkpoint": "/home/ly/saferobot/training/logs/migrations/20261112_loaded_walk_v8_upper593_adapt/lower_parent25/model_25.pt",
+    "parent_checkpoint_sha256": "6d600231f87c0b9953038d440fb9c454231f253f9f2f049441f14120c02c166e",
+    "parent_iteration": 25,
+    "transferred": [
+      "actor_parameters",
+      "actor_observation_normalizer"
+    ],
+    "fresh": [
+      "critic_parameters",
+      "privileged_observation_normalizer",
+      "reward_value_normalization",
+      "ppo_optimizer",
+      "iteration_counter"
+    ],
+    "optimizer_loaded": false,
+    "critic_loaded": false,
+    "reward_normalizer_loaded": false,
+    "exploration_std_reset": {
+      "value": 0.03,
+      "noise_std_type": "scalar",
+      "source": "new_policy_config"
+    },
+    "initial_iteration": 0,
+    "actor_tensor_count": 8,
+    "critic_observation_stream": "shared_actor_normalized_observations",
+    "normalizer_note": "With no separate critic observation group, RSL feeds actor-normalized observations to the fresh critic; input normalization is not value/reward normalization."
+  },
+  "warm_start_parent_iteration": 25,
+  "curriculum_difficulty_restore": {
+    "restored": false,
+    "reason": "explicit new-code initialization or actor-only warm-start"
+  },
+  "exploration_std_override": null,
+  "observation_dimension": 143,
+  "action_dimension": 12,
+  "num_envs": 4096,
+  "control_dt": 0.02,
+  "initial_iteration": 0,
+  "ppo_updates_requested": 100
+}

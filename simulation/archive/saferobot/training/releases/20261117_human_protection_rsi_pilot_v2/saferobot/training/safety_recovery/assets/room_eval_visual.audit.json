@@ -1,0 +1,59 @@
+{
+  "status": "PASS_EXACT_PHYSICS",
+  "CPU_USD_only": true,
+  "Kit_started": false,
+  "training_room": "/home/ly/saferobot/training/releases/20261116_safety_parallel_contact_continuity_v1/saferobot/training/safety_recovery/assets/room_training_collision.usdc",
+  "approved_visual_source": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/room_frozen.usdc",
+  "input_sha256": {
+    "/home/ly/saferobot/training/releases/20261116_safety_parallel_contact_continuity_v1/saferobot/training/safety_recovery/assets/room_training_collision.usdc": "1272ad879b00838e1598b9db391b1ce087ee675858ed2db272bef73a1e3c8a6d",
+    "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/room_frozen.usdc": "221ea6f993e4c138a45b5658b1f88a851c5010ed10e19d3091a4f44bcc85f15d",
+    "/home/ly/saferobot/training/releases/20261116_safety_parallel_contact_continuity_v1/saferobot/training/safety_recovery/build_training_scene.py": "a4fad9a75eefb3850ff2c3e464ffebda0fe662dcce3f19fcaf30e7d0964b5428"
+  },
+  "implementation_sha256": "d37c1bbf4bfb8d57c541e64a64bf60f42eb6172f5262cb1be6d4a6fd7f4c8a0a",
+  "output": "/home/ly/saferobot/training/safety_recovery/assets/room_eval_visual.usdc",
+  "output_sha256": "94b887bfd4babe42bfa6a7863e69f34e270c116857a77a9a48f0663a8d5ca3c4",
+  "checks": {
+    "training_physics_signature_exact": true,
+    "collision_geometry_exact": true,
+    "resolved_physics_material_paths_schemas_values_exact": true,
+    "serialized_export_reverified": true,
+    "original_inputs_unchanged": true,
+    "zero_external_prim_references": true
+  },
+  "physics_counts": {
+    "prims": 743,
+    "enabled_colliders": 253,
+    "rigid_bodies": 28,
+    "joints": 25,
+    "enabled_collider_types": {
+      "Mesh": 1,
+      "Cube": 208,
+      "Cylinder": 33,
+      "Capsule": 11
+    },
+    "local_floor_cells": 8
+  },
+  "evaluation_counts": {
+    "prims": 1277,
+    "enabled_colliders": 253,
+    "rigid_bodies": 28,
+    "joints": 25,
+    "enabled_collider_types": {
+      "Mesh": 1,
+      "Cube": 208,
+      "Cylinder": 33,
+      "Capsule": 11
+    },
+    "local_floor_cells": 8
+  },
+  "restored_visual_counts": {
+    "meshes": 385,
+    "materials": 46,
+    "shaders": 77,
+    "skel_roots": 1,
+    "skeletons": 1,
+    "skel_animations": 1
+  },
+  "removed_out_of_training_domain_cells": 2542,
+  "scope": "Approved full-room visuals/materials/skin only; frozen training collider partition/filteredPairs/poses/masses/drives/materials remain authoritative. Runtime skinning/lighting/bottle PBR are separate evaluation-render concerns."
+}

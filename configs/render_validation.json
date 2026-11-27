@@ -1,0 +1,80 @@
+{
+  "full_frames": 2801,
+  "duration_s": 112.04,
+  "full_decode": "PASS",
+  "chapter_comparison": [
+    {
+      "chapter": "rsi_state_memory",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "rsi_action",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "bridge_original_task_0to55_to_shared_approach",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "original_task_0to55",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "bridge_protection_value_map_to_rsi_state_memory",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "protection_value_map",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "bridge_rsi_state_memory_to_selection",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "bridge_baseline_action_to_rsi_action",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "bridge_simulation_branches_to_baseline_action",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "shared_approach",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "selection",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "human_first_recovery_v6",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "interactive_physics",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "baseline_action",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "real2sim",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "load_original",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "simulation_branches",
+      "original_bytes_identical": true
+    },
+    {
+      "chapter": "bridge_rsi_action_to_protection_value_map",
+      "original_bytes_identical": true
+    }
+  ],
+  "memory_refinement_identical": true
+}

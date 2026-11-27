@@ -1,0 +1,42 @@
+{
+  "schema": "saferobot.paired_protection_cases.v1",
+  "initialization": "observable49",
+  "rsi_at_evaluation": false,
+  "duration_s": 8.0,
+  "disturbance": "native fixed_difficulty multiplies pinned source49 schedule; direction/timing/waveform unchanged",
+  "intervention_delay_s": null,
+  "delay_status": "unsupported by native interface; no synthetic waveform shift",
+  "actual_training_strengths": [
+    1.0
+  ],
+  "test_cases": [
+    {
+      "id": "boundary_strength100",
+      "split": "evaluation_boundary",
+      "fixed_difficulty": 1.0,
+      "seed": 191,
+      "training_relation": "in_training_intensity"
+    },
+    {
+      "id": "boundary_strength125",
+      "split": "evaluation_boundary",
+      "fixed_difficulty": 1.25,
+      "seed": 191,
+      "training_relation": "untrained_higher_intensity"
+    },
+    {
+      "id": "boundary_strength150",
+      "split": "evaluation_boundary",
+      "fixed_difficulty": 1.5,
+      "seed": 191,
+      "training_relation": "untrained_higher_intensity"
+    }
+  ],
+  "comparison_labels": [
+    "zero_reflex",
+    "actor130_hybrid_unretrained",
+    "stand_hold_no_rsi_trained",
+    "stand_hold_rsi_trained"
+  ],
+  "scope": "Predeclared one-dimensional intensity boundary slice [1.0,1.25,1.5] at one original49 observable cold reset and one seed. Intensity1.0 is the actual fixed training condition;1.25/1.5 were not trained. Direction, timing and sampled waveform are unchanged; only native schedule amplitude is scaled. Compare models case-by-case using the same source, initial state, solver and three-env layout. Run this declared slice once for parent, with no outcome-driven expansion or parameter selection. Not a population robustness rate."
+}

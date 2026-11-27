@@ -1,0 +1,30 @@
+{
+  "status": "CPU_COMPILE_AND_PURE_MOCK_PASS",
+  "Kit_started": false,
+  "new_flag_default": false,
+  "waist_real_joint_controller_candidate_not_trained": true,
+  "cases": [
+    {
+      "flag": "false",
+      "cfg": false
+    },
+    {
+      "flag": "true",
+      "cfg": true
+    }
+  ],
+  "fixed_old_diagnostic_fields_unchanged": true,
+  "native_telemetry_added": [
+    "rootquat",
+    "torsoquat",
+    "waist actualq/qd",
+    "waist issuedtarget",
+    "waist pendingtarget"
+  ],
+  "files": {
+    "evaluate_checkpoint.py": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+    "controller_configuration.py": "efe1689e86de6c947df7372d8e0513e509fb8a9cfdf1115d0ad2a20cbae90966",
+    "entry.py": "2682398eb0610aca1f1772902b6dab1d8ce1f0f710e7714ba7072ca5274bb3da"
+  },
+  "base_v1_files_unchanged": true
+}

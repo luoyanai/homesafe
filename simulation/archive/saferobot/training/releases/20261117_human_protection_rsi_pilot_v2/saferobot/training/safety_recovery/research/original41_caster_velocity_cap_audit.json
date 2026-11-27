@@ -1,0 +1,250 @@
+{
+  "source_trace": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/physical_trace.jsonl",
+  "sha256": "95f69ef5d8f3a035b956c4772586af1677d5108df16ea09b944f39997bf939a7",
+  "trace_rows": 3367,
+  "missing_rows": 0,
+  "nonfinite_projections": 0,
+  "duration_s": 67.34,
+  "first_floor_trigger_s": 50.24,
+  "first_person_contact_s": 51.7,
+  "method": "STREAMED JSONL. qdot=dot(omega_child-omega_parent, rotate(parent quaternion*USD localRot0, USDjointaxis)); norm(relativeomega) is independent upper bound. Native parent/child names and joint axes from original frozenUSD. Frame quaternions normalized; no simulation.",
+  "peaks_by_phase": {
+    "normal_before_floor": {
+      "Swivel0": {
+        "max_abs_qdot_rad_s": 2.765311209456618,
+        "relative_omega_norm_upper_bound_rad_s": 2.76531120945664,
+        "time_s": 0.16
+      },
+      "Axle0": {
+        "max_abs_qdot_rad_s": 4.353298657684278,
+        "relative_omega_norm_upper_bound_rad_s": 4.353298657684279,
+        "time_s": 0.1
+      },
+      "Swivel1": {
+        "max_abs_qdot_rad_s": 4.088026505264751,
+        "relative_omega_norm_upper_bound_rad_s": 4.0880265052647875,
+        "time_s": 0.16
+      },
+      "Axle1": {
+        "max_abs_qdot_rad_s": 4.483983880412943,
+        "relative_omega_norm_upper_bound_rad_s": 4.483983880412959,
+        "time_s": 0.12
+      },
+      "Swivel2": {
+        "max_abs_qdot_rad_s": 5.0793886101507235,
+        "relative_omega_norm_upper_bound_rad_s": 5.079388610150764,
+        "time_s": 0.16
+      },
+      "Axle2": {
+        "max_abs_qdot_rad_s": 3.900602828054494,
+        "relative_omega_norm_upper_bound_rad_s": 3.9006028280545046,
+        "time_s": 0.14
+      },
+      "Swivel3": {
+        "max_abs_qdot_rad_s": 3.0770615053811596,
+        "relative_omega_norm_upper_bound_rad_s": 3.0770615053811885,
+        "time_s": 0.16
+      },
+      "Axle3": {
+        "max_abs_qdot_rad_s": 11.640565301446747,
+        "relative_omega_norm_upper_bound_rad_s": 11.640565301446752,
+        "time_s": 0.16
+      },
+      "Swivel4": {
+        "max_abs_qdot_rad_s": 2.0032190882709218,
+        "relative_omega_norm_upper_bound_rad_s": 2.00321908827094,
+        "time_s": 0.16
+      },
+      "Axle4": {
+        "max_abs_qdot_rad_s": 4.104044005727736,
+        "relative_omega_norm_upper_bound_rad_s": 4.104044005727747,
+        "time_s": 0.12
+      }
+    },
+    "floor_before_person_contact": {
+      "Swivel0": {
+        "max_abs_qdot_rad_s": 1.3035407941819463,
+        "relative_omega_norm_upper_bound_rad_s": 1.3035407941819526,
+        "time_s": 51.54
+      },
+      "Axle0": {
+        "max_abs_qdot_rad_s": 2.236501018500135,
+        "relative_omega_norm_upper_bound_rad_s": 2.2365010185001366,
+        "time_s": 51.34
+      },
+      "Swivel1": {
+        "max_abs_qdot_rad_s": 1.3707310111669537,
+        "relative_omega_norm_upper_bound_rad_s": 1.3707310111669675,
+        "time_s": 51.34
+      },
+      "Axle1": {
+        "max_abs_qdot_rad_s": 2.2253712411711266,
+        "relative_omega_norm_upper_bound_rad_s": 2.2253712411711284,
+        "time_s": 51.54
+      },
+      "Swivel2": {
+        "max_abs_qdot_rad_s": 0.758773997499954,
+        "relative_omega_norm_upper_bound_rad_s": 0.7587739974999607,
+        "time_s": 51.34
+      },
+      "Axle2": {
+        "max_abs_qdot_rad_s": 1.279431786319167,
+        "relative_omega_norm_upper_bound_rad_s": 1.279431786319167,
+        "time_s": 51.54
+      },
+      "Swivel3": {
+        "max_abs_qdot_rad_s": 0.807558266447965,
+        "relative_omega_norm_upper_bound_rad_s": 0.807558266447971,
+        "time_s": 51.54
+      },
+      "Axle3": {
+        "max_abs_qdot_rad_s": 0.7176442589641973,
+        "relative_omega_norm_upper_bound_rad_s": 0.717644258964201,
+        "time_s": 51.160000000000004
+      },
+      "Swivel4": {
+        "max_abs_qdot_rad_s": 0.34990888647820284,
+        "relative_omega_norm_upper_bound_rad_s": 0.3499088864782055,
+        "time_s": 51.54
+      },
+      "Axle4": {
+        "max_abs_qdot_rad_s": 5.557798155128723,
+        "relative_omega_norm_upper_bound_rad_s": 5.557798155128725,
+        "time_s": 51.36
+      }
+    },
+    "contact_and_reaction": {
+      "Swivel0": {
+        "max_abs_qdot_rad_s": 5.729631080870887,
+        "relative_omega_norm_upper_bound_rad_s": 5.729631080870912,
+        "time_s": 52.64
+      },
+      "Axle0": {
+        "max_abs_qdot_rad_s": 12.193209466189838,
+        "relative_omega_norm_upper_bound_rad_s": 12.193209466189954,
+        "time_s": 52.64
+      },
+      "Swivel1": {
+        "max_abs_qdot_rad_s": 5.017050215193491,
+        "relative_omega_norm_upper_bound_rad_s": 5.017050215193526,
+        "time_s": 52.620000000000005
+      },
+      "Axle1": {
+        "max_abs_qdot_rad_s": 2.1330477291703653,
+        "relative_omega_norm_upper_bound_rad_s": 2.133047729170394,
+        "time_s": 64.46000000000001
+      },
+      "Swivel2": {
+        "max_abs_qdot_rad_s": 5.073539751102752,
+        "relative_omega_norm_upper_bound_rad_s": 5.073539751102792,
+        "time_s": 52.620000000000005
+      },
+      "Axle2": {
+        "max_abs_qdot_rad_s": 2.632190699600845,
+        "relative_omega_norm_upper_bound_rad_s": 2.6321906996008773,
+        "time_s": 52.660000000000004
+      },
+      "Swivel3": {
+        "max_abs_qdot_rad_s": 12.985439915148595,
+        "relative_omega_norm_upper_bound_rad_s": 12.985439915148687,
+        "time_s": 52.660000000000004
+      },
+      "Axle3": {
+        "max_abs_qdot_rad_s": 12.612133011573244,
+        "relative_omega_norm_upper_bound_rad_s": 12.61213301157339,
+        "time_s": 52.660000000000004
+      },
+      "Swivel4": {
+        "max_abs_qdot_rad_s": 7.980447461749587,
+        "relative_omega_norm_upper_bound_rad_s": 7.980447461749644,
+        "time_s": 52.64
+      },
+      "Axle4": {
+        "max_abs_qdot_rad_s": 8.771401478142263,
+        "relative_omega_norm_upper_bound_rad_s": 8.771401478142435,
+        "time_s": 52.64
+      }
+    },
+    "all": {
+      "Swivel0": {
+        "max_abs_qdot_rad_s": 5.729631080870887,
+        "relative_omega_norm_upper_bound_rad_s": 5.729631080870912,
+        "time_s": 52.64
+      },
+      "Axle0": {
+        "max_abs_qdot_rad_s": 12.193209466189838,
+        "relative_omega_norm_upper_bound_rad_s": 12.193209466189954,
+        "time_s": 52.64
+      },
+      "Swivel1": {
+        "max_abs_qdot_rad_s": 5.017050215193491,
+        "relative_omega_norm_upper_bound_rad_s": 5.017050215193526,
+        "time_s": 52.620000000000005
+      },
+      "Axle1": {
+        "max_abs_qdot_rad_s": 4.483983880412943,
+        "relative_omega_norm_upper_bound_rad_s": 4.483983880412959,
+        "time_s": 0.12
+      },
+      "Swivel2": {
+        "max_abs_qdot_rad_s": 5.0793886101507235,
+        "relative_omega_norm_upper_bound_rad_s": 5.079388610150764,
+        "time_s": 0.16
+      },
+      "Axle2": {
+        "max_abs_qdot_rad_s": 3.900602828054494,
+        "relative_omega_norm_upper_bound_rad_s": 3.9006028280545046,
+        "time_s": 0.14
+      },
+      "Swivel3": {
+        "max_abs_qdot_rad_s": 12.985439915148595,
+        "relative_omega_norm_upper_bound_rad_s": 12.985439915148687,
+        "time_s": 52.660000000000004
+      },
+      "Axle3": {
+        "max_abs_qdot_rad_s": 12.612133011573244,
+        "relative_omega_norm_upper_bound_rad_s": 12.61213301157339,
+        "time_s": 52.660000000000004
+      },
+      "Swivel4": {
+        "max_abs_qdot_rad_s": 7.980447461749587,
+        "relative_omega_norm_upper_bound_rad_s": 7.980447461749644,
+        "time_s": 52.64
+      },
+      "Axle4": {
+        "max_abs_qdot_rad_s": 8.771401478142263,
+        "relative_omega_norm_upper_bound_rad_s": 8.771401478142435,
+        "time_s": 52.64
+      }
+    }
+  },
+  "global_peak_joint": "Swivel3",
+  "global_peak_rad_s": 12.985439915148595,
+  "global_relative_omega_norm_upper_bound_rad_s": 12.985439915148687,
+  "proposed_cap_rad_s": 100.0,
+  "cap_to_recorded_peak_ratio": 7.70093278729369,
+  "cap_to_recorded_norm_bound_ratio": 7.700932787293635,
+  "wheel_radius_m": 0.035,
+  "cap_wheel_tangential_speed_m_s": 3.5,
+  "limitations": [
+    "20ms sampled trace cannot bound unseen5ms substep peaks.",
+    "100rad/s is a disclosed new numerical/mechanical joint velocity bound, not unchanged original physical model.",
+    "Use same cap for baseline and trained evaluation; do not claim cap cannot engage under novel policy impacts."
+  ],
+  "asset_modified": false,
+  "Kit_started": false,
+  "snapshot49_joint_velocity_rad_s": {
+    "Axle0": -0.009543916892558313,
+    "Axle1": 0.05827363222967037,
+    "Axle2": 0.2761501625123503,
+    "Axle3": 0.053084283745359735,
+    "Axle4": 0.08729063767276643,
+    "Swivel0": 0.0360819902271257,
+    "Swivel1": 0.24676722101882057,
+    "Swivel2": 0.12881916575141644,
+    "Swivel3": -0.1312769595534463,
+    "Swivel4": -0.18627226538967545
+  },
+  "snapshot49_max_abs_qdot_rad_s": 0.2761501625123503,
+  "snapshot49_cap_to_peak_ratio": 362.121822019669
+}

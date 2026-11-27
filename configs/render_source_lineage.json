@@ -1,0 +1,21 @@
+{
+  "original_sources": [
+    {
+      "source_relative": "training/demo/human_first_v6/render_v6.py",
+      "sha256": "722b1a2a326f81343a8de7c83677ba8a0ba594848cafc435b0fd947022540217"
+    },
+    {
+      "source_relative": "training/demo/human_first_v4/render_v4.py",
+      "sha256": "b1b32270cac41471236ae27e388dde70e7e1b7a29b079d57755857fe62b4f439"
+    },
+    {
+      "source_relative": "training/demo/human_first_v4/core.py",
+      "sha256": "48316a466e4ac62518499257aa27449aa588090f619968b1086f26f56ea759c6"
+    },
+    {
+      "source_relative": "training/demo/human_first_v6/final_release/source_manifest.json",
+      "sha256": "78d7c8d631485c9622630577152f463cdd835c64c76f398c131672d5175e32eb"
+    }
+  ],
+  "original_film_sha256": "f213e602733744c602422e50efa9b9fed7e52ed23f729d9d3d97e2b21f8eba36"
+}

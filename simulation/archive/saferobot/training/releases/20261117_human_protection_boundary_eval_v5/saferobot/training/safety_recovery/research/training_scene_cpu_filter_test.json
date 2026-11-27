@@ -1,0 +1,21 @@
+{
+  "CPU_contract": "passed",
+  "environments_composed": 2,
+  "rows": [
+    {
+      "bodies_filtered": 75,
+      "bottle_floor_cell_count": 8,
+      "original_boxes_for_nonbottles": true,
+      "surface_shared_unchanged": true
+    },
+    {
+      "bodies_filtered": 75,
+      "bottle_floor_cell_count": 8,
+      "original_boxes_for_nonbottles": true,
+      "surface_shared_unchanged": true
+    }
+  ],
+  "collision_geometry_unchanged": true,
+  "cross_environment_filter_targets": false,
+  "Kit_started": false
+}

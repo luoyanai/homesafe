@@ -1,0 +1,28 @@
+{
+  "status": "CPU_COMPILE_ONLY_NOT_RUN",
+  "entry": "/home/ly/saferobot/training/safety_recovery/research/surface_contact_diagnostic_v4.py",
+  "sha256": "6b0c6ba43b91944588b683a650761dc1d21b70dc511222cc1093543c483d1cdf",
+  "base_v3_unchanged": true,
+  "mode": "gpu_solver_cpu_tensor",
+  "passive_sensor_edits": [
+    "Append enabled original West/East/South/North/Surface targets to each single-foot sensor cfg before native init",
+    "Synchronize ContactChannels target/ground-index schema",
+    "Enable contact-position tracking and point-report buffer256 per foot (no physical contact/force/geometry edits)"
+  ],
+  "raw_detail_substeps": 8,
+  "raw_api": "Installed107.3 RigidContactView.get_contact_data(dt=.005) returns six buffers, despite doc summary saying five",
+  "raw_fields": [
+    "force_scalar_N",
+    "point_world_m",
+    "normal_world",
+    "separation_m",
+    "count",
+    "start_index"
+  ],
+  "no_extra_step_reset": true,
+  "notes": [
+    "Only source/filter bucket identities are available from force-matrix layout. Native raw buffers do not expose counterpart actor path; cross-env provenance still requires interpreting filter matching or native contact-report event actor paths.",
+    "Ground list now includes feet for diagnostic only. Use explicit ground_body_names; do not label sum as torso impact.",
+    "Native impulses/collision separations are physical evidence; injury is not inferred."
+  ]
+}

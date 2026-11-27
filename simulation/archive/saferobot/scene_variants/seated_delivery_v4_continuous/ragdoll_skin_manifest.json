@@ -1,0 +1,669 @@
+{
+  "matrix_convention": "column vectors; matrices in character Z-up local meters",
+  "joint_names": [
+    "RL_BoneRoot",
+    "Hip",
+    "Pelvis",
+    "L_Thigh",
+    "L_Calf",
+    "L_Foot",
+    "L_ToeBaseShareBone",
+    "L_ToeBase",
+    "L_PinkyToe1",
+    "L_RingToe1",
+    "L_MidToe1",
+    "L_IndexToe1",
+    "L_BigToe1",
+    "L_CalfTwist01",
+    "L_CalfTwist02",
+    "L_KneeShareBone",
+    "L_ThighTwist01",
+    "L_ThighTwist02",
+    "R_Thigh",
+    "R_Calf",
+    "R_KneeShareBone",
+    "R_Foot",
+    "R_ToeBase",
+    "R_BigToe1",
+    "R_PinkyToe1",
+    "R_RingToe1",
+    "R_IndexToe1",
+    "R_MidToe1",
+    "R_ToeBaseShareBone",
+    "R_CalfTwist01",
+    "R_CalfTwist02",
+    "R_ThighTwist01",
+    "R_ThighTwist02",
+    "Waist",
+    "Spine01",
+    "Spine02",
+    "NeckTwist01",
+    "NeckTwist02",
+    "Head",
+    "FacialBone",
+    "JawRoot",
+    "Tongue01",
+    "Tongue02",
+    "Tongue03",
+    "Teeth02",
+    "R_Eye",
+    "L_Eye",
+    "UpperJaw",
+    "Teeth01",
+    "L_Clavicle",
+    "L_Upperarm",
+    "L_Forearm",
+    "L_ForearmTwist01",
+    "L_ForearmTwist02",
+    "L_ElbowShareBone",
+    "L_Hand",
+    "L_Pinky1",
+    "L_Pinky2",
+    "L_Pinky3",
+    "L_Ring1",
+    "L_Ring2",
+    "L_Ring3",
+    "L_Mid1",
+    "L_Mid2",
+    "L_Mid3",
+    "L_Index1",
+    "L_Index2",
+    "L_Index3",
+    "L_Thumb1",
+    "L_Thumb2",
+    "L_Thumb3",
+    "L_UpperarmTwist01",
+    "L_UpperarmTwist02",
+    "L_RibsTwist",
+    "L_Breast",
+    "R_RibsTwist",
+    "R_Breast",
+    "R_Clavicle",
+    "R_Upperarm",
+    "R_Forearm",
+    "R_ElbowShareBone",
+    "R_ForearmTwist01",
+    "R_ForearmTwist02",
+    "R_Hand",
+    "R_Ring1",
+    "R_Ring2",
+    "R_Ring3",
+    "R_Mid1",
+    "R_Mid2",
+    "R_Mid3",
+    "R_Thumb1",
+    "R_Thumb2",
+    "R_Thumb3",
+    "R_Index1",
+    "R_Index2",
+    "R_Index3",
+    "R_Pinky1",
+    "R_Pinky2",
+    "R_Pinky3",
+    "R_UpperarmTwist01",
+    "R_UpperarmTwist02"
+  ],
+  "mesh_names": [
+    "opaque__fabric__bluejeans",
+    "opaque__fabric__shirt",
+    "opaque__fabric__vest",
+    "opaque__leather__tennisshoes",
+    "trans__organic__skin"
+  ],
+  "meshes": [
+    {
+      "key": "mesh_0_",
+      "name": "opaque__fabric__bluejeans",
+      "vertices": 3572,
+      "max_influences": 5,
+      "zero_weight_vertices": 0,
+      "seated_bounds_min_m": [
+        -0.17268456518650055,
+        -0.4873877763748169,
+        0.07270205020904541
+      ],
+      "seated_bounds_max_m": [
+        0.17434638738632202,
+        0.11769221723079681,
+        0.6587176322937012
+      ],
+      "usd_mesh_path": "/root/Root/female_adult_business_02_003/female_adult_business_02_002/female_adult_business_02_001/opaque__fabric__bluejeans/opaque__fabric__bluejeans"
+    },
+    {
+      "key": "mesh_1_",
+      "name": "opaque__fabric__shirt",
+      "vertices": 1375,
+      "max_influences": 6,
+      "zero_weight_vertices": 0,
+      "seated_bounds_min_m": [
+        -0.21346789598464966,
+        -0.11789219826459885,
+        0.49360185861587524
+      ],
+      "seated_bounds_max_m": [
+        0.2114672213792801,
+        0.12806901335716248,
+        1.0725101232528687
+      ],
+      "usd_mesh_path": "/root/Root/female_adult_business_02_003/female_adult_business_02_002/female_adult_business_02_001/opaque__fabric__shirt/opaque__fabric__shirt"
+    },
+    {
+      "key": "mesh_2_",
+      "name": "opaque__fabric__vest",
+      "vertices": 990,
+      "max_influences": 7,
+      "zero_weight_vertices": 0,
+      "seated_bounds_min_m": [
+        -0.1712152063846588,
+        -0.12864907085895538,
+        0.5156874656677246
+      ],
+      "seated_bounds_max_m": [
+        0.17616723477840424,
+        0.1465696543455124,
+        1.0886201858520508
+      ],
+      "usd_mesh_path": "/root/Root/female_adult_business_02_003/female_adult_business_02_002/female_adult_business_02_001/opaque__fabric__vest/opaque__fabric__vest"
+    },
+    {
+      "key": "mesh_3_",
+      "name": "opaque__leather__tennisshoes",
+      "vertices": 920,
+      "max_influences": 3,
+      "zero_weight_vertices": 0,
+      "seated_bounds_min_m": [
+        -0.1357070505619049,
+        -0.6225351095199585,
+        0.010940528474748135
+      ],
+      "seated_bounds_max_m": [
+        0.13563258945941925,
+        -0.35200124979019165,
+        0.18321959674358368
+      ],
+      "usd_mesh_path": "/root/Root/female_adult_business_02_003/female_adult_business_02_002/female_adult_business_02_001/opaque__leather__tennisshoes/opaque__leather__tennisshoes"
+    },
+    {
+      "key": "mesh_4_",
+      "name": "trans__organic__skin",
+      "vertices": 2987,
+      "max_influences": 5,
+      "zero_weight_vertices": 0,
+      "seated_bounds_min_m": [
+        -0.20210398733615875,
+        -0.33781886100769043,
+        0.6270357370376587
+      ],
+      "seated_bounds_max_m": [
+        0.1888614296913147,
+        0.13650155067443848,
+        1.3166897296905518
+      ],
+      "usd_mesh_path": "/root/Root/female_adult_business_02_003/female_adult_business_02_002/female_adult_business_02_001/trans__organic__skin/trans__organic__skin"
+    }
+  ],
+  "rest_pose": "Original standing T pose bind matrices retained",
+  "initial_pose": "Seated pose authored by original rig; no impact animation",
+  "rig_root_world_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "usd_animation_path": "/root/Root/female_adult_business_02_003/female_adult_business_02_002/female_adult_business_02_001/female_adult_business_02/female_adult_business_02/female_adult_business_02Action",
+  "usd_skeleton_path": "/root/Root/female_adult_business_02_003/female_adult_business_02_002/female_adult_business_02_001/female_adult_business_02/female_adult_business_02",
+  "usd_joint_paths": [
+    "RL_BoneRoot",
+    "RL_BoneRoot/Hip",
+    "RL_BoneRoot/Hip/Pelvis",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_Foot",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_Foot/L_ToeBaseShareBone",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_Foot/L_ToeBase",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_Foot/L_ToeBase/L_PinkyToe1",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_Foot/L_ToeBase/L_RingToe1",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_Foot/L_ToeBase/L_MidToe1",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_Foot/L_ToeBase/L_IndexToe1",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_Foot/L_ToeBase/L_BigToe1",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_CalfTwist01",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_CalfTwist01/L_CalfTwist02",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_Calf/L_KneeShareBone",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_ThighTwist01",
+    "RL_BoneRoot/Hip/Pelvis/L_Thigh/L_ThighTwist01/L_ThighTwist02",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_KneeShareBone",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_Foot",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_Foot/R_ToeBase",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_Foot/R_ToeBase/R_BigToe1",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_Foot/R_ToeBase/R_PinkyToe1",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_Foot/R_ToeBase/R_RingToe1",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_Foot/R_ToeBase/R_IndexToe1",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_Foot/R_ToeBase/R_MidToe1",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_Foot/R_ToeBaseShareBone",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_CalfTwist01",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_Calf/R_CalfTwist01/R_CalfTwist02",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_ThighTwist01",
+    "RL_BoneRoot/Hip/Pelvis/R_Thigh/R_ThighTwist01/R_ThighTwist02",
+    "RL_BoneRoot/Hip/Waist",
+    "RL_BoneRoot/Hip/Waist/Spine01",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone/JawRoot",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone/JawRoot/Tongue01",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone/JawRoot/Tongue01/Tongue02",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone/JawRoot/Tongue01/Tongue02/Tongue03",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone/JawRoot/Teeth02",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone/R_Eye",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone/L_Eye",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone/UpperJaw",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/NeckTwist01/NeckTwist02/Head/FacialBone/UpperJaw/Teeth01",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_ForearmTwist01",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_ForearmTwist01/L_ForearmTwist02",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_ElbowShareBone",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Pinky1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Pinky1/L_Pinky2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Pinky1/L_Pinky2/L_Pinky3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Ring1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Ring1/L_Ring2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Ring1/L_Ring2/L_Ring3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Mid1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Mid1/L_Mid2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Mid1/L_Mid2/L_Mid3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Index1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Index1/L_Index2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Index1/L_Index2/L_Index3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Thumb1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Thumb1/L_Thumb2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_Forearm/L_Hand/L_Thumb1/L_Thumb2/L_Thumb3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_UpperarmTwist01",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_Clavicle/L_Upperarm/L_UpperarmTwist01/L_UpperarmTwist02",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_RibsTwist",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/L_RibsTwist/L_Breast",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_RibsTwist",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_RibsTwist/R_Breast",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_ElbowShareBone",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_ForearmTwist01",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_ForearmTwist01/R_ForearmTwist02",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Ring1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Ring1/R_Ring2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Ring1/R_Ring2/R_Ring3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Mid1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Mid1/R_Mid2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Mid1/R_Mid2/R_Mid3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Thumb1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Thumb1/R_Thumb2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Thumb1/R_Thumb2/R_Thumb3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Index1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Index1/R_Index2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Index1/R_Index2/R_Index3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Pinky1",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Pinky1/R_Pinky2",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_Forearm/R_Hand/R_Pinky1/R_Pinky2/R_Pinky3",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_UpperarmTwist01",
+    "RL_BoneRoot/Hip/Waist/Spine01/Spine02/R_Clavicle/R_Upperarm/R_UpperarmTwist01/R_UpperarmTwist02"
+  ],
+  "root_placement": {
+    "source_character_local_to_world_column": [
+      [
+        0.6789400554404281,
+        -0.7341937081714528,
+        0.0,
+        -0.04254479303264541
+      ],
+      [
+        0.7341937081714528,
+        0.6789400554404281,
+        0.0,
+        0.23474827280116656
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "canonical_character_local_to_world_column": [
+      [
+        -1.4566475254329525e-06,
+        0.9999999999989391,
+        0.0,
+        1.6886567112728028
+      ],
+      [
+        -0.9999999999989391,
+        -1.4566475254329525e-06,
+        0.0,
+        -0.5635985692696113
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "recommended_15_segments": [
+    {
+      "name": "pelvis",
+      "start_joint": "Hip",
+      "end_joint": "Waist",
+      "start_joint_index": 1,
+      "end_joint_index": 33,
+      "start_local_m": [
+        0.0,
+        0.0,
+        0.5910351276397705
+      ],
+      "end_local_m": [
+        -3.089069286943413e-05,
+        -0.019620485603809357,
+        0.6574119329452515
+      ]
+    },
+    {
+      "name": "torso",
+      "start_joint": "Spine01",
+      "end_joint": "NeckTwist01",
+      "start_joint_index": 34,
+      "end_joint_index": 36,
+      "start_local_m": [
+        -3.491695679258555e-05,
+        -0.03209300339221954,
+        0.6943798065185547
+      ],
+      "end_local_m": [
+        -0.00016431631229352206,
+        0.034829508513212204,
+        1.0686362981796265
+      ]
+    },
+    {
+      "name": "head",
+      "start_joint": "NeckTwist01",
+      "end_joint": "Head",
+      "start_joint_index": 36,
+      "end_joint_index": 38,
+      "start_local_m": [
+        -0.00016431631229352206,
+        0.034829508513212204,
+        1.0686362981796265
+      ],
+      "end_local_m": [
+        0.0004862803325522691,
+        0.013837100006639957,
+        1.1288094520568848
+      ]
+    },
+    {
+      "name": "L_upperarm",
+      "start_joint": "L_Upperarm",
+      "end_joint": "L_Forearm",
+      "start_joint_index": 50,
+      "end_joint_index": 51,
+      "start_local_m": [
+        0.13873156905174255,
+        0.049365390092134476,
+        1.0277858972549438
+      ],
+      "end_local_m": [
+        0.17427745461463928,
+        0.008741573430597782,
+        0.7738873362541199
+      ]
+    },
+    {
+      "name": "L_forearm",
+      "start_joint": "L_Forearm",
+      "end_joint": "L_Hand",
+      "start_joint_index": 51,
+      "end_joint_index": 55,
+      "start_local_m": [
+        0.17427745461463928,
+        0.008741573430597782,
+        0.7738873362541199
+      ],
+      "end_local_m": [
+        0.11408136039972305,
+        -0.18187926709651947,
+        0.673560619354248
+      ]
+    },
+    {
+      "name": "L_hand",
+      "start_joint": "L_Hand",
+      "end_joint": "L_Mid1",
+      "start_joint_index": 55,
+      "end_joint_index": 62,
+      "start_local_m": [
+        0.11408136039972305,
+        -0.18187926709651947,
+        0.673560619354248
+      ],
+      "end_local_m": [
+        0.10239531844854355,
+        -0.25798147916793823,
+        0.6677327156066895
+      ]
+    },
+    {
+      "name": "L_thigh",
+      "start_joint": "L_Thigh",
+      "end_joint": "L_Calf",
+      "start_joint_index": 3,
+      "end_joint_index": 4,
+      "start_local_m": [
+        0.08215303719043732,
+        0.00512725068256259,
+        0.5729773640632629
+      ],
+      "end_local_m": [
+        0.08215323835611343,
+        -0.3741319179534912,
+        0.48315179347991943
+      ]
+    },
+    {
+      "name": "L_calf",
+      "start_joint": "L_Calf",
+      "end_joint": "L_Foot",
+      "start_joint_index": 4,
+      "end_joint_index": 5,
+      "start_local_m": [
+        0.08215323835611343,
+        -0.3741319179534912,
+        0.48315179347991943
+      ],
+      "end_local_m": [
+        0.08215315639972687,
+        -0.4092538058757782,
+        0.0817556381225586
+      ]
+    },
+    {
+      "name": "L_foot",
+      "start_joint": "L_Foot",
+      "end_joint": "L_ToeBase",
+      "start_joint_index": 5,
+      "end_joint_index": 7,
+      "start_local_m": [
+        0.08215315639972687,
+        -0.4092538058757782,
+        0.0817556381225586
+      ],
+      "end_local_m": [
+        0.08606085926294327,
+        -0.5308059453964233,
+        0.04743994027376175
+      ]
+    },
+    {
+      "name": "R_upperarm",
+      "start_joint": "R_Upperarm",
+      "end_joint": "R_Forearm",
+      "start_joint_index": 78,
+      "end_joint_index": 79,
+      "start_local_m": [
+        -0.13885074853897095,
+        0.04936307296156883,
+        1.0277888774871826
+      ],
+      "end_local_m": [
+        -0.17439648509025574,
+        0.008739318698644638,
+        0.7738906145095825
+      ]
+    },
+    {
+      "name": "R_forearm",
+      "start_joint": "R_Forearm",
+      "end_joint": "R_Hand",
+      "start_joint_index": 79,
+      "end_joint_index": 83,
+      "start_local_m": [
+        -0.17439648509025574,
+        0.008739318698644638,
+        0.7738906145095825
+      ],
+      "end_local_m": [
+        -0.11420021206140518,
+        -0.1818816065788269,
+        0.6735635995864868
+      ]
+    },
+    {
+      "name": "R_hand",
+      "start_joint": "R_Hand",
+      "end_joint": "R_Mid1",
+      "start_joint_index": 83,
+      "end_joint_index": 87,
+      "start_local_m": [
+        -0.11420021206140518,
+        -0.1818816065788269,
+        0.6735635995864868
+      ],
+      "end_local_m": [
+        -0.10251541435718536,
+        -0.25797760486602783,
+        0.6677367091178894
+      ]
+    },
+    {
+      "name": "R_thigh",
+      "start_joint": "R_Thigh",
+      "end_joint": "R_Calf",
+      "start_joint_index": 18,
+      "end_joint_index": 19,
+      "start_local_m": [
+        -0.08221474289894104,
+        0.0051339417695999146,
+        0.5729830861091614
+      ],
+      "end_local_m": [
+        -0.08221473544836044,
+        -0.3741443455219269,
+        0.48315319418907166
+      ]
+    },
+    {
+      "name": "R_calf",
+      "start_joint": "R_Calf",
+      "end_joint": "R_Foot",
+      "start_joint_index": 19,
+      "end_joint_index": 21,
+      "start_local_m": [
+        -0.08221473544836044,
+        -0.3741443455219269,
+        0.48315319418907166
+      ],
+      "end_local_m": [
+        -0.08221466839313507,
+        -0.4092656970024109,
+        0.08177775144577026
+      ]
+    },
+    {
+      "name": "R_foot",
+      "start_joint": "R_Foot",
+      "end_joint": "R_ToeBase",
+      "start_joint_index": 21,
+      "end_joint_index": 22,
+      "start_local_m": [
+        -0.08221466839313507,
+        -0.4092656970024109,
+        0.08177775144577026
+      ],
+      "end_local_m": [
+        -0.083651602268219,
+        -0.5308290123939514,
+        0.047525160014629364
+      ]
+    }
+  ],
+  "seated_bounds_local_m": {
+    "min": [
+      -0.21346789598464966,
+      -0.6225351095199585,
+      0.010940528474748135
+    ],
+    "max": [
+      0.2114672213792801,
+      0.1465696543455124,
+      1.3166897296905518
+    ]
+  },
+  "facial_joint_indices": {
+    "FacialBone": 39,
+    "JawRoot": 40,
+    "R_Eye": 45,
+    "L_Eye": 46,
+    "UpperJaw": 47
+  },
+  "facial_limitations": "No eyelid or eyebrow bones in supplied skeleton. Jaw articulation exists; no injury or pain inference."
+}

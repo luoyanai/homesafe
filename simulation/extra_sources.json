@@ -1,0 +1,58 @@
+{
+  "files": [
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/completed_scene/scene_manifest.json",
+      "sha256": "c636b89bccee9031181548922b39944f92a8cabe79c60544c1bd72ccc49bad61",
+      "bytes": 9743,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/completed_scene/delivery_plan.json",
+      "sha256": "38b899c989d083af83f687893105ab7de66da0801e7f23f1f844ea94414d4a4d",
+      "bytes": 5719,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/completed_scene/scene_manifest.json",
+      "sha256": "c636b89bccee9031181548922b39944f92a8cabe79c60544c1bd72ccc49bad61",
+      "bytes": 9743,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/completed_scene/delivery_plan.json",
+      "sha256": "38b899c989d083af83f687893105ab7de66da0801e7f23f1f844ea94414d4a4d",
+      "bytes": 5719,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/completed_scene/scene_manifest.json",
+      "sha256": "c636b89bccee9031181548922b39944f92a8cabe79c60544c1bd72ccc49bad61",
+      "bytes": 9743,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/completed_scene/delivery_plan.json",
+      "sha256": "38b899c989d083af83f687893105ab7de66da0801e7f23f1f844ea94414d4a4d",
+      "bytes": 5719,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/g1_motion_kinematics.py",
+      "sha256": "7e6bd632df674bae6ffedeca75aec586cafefbd06ec36d1fc15ea1d5cf0aefa4",
+      "bytes": 11547,
+      "reason": "manipulation.kinematics root-level import for development paths"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/g1_motion_kinematics.py",
+      "sha256": "7e6bd632df674bae6ffedeca75aec586cafefbd06ec36d1fc15ea1d5cf0aefa4",
+      "bytes": 11547,
+      "reason": "manipulation.kinematics root-level import for development paths"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/g1_motion_kinematics.py",
+      "sha256": "7e6bd632df674bae6ffedeca75aec586cafefbd06ec36d1fc15ea1d5cf0aefa4",
+      "bytes": 11547,
+      "reason": "manipulation.kinematics root-level import for development paths"
+    }
+  ]
+}

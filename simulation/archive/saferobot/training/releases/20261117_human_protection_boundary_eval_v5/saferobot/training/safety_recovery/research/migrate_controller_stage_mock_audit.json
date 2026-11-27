@@ -1,0 +1,13 @@
+{
+  "status": "PASS_COMPILE_AND_SYNTHETIC_IN_MEMORY_ONLY",
+  "entry_sha256": "ea67a06759b847863001547d6cd1cd0dd8cb494694c0b061b82c20798a9f895e",
+  "real_checkpoint_migration_executed": false,
+  "Kit_started": false,
+  "training_started": false,
+  "synthetic_tensor_count": 12,
+  "actor_critic_Adam_normalizers_RNG_counters_preserved": true,
+  "all2048difficulty_and_emptycanonical_strength_only_changed": true,
+  "nonempty_old_bank_rejected": true,
+  "protected_tensor_mutation_rejected": true,
+  "controller_parameters_not_preselected": true
+}

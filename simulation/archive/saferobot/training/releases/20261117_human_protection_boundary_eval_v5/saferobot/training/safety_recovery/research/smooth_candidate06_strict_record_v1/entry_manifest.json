@@ -1,0 +1,12 @@
+{
+  "purpose": "Strict final-visible-frame success of old100 plus untrained smooth06 controller",
+  "files": {
+    "evaluate_checkpoint.py": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+    "controller_configuration.py": "da5a0f9a3a8cbe714136c811097942de49481b03990b6d980c551649f2a6e374",
+    "candidate_manifest_verifier.py": "9597f88a14d642116c43ef058d3cda78d71120100add3aa5ff368cf6fa6d7e1d",
+    "surface_support_readback.py": "ddca7291fa81827f3f525c88081eaa179fbe61bf9b39426469688d6cc37eaf37",
+    "record_checkpoint.py": "9dbda77212ee71241df1b21f68772db4ba4de70d503de2a0c3112401272c37d5",
+    "evaluation_visuals.py": "ab7d1f816b8eb45b6565c3a5586e77023d4b48671765779d8da903bc98bb5a9b",
+    "record_checkpoint_low_vram.py": "52e7f3cdda5e0ad128d324ffcff127d449ec53bf51791a2c3812612030cfa094"
+  }
+}

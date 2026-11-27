@@ -1,0 +1,185 @@
+{
+  "source": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/room_frozen.usdc",
+  "source_sha256": "221ea6f993e4c138a45b5658b1f88a851c5010ed10e19d3091a4f44bcc85f15d",
+  "output": "/home/ly/saferobot/training/safety_recovery/assets/room_training_collision_validated.usdc",
+  "output_sha256": "1272ad879b00838e1598b9db391b1ce087ee675858ed2db272bef73a1e3c8a6d",
+  "default_prim": "Office",
+  "zero_external_references": true,
+  "kit_started": false,
+  "before": {
+    "prims": 3819,
+    "enabled_colliders": 2795,
+    "rigid_bodies": 28,
+    "joints": 25,
+    "enabled_collider_types": {
+      "Mesh": 1,
+      "Cube": 2750,
+      "Cylinder": 33,
+      "Capsule": 11
+    },
+    "local_floor_cells": 2550
+  },
+  "after": {
+    "prims": 743,
+    "enabled_colliders": 253,
+    "rigid_bodies": 28,
+    "joints": 25,
+    "enabled_collider_types": {
+      "Mesh": 1,
+      "Cube": 208,
+      "Cylinder": 33,
+      "Capsule": 11
+    },
+    "local_floor_cells": 8
+  },
+  "removed_visual_prims": 528,
+  "bottle_floor_domain_xy": [
+    -1.0,
+    4.0,
+    -2.0,
+    2.0
+  ],
+  "clipped_cells": [
+    {
+      "path": "/Office/SlipTestFloor/LocalCells/West_024_024",
+      "xy_min": [
+        -1.0,
+        -2.0
+      ],
+      "xy_max": [
+        -0.5000001929356586,
+        0.0
+      ],
+      "z_top": 3.725290284584126e-10,
+      "thickness": 0.05000000074505806
+    },
+    {
+      "path": "/Office/SlipTestFloor/LocalCells/West_024_025",
+      "xy_min": [
+        -1.0,
+        0.0
+      ],
+      "xy_max": [
+        -0.5000001929356586,
+        2.0
+      ],
+      "z_top": 3.725290284584126e-10,
+      "thickness": 0.05000000074505806
+    },
+    {
+      "path": "/Office/SlipTestFloor/LocalCells/West_025_024",
+      "xy_min": [
+        -0.500000229615436,
+        -2.0
+      ],
+      "xy_max": [
+        1.4799997894580503,
+        0.0
+      ],
+      "z_top": 3.725290284584126e-10,
+      "thickness": 0.05000000074505806
+    },
+    {
+      "path": "/Office/SlipTestFloor/LocalCells/West_025_025",
+      "xy_min": [
+        -0.500000229615436,
+        0.0
+      ],
+      "xy_max": [
+        1.4799997894580503,
+        2.0
+      ],
+      "z_top": 3.725290284584126e-10,
+      "thickness": 0.05000000074505806
+    },
+    {
+      "path": "/Office/SlipTestFloor/LocalCells/East_000_024",
+      "xy_min": [
+        2.3499992171923325,
+        -2.0
+      ],
+      "xy_max": [
+        4.0,
+        0.0
+      ],
+      "z_top": 3.725290284584126e-10,
+      "thickness": 0.05000000074505806
+    },
+    {
+      "path": "/Office/SlipTestFloor/LocalCells/East_000_025",
+      "xy_min": [
+        2.3499992171923325,
+        0.0
+      ],
+      "xy_max": [
+        4.0,
+        2.0
+      ],
+      "z_top": 3.725290284584126e-10,
+      "thickness": 0.05000000074505806
+    },
+    {
+      "path": "/Office/SlipTestFloor/LocalCells/South_000_024",
+      "xy_min": [
+        1.4799999976158142,
+        -2.0
+      ],
+      "xy_max": [
+        2.350000002384186,
+        -0.31999984264373715
+      ],
+      "z_top": 3.725290284584126e-10,
+      "thickness": 0.05000000074505806
+    },
+    {
+      "path": "/Office/SlipTestFloor/LocalCells/North_000_000",
+      "xy_min": [
+        1.4799999976158142,
+        0.6800001382827756
+      ],
+      "xy_max": [
+        2.350000002384186,
+        2.0
+      ],
+      "z_top": 3.725290284584126e-10,
+      "thickness": 0.05000000074505806
+    }
+  ],
+  "removed_floor_cells": 2542,
+  "old_four_and_surface_exact": true,
+  "all_other_physical_attributes_transforms_and_joint_relationships_exact": true,
+  "all_nonclipped_collider_geometry_exact": true,
+  "room_bodies_filtered_from_cells": [
+    "/Office/Room/Furniture/Chair1",
+    "/Office/ReactiveHuman/Bodies/pelvis",
+    "/Office/ReactiveHuman/Bodies/abdomen",
+    "/Office/ReactiveHuman/Bodies/chest",
+    "/Office/ReactiveHuman/Bodies/head",
+    "/Office/ReactiveHuman/Bodies/L_upperarm",
+    "/Office/ReactiveHuman/Bodies/L_forearm",
+    "/Office/ReactiveHuman/Bodies/L_hand",
+    "/Office/ReactiveHuman/Bodies/L_thigh",
+    "/Office/ReactiveHuman/Bodies/L_calf",
+    "/Office/ReactiveHuman/Bodies/L_foot",
+    "/Office/ReactiveHuman/Bodies/R_upperarm",
+    "/Office/ReactiveHuman/Bodies/R_forearm",
+    "/Office/ReactiveHuman/Bodies/R_hand",
+    "/Office/ReactiveHuman/Bodies/R_thigh",
+    "/Office/ReactiveHuman/Bodies/R_calf",
+    "/Office/ReactiveHuman/Bodies/R_foot",
+    "/Office/PassiveChairCasters/Fork0",
+    "/Office/PassiveChairCasters/Wheel0",
+    "/Office/PassiveChairCasters/Fork1",
+    "/Office/PassiveChairCasters/Wheel1",
+    "/Office/PassiveChairCasters/Fork2",
+    "/Office/PassiveChairCasters/Wheel2",
+    "/Office/PassiveChairCasters/Fork3",
+    "/Office/PassiveChairCasters/Wheel3",
+    "/Office/PassiveChairCasters/Fork4",
+    "/Office/PassiveChairCasters/Wheel4"
+  ],
+  "required_before_physics_hook": "author_bottle_floor_filters(stage,env_prefix) after complete native robot+bottles+room spawn, per environment",
+  "required_domain_termination": "terminate/reset when any active robot/human/chair/bottle collider support AABB exits local domain; require margin before bottle boundary; both baseline and learner use this room",
+  "physics_scope_change": "Only bottle floor support outside task domain is removed; four original large boxes and Surface are unchanged. Within domain exact existing small-cell partition intersections, materials and floor height are retained.",
+  "fidelity": "No human D6, chair passive joints, masses, inertias, gain/torque/limit, robot or nonfloor collision simplification."
+}

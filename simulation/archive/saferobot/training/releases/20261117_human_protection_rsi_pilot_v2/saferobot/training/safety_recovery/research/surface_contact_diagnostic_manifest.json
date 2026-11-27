@@ -1,0 +1,67 @@
+{
+  "status": "CPU_COMPILE_ONLY_NOT_RUN",
+  "entry": "/home/ly/saferobot/training/safety_recovery/research/surface_contact_diagnostic.py",
+  "entry_sha256": "e71c45347467bca9400de388b4fae1a6c4259b116cde5b22818f1f93880bcdb2",
+  "frozen_training": "/home/ly/saferobot/training/releases/20261116_safety_recovery_native_smoke_v2/saferobot/training",
+  "frozen_env_sha256": "085e53a1e373ae513f99633a09ae0715f0f5c9a68dbd8eb9a8730f3a11e68351",
+  "command_argv": [
+    "/home/ly/saferobot/training/releases/20261116_safety_recovery_native_smoke_v2/saferobot/training/run_python.sh",
+    "/home/ly/saferobot/training/safety_recovery/research/surface_contact_diagnostic.py",
+    "--headless",
+    "--device",
+    "cuda:0",
+    "--num_envs",
+    "4",
+    "--steps",
+    "20",
+    "--case",
+    "readback_on",
+    "--output",
+    "/home/ly/saferobot/training/logs/safety_recovery/surface_diag_readback_on"
+  ],
+  "run_contract": "Root owns the sole Kit slot. Run one case in each fresh process, sequentially; do not parallelize.",
+  "factor_cases": {
+    "unchanged": "No setup setting/API edits",
+    "readback_on": "After frozen setup before first reset: /physics/suppressReadback=False and /physics/suppressFabricUpdate=False; GPU dynamics remains configured on CUDA",
+    "contact_processing_false": "After setup before first reset: /physics/disableContactProcessing=False",
+    "remove_surface_api": "Diagnostic only: remove PhysxSurfaceVelocityAPI from each shared Surface before first reset. No geometry/mass/material/solver changes."
+  },
+  "common_cfg": {
+    "device": "cuda:0 (or explicit cpu for separate control)",
+    "num_envs": 4,
+    "steps": 20,
+    "action": "zero43",
+    "fixed_difficulty": 1.0,
+    "rsi": false,
+    "evaluation_mode": true,
+    "automatic_failure_reset": false,
+    "optimizer": false
+  },
+  "outputs": [
+    "diagnostic_report.json with native Surface actor/shape count, poses/velocities/mass, USD attrs/relations, settings, frozen source hashes",
+    "physical_trace.jsonl with each native Surface pose and4env foot force/root state each step"
+  ],
+  "evidence": [
+    {
+      "source": "Installed IsaacLab simulation_context.py lines664\u2013671",
+      "finding": "Default disableContactProcessing=True; comment says flag likely CPU-only; GPU contacts always processed."
+    },
+    {
+      "source": "Installed contact_sensor.py lines76\u201378",
+      "finding": "Every ContactSensor constructor sets disableContactProcessing=False, so explicitfalse may be redundant; native setting readback is essential."
+    },
+    {
+      "source": "Installed SurfaceVelocityDemo.py description",
+      "finding": "SurfaceVelocityAPI injects target surface velocity during contact-modification callback."
+    },
+    {
+      "source": "https://forums.developer.nvidia.com/t/isaac-lab-collision-fails-on-conveyor-surface-velocity-in-interactivescenecfg-teleoperation-task/359980",
+      "finding": "User reports same silent collider loss even at zero Surface velocity; NVIDIA response redirects to GitHub, does not itself confirm root cause or fix."
+    }
+  ],
+  "caveats": [
+    "This script does not diagnose by source flags alone; root must inspect measured Surface native poses/feet/root.",
+    "CPU4 behavior is not validated as a successful control.",
+    "GPU-enabled readback_on still requires actual native result; no success asserted."
+  ]
+}

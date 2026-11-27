@@ -1,0 +1,54 @@
+{
+  "scope": "Read-only audit; no Kit, no training, no legacy source edits",
+  "source_run": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture",
+  "status": "Initialization candidates extracted; exact restoration unavailable from telemetry alone",
+  "time_selection": {
+    "primary_simulated_seconds": 49,
+    "backup_simulated_seconds": 47,
+    "requires_user_timeline_confirmation": true
+  },
+  "captured": {
+    "robot": "root13, all q/qd, per-link state, commanded joint targets, applied torques, actions, feet/contact values",
+    "bottles": "both rigid object root13",
+    "human": "16 bodies position/quaternion/linear-angular velocity, current drive target/rates and activation rotations in human_turn status",
+    "chair_casters": "chair root state plus 5 wheel and 5 fork native transforms/velocities",
+    "lower_partial": "teacher raw12, residual requested/slew/executed/blend, command filter executed/acceleration, curriculum/waist status",
+    "floor": "untriggered at both candidates; armed flag/trigger readback/direction/current velocity available",
+    "upper_partial": "last upper8 action, grasp latch/offset/finger fraction, controller last command/error/target"
+  },
+  "missing_or_incomplete": {
+    "task_state": "Actual mdp._state is env._right_state; preview.measure checks _single_bottle_state, therefore cached_task_state absent. Missing full phase/route/hysteresis/potential/capture/history dict plus loaded_walk_mdp state/curriculum internal memories.",
+    "upper_controller": "previous_motor, integral_bias, filtered_target_heading, filtered_quat_heading, filter_valid, palm_quat_heading; full waist balance/readiness history; frozen upper provider last/latched not explicitly serialized.",
+    "agile": "ObservationManager history/ring buffers, obs_buf and manager clocks; teacher raw12 available but not complete observation/history checkpoint. Native action processed/raw buffers must be explicitly synchronized.",
+    "actuation": "q-target and applied torque are telemetry, not actuator state. Capture actual actuator class/state (delay queues, filters, motor previous state if present), action manager previous actions, drive gains/limits and target buffers. Do not assume a neural recurrent actuator exists.",
+    "physics": "No native solver/contact manifold/warmstart/friction-patch/joint-constraint cache, broadphase state or complete PhysX serialization. Scene get_state is exposed rigid/articulation state, not all native integration state.",
+    "runtime": "Python/NumPy/Torch CPU/CUDA RNG, simulation substep/time counters, episode timers, sensor last-update/history/airtime; human_turn last_time/activation/freeze/private targets/velocities; placement duplicate-tick caches; capture hook closure counters not fully serialized."
+  },
+  "shortest_trustworthy_route": [
+    "Keep old run41 immutable. Create separate safety_recovery initialization harness; replay frozen natural prefix solely to construct user-approved 49s (47 backup), then capture all exposed simulator, manager, actuator/controller state at a specified post-physics control boundary. This is initialization work, not restoring the old walking work queue.",
+    "At handoff, detach legacy route/carry/placement/upper action producers and legacy fallguard target override. New safety policy must own authorized robot actions including release and both arms; retain original robot/human/chair masses/materials/drives and human mechanism. No target is silently overwritten by the old controllers.",
+    "Build a versioned portable reset package with asset/config hashes, names/frames, root/q/qd/object states, controller/manager buffers and RNG. Reset-time pose/velocity setters are permitted only in the new training initialization, followed by disclosed identical settling/history warmup for all policy arms. Label as a new benchmark if it does not reproduce original41 continuation.",
+    "Validation before optimization: repeated baseline resets on same device, same explicit perturbation parameters/trigger rule, compare initial physical state+first action/observation and baseline trajectories within declared tolerances. If native warmstarts are unavailable, do not promise exact41 continuation.",
+    "Use paired seeds and identical initialization/perturbation draws for OLD baseline vs NEW safety policy. Contact-gated trigger is outcome-dependent: log actual trigger/Fz/direction; for strict exogenous same-disturbance tests also define a common initial disturbance schedule, disclosed separately, rather than silently calling two differently triggered pulses identical.",
+    "Only after reset contract passes start NEW human-safety training: release bottle, two-hand support, zero human collision priority, standing recovery. Use new run/checkpoint paths; do not resume old walking optimizer. Final CPU1 natural continuation verification remains required."
+  ],
+  "gpu_clone_constraints": [
+    "Current runner explicitly rejects num_envs!=1 or device!=cpu. floor filter helper and sensor resolver hard-code /World/envs/env_0; human/caster readbacks and several controller decisions select index0. This cannot be switched to GPU cloning by changing flags.",
+    "prestartup floor filtering requires replicate_physics=False in installed IsaacLab. Need per-environment paths, offsets, state arrays, sensors and pair targets; 2550cells * filtered bodies * clones has significant actor/filter memory cost.",
+    "HumanTurn is Python/USD D6 drive-attribute updates; passive casters/human16 must be cloned with joints and filters intact. Need batched tensor-compatible equivalent and independent CPU equivalence checks.",
+    "Native cylinder/cooked hull/CCD/surface velocity/contact reporting behavior on GPU is not established by CPU41 evidence. Do not assert unsupported behavior without a native test; qualify clone backend only after small smoke/equivalence tests.",
+    "GPU and CPU are different numerical baselines; same seeds/root state do not establish identical contacts. Train on validated cloned model, evaluate independently on original CPU physical representation."
+  ],
+  "sources": [
+    "capture/physical_trace.jsonl",
+    "run_delivery_final41.py DeliveryCapture hooks",
+    "preview_right_bottle.py measure cached_task_state/cached_controller",
+    "single_bottle/mdp.py _state",
+    "single_bottle/controller.py",
+    "single_bottle/loaded_walk_actions.py",
+    "single_bottle/frozen_upper_policy.py",
+    "vendor/WBC-AGILE/agile/rl_env/mdp/actions/policy_actions.py",
+    "human_turn_v3.py",
+    "bottle_floor_contact_v1.py"
+  ]
+}

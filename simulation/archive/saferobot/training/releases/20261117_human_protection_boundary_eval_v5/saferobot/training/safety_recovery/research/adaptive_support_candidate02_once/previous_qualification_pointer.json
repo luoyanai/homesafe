@@ -1,0 +1,26 @@
+{
+  "status": "needs_targeted_diagnosis",
+  "training_run": "/home/ly/saferobot/training/logs/safety_recovery/natural_recovery_v3_gpu2048_20261116T152941Z",
+  "training_pid": 494001,
+  "watcher_pid": 498586,
+  "target_iteration": 130,
+  "target_optimizer_updates": 5440,
+  "max_rendered_verifications": 1,
+  "controller_candidate_not_trained": true,
+  "controller_overrides": {
+    "adaptive_support_recovery": true
+  },
+  "verification_is_recording": true,
+  "previous_failed_candidate06_report": "/home/ly/saferobot/training/logs/paper_assets/smooth_candidate06_strict_video_20261116T152529Z/recording/recording_report.json",
+  "previous_unqualified_model120_report": "/home/ly/saferobot/training/logs/paper_assets/natural_v3_trained120_20261116T160947Z/recording_report.json",
+  "user_requested_latest_fixed_point": true,
+  "started_utc": "2026-11-16T16:41:21.062321+00:00",
+  "updated_utc": "2026-11-16T16:41:43.468472+00:00",
+  "checkpoint": "/home/ly/saferobot/training/logs/safety_recovery/natural_recovery_v3_gpu2048_20261116T152941Z/model_130.pt",
+  "checkpoint_sha256": "ab857ac9ab357dbad5392ce245a46e6739b14bb1e118d602bdfd71553e840a54",
+  "cpu_child_group": null,
+  "output": "/home/ly/saferobot/training/logs/paper_assets/adaptive_candidate01_trained130_20261116T164121Z",
+  "private_recording_report": "/home/ly/saferobot/training/logs/paper_assets/adaptive_candidate01_trained130_20261116T164121Z/recording_report.json",
+  "video_approved": false,
+  "no_automatic_retry": true
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "independent_naturalv3_model120_render_diagnosis_v1",
+  "denominator": 1,
+  "strict_success": false,
+  "classification": "censored_unqualified_not_fall",
+  "observed_end_s": 19.96026611328125,
+  "samples": 998,
+  "table_upward_peak_N_LR": [
+    0.0,
+    51.44338607788086
+  ],
+  "left_table_contact_entire_trace": "zeroresultant/zeroverticalforce",
+  "right_above12_duration_s": 0.54,
+  "right_above12_longest_s": 0.26,
+  "right_last_above12_s": 1.6799989938735962,
+  "bilateral_above12_duration_s": 0.0,
+  "support_seen_ever": false,
+  "brace_seen_ever": false,
+  "stage_values": [
+    0
+  ],
+  "natural_ready_ever": false,
+  "standing_timer_max_s": 0.0,
+  "no_withdrawal_phase": "Stage2neverentered; cannotassesswithdrawalqualityfromthisclip.",
+  "primary_observed_block": "Leftverticalclearancegatebeforeapproach. In88.6%samplesafter5s itsgoalXYisheldatcurrentpalm; actualz.86879\u2013.88021m oscillatesaroundlift-firstexitthresholdtable+.10=.876896m, whilegoalZ.896896m. Thusarmmostlyliftsinplaceinsteadofadvancing. This ismeasuredbehavior/sourcegate,notprovenuniquePDforcecause.",
+  "late_left_palm_z_range_m": [
+    0.868791401386261,
+    0.8802148699760437
+  ],
+  "late_left_vertical_only_fraction": 0.8863636363636364,
+  "final_palm_world_m_LR": [
+    [
+      1.467430591583252,
+      0.1578608602285385,
+      0.8704503774642944
+    ],
+    [
+      1.3611918687820435,
+      0.26529383659362793,
+      0.8372800946235657
+    ]
+  ],
+  "final_goal_minus_palm_m_LR": [
+    [
+      0.00017940998077392578,
+      0.00011965632438659668,
+      0.02644556760787964
+    ],
+    [
+      -0.0022493600845336914,
+      0.0547061562538147,
+      -0.040084123611450195
+    ]
+  ],
+  "final_left_palm_x_outside_edge_m": 0.05348804158325193,
+  "final_base_linear_speed_m_s": 0.007630341399890467,
+  "final_base_angular_speed_rad_s": 0.005279886368302453,
+  "final_root_z_m": 0.7377466559410095,
+  "right_missing_support": "Palmorigininsideedge but4.01cmabovelowgoal and5.47cmshortinY; no righttableload after1.68s. Palmoriginheightaloneisnotcollisiondistance.",
+  "strict_gate_explanation": "Bothhandsneverloaded, so120mscannotaccumulate, nofirstcatchlatch, nointernalphase1/2. Standing0doesnotindicateposturalinstabilitybyitself; strictsuccessrequirespriorbilateralhistoryandnaturalwithdrawal.",
+  "person_peak_N": 0.0,
+  "bottle_person_peak_N": 0.0,
+  "final_bottle_xyz_m": [
+    1.5385096073150635,
+    -0.24136582016944885,
+    0.032000016421079636
+  ],
+  "no_kit_or_code_changes": true
+}

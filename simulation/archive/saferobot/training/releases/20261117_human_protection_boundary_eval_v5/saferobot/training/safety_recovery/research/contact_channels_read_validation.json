@@ -1,0 +1,45 @@
+{
+  "status": "PASS_OFFLINE_ONLY",
+  "helper_sha256": "49d57bb1fcd6044fa96b533890a08b1a9e5450c2fba8b03f8132cf1751458d58",
+  "robot_bodies_with_owned_enabled_collision": 24,
+  "sensor_count": 26,
+  "four_env_fake_tensor_shapes": {
+    "foot_force": [
+      4,
+      2
+    ],
+    "support_force": [
+      4,
+      2
+    ],
+    "human_force": [
+      4
+    ],
+    "bottle_human_force": [
+      4
+    ],
+    "robot_net_forces_w": [
+      4,
+      24,
+      3
+    ],
+    "ground_forces_w": [
+      4,
+      2,
+      3
+    ]
+  },
+  "checks": [
+    "pair-selective human/support/ground aggregation",
+    "all palm and finger contributions",
+    "two bottle person aggregation",
+    "net and ground separate",
+    "duplicate-step integration does not double count",
+    "partial-env impulse reset",
+    "native count mismatch fails closed",
+    "audit includes native-count readback"
+  ],
+  "gpu_native_runtime_verified": false,
+  "memory_estimate_for_4096": "458 filtered columns *4096*3*float32 =22.51 MB matrix values; history_length0 aliases history. Native per-contact point buffers add memory and may saturate; max_contacts_per_body32 default requires smoke audit.",
+  "integration": "contacts=register_contact_channels(scene) during scene setup; channels.validate() after sim.reset; values=channels.read(sample_dt=physics_dt,step_id=common_physics_tick) once/substep for sampled impulse. Controller read can omit dt. env_ids reset via channels.reset(env_ids)."
+}

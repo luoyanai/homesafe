@@ -1,0 +1,104 @@
+{
+  "scope": "Read-only authored USD geometry and 49s measured-pose audit; no Kit/IK/native reachability test",
+  "table1_world_AABB": {
+    "min": [
+      0.30605735557184577,
+      -1.690795791766956,
+      0.0
+    ],
+    "max": [
+      1.4139425457726906,
+      0.5635987728521936,
+      0.7768959541382789
+    ]
+  },
+  "palm_geometry": {
+    "finger_forward_local": [
+      1,
+      0,
+      0
+    ],
+    "thin_axis_local": "Y",
+    "palmar_outward_normal_local": {
+      "left": [
+        0,
+        -1,
+        0
+      ],
+      "right": [
+        0,
+        1,
+        0
+      ]
+    },
+    "evidence": "Palm collision extent x0..0.0867m, y\u00b1~0.021m, z\u00b10.0439m; index/middle joint origins at x~.0777 and z\u00b1.0285. Original bilateral grasp offset left(.125,-.040,0),right(.125,+.040,0) identifies mirrored palmar sides.",
+    "surface_distance_from_link_origin_m": 0.020318158
+  },
+  "candidate": {
+    "left_contact_world_xyz": [
+      1.38,
+      0.12,
+      0.7768959541382789
+    ],
+    "right_contact_world_xyz": [
+      1.38,
+      0.32,
+      0.7768959541382789
+    ],
+    "left_palm_link_world_xyz": [
+      1.44,
+      0.12,
+      0.797214112138279
+    ],
+    "right_palm_link_world_xyz": [
+      1.44,
+      0.32,
+      0.797214112138279
+    ],
+    "left_palm_link_world_quat_wxyz": [
+      0.0,
+      0.0,
+      0.7071067811865476,
+      0.7071067811865476
+    ],
+    "right_palm_link_world_quat_wxyz": [
+      0.0,
+      0.0,
+      0.7071067811865476,
+      -0.7071067811865476
+    ],
+    "mapping": "Both local +X fingers point world\u2212X into table. Left \u2212Y and right +Y palmar normals point world\u2212Z. Contact reference is local x+.060m on the palm surface; these are palm LINK targets, not old bottle grasp-point targets.",
+    "position_phase_hint": "Lift left palm above tabletop before crossing edge, approach with positive clearance, then descend under bounded learned action; do not teleport through table."
+  },
+  "static_reachability": {
+    "left": {
+      "shoulder_world_xyz": [
+        1.8920507431030273,
+        0.17230434715747833,
+        1.0696772336959839
+      ],
+      "shoulder_to_palm_target_distance_m": 0.5303977485628478,
+      "sum_chain_translation_upper_bound_m": 0.452091677,
+      "within_chain_length_upper_bound": false,
+      "orientation_delta_from_49_deg": 148.07068210800585
+    },
+    "right": {
+      "shoulder_world_xyz": [
+        1.7139270305633545,
+        0.26294487714767456,
+        1.0545636415481567
+      ],
+      "shoulder_to_palm_target_distance_m": 0.38015797427442777,
+      "sum_chain_translation_upper_bound_m": 0.452091677,
+      "within_chain_length_upper_bound": true,
+      "orientation_delta_from_49_deg": 120.89235973727021
+    },
+    "required_left_shoulder_shift_toward_minus_x": "About0.10m minimum geometric bound; ~0.12m gives slight reach margin. This must be produced by learned stepping/torso movement, not a root setter."
+  },
+  "limitations": [
+    "Left hand cannot reach proposed palm support from unchanged49s shoulder; requires learned base/torso displacement or alternate support.",
+    "Geometric chain-length upper bound is necessary only; full joint limits, self-collision and swept contact feasibility remain unverified. Wrist quaternion changes are substantial; use orientation soft cost/gradual target rather than hard pose assumption.",
+    "Support y+.12/+.32 stays on robot side away from seated person y~\u2212.6 and chair; this is not a swept collision proof.",
+    "New policy must release bottle before right-palm support. Do not use old local grasp offset(.125,.04,0) as support point."
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "scope": "NEW safety_recovery task; read-only old training/assets; no Kit, no old training resume, CPU USD build only",
+  "verified_local_sources": [
+    "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/env.yaml",
+    "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/bottle_floor_filter_audit.json",
+    "scene_variants/seated_delivery_v4_continuous/floor_contact_partition_v3.py",
+    "scene_variants/seated_delivery_v4_continuous/bottle_floor_contact_v1.py",
+    "scene_variants/seated_delivery_v4_continuous/build_reactive_human.py",
+    "scene_variants/seated_delivery_v4_continuous/reactive_human.py",
+    "scene_variants/seated_delivery_v4_continuous/reactive_human_sensors.py",
+    "scene_variants/seated_delivery_v4_continuous/human_turn_v3.py",
+    "scene_variants/seated_delivery_v4_continuous/sliding_floor_v5.py",
+    "training/single_bottle/loaded_walk_env_cfg.py",
+    "training/dual_bottle/env_cfg.py",
+    "training/vendor/IsaacLab/source/isaaclab/isaaclab/scene/interactive_scene.py",
+    "training/vendor/IsaacLab/source/isaaclab/isaaclab/sensors/contact_sensor/contact_sensor.py",
+    "/home/ly/Isaac/isaac-sim/extscache/omni.physics.tensors-107.3.26+107.3.3.lx64.r.cp311.u353/omni/physics/tensors/impl/api.py"
+  ],
+  "hardware": {
+    "gpu": "RTX4080",
+    "vram_total_MiB": 16376,
+    "target_num_envs": 4096,
+    "target_feasibility": "unmeasured; 4096 full-fidelity human+robot+chair cannot be promised on16GB before native GPU scaling gates"
+  },
+  "current_cfg_usability": {
+    "isaaclab_version": "0.48.0 editable package",
+    "scene_framework": "ManagerBasedRLEnv / InteractiveScene available",
+    "old_cpu41": {
+      "num_envs": 1,
+      "device": "cpu",
+      "replicate_physics": false,
+      "clone_in_fabric": false,
+      "dt": 0.005
+    },
+    "new_cfg": {
+      "num_envs_initial": 4,
+      "device": "cuda:0",
+      "headless": true,
+      "enable_cameras": false,
+      "render_mode": null,
+      "replicate_physics": true,
+      "clone_in_fabric": "gate after GPU4 and128 exact-filter tests",
+      "dt": 0.005,
+      "control_dt": 0.02,
+      "env_spacing": 8.0,
+      "cross_environment_collision_filtering": "mandatory because original four floor boxes extend100m; per-environment IDs must isolate all overlapping copies"
+    },
+    "do_not_reuse_loaded_walk_step": "It maps12 learned leg residuals + frozen upper policy into35 motor inputs. New actor must own all43native actuated joints."
+  },
+  "physics_inventory": {
+    "room_before": {
+      "prims": 3819,
+      "enabled_colliders": 2795,
+      "rigid_bodies": 28,
+      "joints": 25,
+      "enabled_collider_types": {
+        "Mesh": 1,
+        "Cube": 2750,
+        "Cylinder": 33,
+        "Capsule": 11
+      },
+      "local_floor_cells": 2550
+    },
+    "room_after": {
+      "prims": 743,
+      "enabled_colliders": 253,
+      "rigid_bodies": 28,
+      "joints": 25,
+      "enabled_collider_types": {
+        "Mesh": 1,
+        "Cube": 208,
+        "Cylinder": 33,
+        "Capsule": 11
+      },
+      "local_floor_cells": 8
+    },
+    "robot_native": {
+      "rigid_bodies": 46,
+      "joints_including_fixed": 45,
+      "actuated_joint_dofs": 43,
+      "enabled_colliders": 33,
+      "collider_types": {
+        "Mesh": 23,
+        "Cube": 2,
+        "Sphere": 8
+      }
+    },
+    "bottles": {
+      "rigid_bodies": 2,
+      "colliders": 2,
+      "native_shape": "analyticCylinder radius.032 height.215",
+      "mass_each_kg": 0.45
+    },
+    "per_env_total": {
+      "rigid_bodies": 76,
+      "joints_including_fixed": 70,
+      "enabled_colliders": 288
+    },
+    "at4096": {
+      "rigid_bodies": 311296,
+      "joints_including_fixed": 286720,
+      "enabled_colliders": 1179648,
+      "uncropped_enabled_colliders": 11591680,
+      "floor_cells_before": 10444800,
+      "floor_cells_after": 32768
+    },
+    "human": {
+      "dynamic_bodies": 16,
+      "standalone_D6_joints": 15,
+      "total_mass_kg": 65,
+      "joint_exclude_from_articulation": true,
+      "required": "preserve original capsule/box/foot shapes, constraints, limits, all drive gains/force caps, inertias, self collision filters"
+    },
+    "chair": {
+      "dynamic_bodies": 11,
+      "passive_revolute_joints": 10,
+      "total_mass_kg": 12,
+      "wheel_mass_each_kg": 0.27,
+      "fork_mass_each_kg": 0.08,
+      "chassis_mass_kg": 10.25,
+      "axle_drag_cap_Nm": 0.18,
+      "swivel_cap_Nm": 0.15
+    }
+  },
+  "visual_stripping": {
+    "implemented_file": "training/safety_recovery/build_training_scene.py",
+    "cpu_validated_asset": "training/safety_recovery/assets/room_training_collision.usdc",
+    "default_prim": "Office",
+    "external_references": 0,
+    "room_pure_visual_prims_removed": 528,
+    "room_prims_before": 3819,
+    "room_prims_after": 743,
+    "safe_to_omit": "Pure visual skin/skeleton animation, textures, shaders, cameras/lights, water film/droplets and render-only furniture details; materials carrying actual PhysicsMaterialAPI/resolved physics binding are retained without shaders. Render meshes which also serve as collision geometry remain.",
+    "cannot_omit": "All16 human physical bodies, all10 passive caster joints and5 wheel contact shapes, chair seat/back/arms compound collisions, table/desk and remaining physical furniture/architecture, robot torso/sole/hand colliders, both bottles, slip tile and original four support boxes. No robot asset edits implemented here."
+  },
+  "floor_fidelity": {
+    "authoritative_runtime_configuration": "floor_contact_partition_v3 + bottle_floor_contact_v1, notv2",
+    "original_four_boxes": "Preserved byte-equivalent physical attributes/poses/geometry; robot/human/chair continue contacting these originals. Never disable them.",
+    "bottle_only_cells": "Original2550 exact cells intersected with domain[-1,4]x[-2,2], leaving8 coplanar cubes at original topZ0/thickness.05/physical material and original interior boundaries.",
+    "domain_bounds_xy": [
+      -1,
+      4,
+      -2,
+      2
+    ],
+    "support_area_m2": 20,
+    "shared_slip_tile_area_m2": 0.87,
+    "small_cell_area_m2": 19.13,
+    "required_filter_function": "build_training_scene.author_bottle_floor_filters(stage,env_prefix) before physics after all actors spawn; nonbottles ignore all8cells, both bottles ignore fourlargefloor, Surface remains common.",
+    "filter_relation_targets_per_env_estimate": 592,
+    "old_filter_relation_targets_per_env_estimate": 186158,
+    "termination": "Both baseline+learner terminate on any active body support AABB approaching outside domain (use guard margin before bottle support leaves); no claiming whole100m equivalence outside domain.",
+    "source_room_warning": "room_frozen correctly retains old4 enabled; run41 runtime pair filters are not baked into local room asset. Builder authors room27body exclusions; final spawn hook must additionally author robot and bottle filters."
+  },
+  "human_vectorization": {
+    "remove_runtime_visual_skinning": true,
+    "remove_ReactiveHuman_cpu_numpy_loops": true,
+    "readback_plan": "Read16body poses/velocities/contact forces as[env,body,...] tensors; subtract env origins; GPU quaternion rotations, anatomical tilt, contact max and per-env peak/first_contact states with torch masks. Keep D6 physical behavior native.",
+    "attention_plan_for_initial_training": "Use common snapshot49 settled human D6target values supplied by root; preserve original gains/force caps/limits and keep targets fixed for both policies. Do not run live per-env Python USD attention loops or claim exact original phase-dependent human attention.",
+    "why_not_simple_articulation_conversion": "Current15maximal-coordinate D6 excludeFromArticulation=True. Converting to reduced-coordinate articulation changes solver/constraint behavior and is outside fidelity scope.",
+    "API_gap": "Installed omni.physics.tensors api exposes articulation DOF targets but no standaloneD6 drive target batch setter; exact dynamic per-env attention would require a separate verified native extension or new dynamics validation."
+  },
+  "slip_vectorization": {
+    "state": "GPU torch per-env support_armed,trigger_time,direction_xy,duration,speed; arm from native footFz/yaw/phase/region then latch geometric direction and sin\u00b2pulse. Preserve real contact-surface excitation, no robot/root pushes.",
+    "API_gap": "No surface_velocity batch setter found in installed physics tensor API; old FloorPulse authors env0USD attr and roundtrips CPU. Not4096-ready.",
+    "reserved_interface": "Per-env kinematic slip tile RigidObject with batched velocity/target interface must first demonstrate equivalent contact conveyor velocity, no unintended floor translation/edges/energy; otherwise verified native surface-velocity batch extension. Root owns this implementation/calibration.",
+    "not_equivalent": "A single global surface pulse cannot provide independent per-env episode clocks. Random external robot forces are not a silent replacement."
+  },
+  "sensor_scaling": {
+    "old_filter_count_verified_per_human_body": 44,
+    "human_force_matrix_shape_target": [
+      4096,
+      16,
+      44,
+      3
+    ],
+    "float32_matrix_memory_MiB": 33.0,
+    "history_one_extra_matrix_MiB": 33.0,
+    "old_point_buffer_capacity": 8388608,
+    "point_capacity_formula": "16sensors*128max_contacts_perbody*4096envs even track_contact_points=False; contact_view allocation scales with max_contact_data_count_per_prim",
+    "recommended": "Keep track_poseTrue only needed bodies; no contact points/friction trajectories unless loss requires; history_length0 or1; start max_contact_data_count_per_prim8 or16, increase on overflow diagnostics rather than blind128. Preserve16body pair attribution for human safety, net forces alone cannot distinguish robot from chair support.",
+    "path_bug": "HumanRobotContactSensor hardcodes env0 absolute body filters and single-env shape assertion in ReactiveHuman; replace with env-relative explicit44body paths using wildcard env namespace, validate filter_count remains44 not44*4096 and inject contact in one env to verify no cross-env attribution.",
+    "torso_metric": "Force resultant is sampled normal vector, not impulse/injury; integrate contacts over dt and report limits. No medical threshold claim."
+  },
+  "full_body_actions": {
+    "dimension": 43,
+    "groups": {
+      "legs": 12,
+      "waist": 3,
+      "arms_shoulders_elbows_wrists": 14,
+      "hands": 14
+    },
+    "implementation": "NewJointPositionAction or direct43DOF batched target term using actual native joint order and existing native actuator PD/torque/speed limits, slew bounded. Upper/waist must receive learned actions, not frozen upper-policy commands.",
+    "old_codes_to_reference_not_modify": [
+      "training/single_bottle/loaded_walk_env_cfg.py:RightBottleLoadedWalkRLEnv.step",
+      "training/dual_bottle/env_cfg.py:ActionsCfg"
+    ],
+    "train_task_namespace": "SafetyRecovery-v0 with isolated checkpoints/logs/config/action schema; old12leg learner remains stopped."
+  },
+  "minimum_new_files_next": [
+    {
+      "path": "training/safety_recovery/env_cfg.py",
+      "purpose": "Own ManagerBasedRLEnv scene43DOF action/sensors/GPU4 entry, no camera, immutable source asset paths"
+    },
+    {
+      "path": "training/safety_recovery/mdp.py",
+      "purpose": "GPU observation,reward,cost,reset and domain guard; relative human/chair/bottle state and true human contacts"
+    },
+    {
+      "path": "training/safety_recovery/contact_sensors.py",
+      "purpose": "Correct explicit per-env44robot body filters and batched16human data with no env0 indexing"
+    },
+    {
+      "path": "training/safety_recovery/slip_surface.py",
+      "purpose": "Reserved batched native tile backend validated against oldnative contact pulse"
+    },
+    {
+      "path": "training/safety_recovery/snapshot_reset.py",
+      "purpose": "Restore common robot+human+chair caster+bottle states and fixed snapshot49D6targets for reset env_ids, reset pulse/sensor histories; all resets explicit newtask mechanism"
+    }
+  ],
+  "validation_gates": [
+    {
+      "envs": 4,
+      "checks": "No renderer/old process. Same frozen source masses/inertias/limits/geometries, successful44filter local contact attribution, bottle drop on8cells, wheel contact on old4, foot support on original surfaces, D6human settle, no GPU fallback/capacity overflow."
+    },
+    {
+      "envs": 128,
+      "checks": "replicate_physics/clone compatibility and isolation for maximalD6+chair articulations; asynchronous subset resets without touching otherenvs; exact envrelative filter target retargeting."
+    },
+    {
+      "envs": 512,
+      "checks": "Measure VRAM allocated/reserved+PhysX native heap and pinned host RAM; p50/p95physics time and contacts/patches; no contact bufferoverflow/fallback."
+    },
+    {
+      "envs": 1024,
+      "checks": "Fit physically identical asset and43DOF PPO rollout with>=2GiB GPUheadroom; choose real feasible batchsize instead of fabricating4096."
+    },
+    {
+      "envs": 4096,
+      "checks": "Only after measured projection fits16GB; otherwise lowernum_envs with samephysics or use largerGPU, no deletion/simplification of human/caster/robotcollisions to meet batchsize."
+    }
+  ],
+  "memory_limits": {
+    "not_measured": "No Kit/GPU simulation started in this task",
+    "body_root_state_tensor_float32_MiB": 15.4375,
+    "one43DOFaction_tensor_MiB": 0.671875,
+    "PPO_example_rollout_T24_obs400_actions43_fp32_MiB": 166.125,
+    "not_in_examples": "PhysX convex meshes/contactconstraints/articulations/broadphase/solver heaps, PPOoptimizer/activations, existing frozen teacher if used as initialization, USD clone metadata, pinned host contact buffers. Estimate examples are lower bounds, not full fit predictions.",
+    "physx_config_source": "training/vendor/IsaacLab/source/isaaclab/isaaclab/sim/simulation_cfg.py:PhysxCfg",
+    "default_buffers": "contact_count2^23 pinned host, patch_count163840; pair buffers/heap/collision_stack defaults must be measured and tuned only on observed overflow. Do not scale every GPU buffer linearly by4096."
+  },
+  "completed_in_this_task": {
+    "builder_and_CPU_USD_validation": true,
+    "full_room_nonfloor_physics_preserved": true,
+    "asset_external_refs": 0,
+    "GPU_native_smoke": false,
+    "training_started": false,
+    "old_training_resumed": false,
+    "two_env_filter_composition_test": "training/safety_recovery/research/training_scene_cpu_filter_test.json",
+    "asset_sha256": "1272ad879b00838e1598b9db391b1ce087ee675858ed2db272bef73a1e3c8a6d"
+  },
+  "limitations": "CPU USD equality establishes authored metadata/collision geometry fidelity; it does not establish GPU solver equivalence,4096fit, surface-conveyor equivalence, or learned safety improvement."
+}

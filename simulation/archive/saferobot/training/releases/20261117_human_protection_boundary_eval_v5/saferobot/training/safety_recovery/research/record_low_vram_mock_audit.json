@@ -1,0 +1,61 @@
+{
+  "status": "CPU_COMPILE_AND_PURE_MOCK_PASS",
+  "Kit_started": false,
+  "recording_started": false,
+  "native_VRAM_savings_verified": false,
+  "entry_sha256": "64019aeccd06f6f57d6341a4cc2369c7dff8e08673c9fb3ca59db93ae26df3fc",
+  "defaults": {
+    "resolution": [
+      640,
+      360
+    ],
+    "samples": 1,
+    "steps": 400,
+    "real_frames": 200,
+    "fps": 25,
+    "video_duration_s": 8,
+    "simulation_duration_s": 8,
+    "camera_eye": [
+      1.5,
+      1.95,
+      2.35
+    ],
+    "camera_look": [
+      1.8,
+      -0.05,
+      0.58
+    ]
+  },
+  "unchanged_physics": {
+    "dt": 0.0025,
+    "decimation": 8,
+    "GPU_solver": true,
+    "CPU_tensors": true,
+    "chaircap": 100,
+    "position_first": true,
+    "bodytarget": 1.58,
+    "fullfloor": 1
+  },
+  "render_only_changes": {
+    "/rtx-transient/resourcemanager/enableTextureStreaming": true,
+    "/rtx-transient/resourcemanager/texturestreaming/memoryBudget": 0.04,
+    "/rtx-transient/resourcemanager/maxMipCount": 10,
+    "/rtx/translucency/enabled": false,
+    "/rtx/reflections/enabled": false,
+    "/rtx/indirectDiffuse/enabled": false,
+    "/rtx/ambientOcclusion/enabled": false,
+    "/rtx-transient/dlssg/enabled": false
+  },
+  "settings_primary_evidence": [
+    "/home/ly/Isaac/IsaacLab_v23/source/isaaclab/isaaclab/sim/simulation_cfg.py RenderCfg",
+    "/home/ly/Isaac/isaac-sim/extscache/omni.rtx.settings.core-0.6.5+69cbf6ad/omni/rtx/settings/core/widgets/common_widgets.py lines754\u2013800"
+  ],
+  "memory_guard": {
+    "free_before_Kit_min_mib": 6144,
+    "free_while_recording_reserve_mib": 1024,
+    "recorder_process_max_mib": 4096,
+    "samples_every25_real_frames": true,
+    "signals_other_processes": false
+  },
+  "warning": "No reliable total-VRAM bound has been established. Renderer initialization may allocate before a guard check. If freeVRAM below6GiB, default refuses while training continues; do not claim safe concurrency from these CPU tests."
+}

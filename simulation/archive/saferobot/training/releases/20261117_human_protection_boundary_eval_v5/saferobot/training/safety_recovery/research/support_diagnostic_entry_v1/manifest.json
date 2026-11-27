@@ -1,0 +1,60 @@
+{
+  "status": "CPU_COMPILE_AND_PURE_MOCK_ONLY",
+  "Kit_started": false,
+  "training_started": false,
+  "actual_checkpoint_loaded": false,
+  "physics_solver": "cpu",
+  "cameras": false,
+  "rendering": false,
+  "cfg_checks": "CPU1/full1/observable49/dt.0025/decimation8/cap100/posfirst/body1.58",
+  "mask_cases": [
+    {
+      "zero_left": false,
+      "zero_all": false,
+      "masked_count": 0,
+      "names": []
+    },
+    {
+      "zero_left": true,
+      "zero_all": false,
+      "masked_count": 7,
+      "names": [
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint"
+      ]
+    },
+    {
+      "zero_left": false,
+      "zero_all": true,
+      "masked_count": 14,
+      "names": [
+        "left_shoulder_pitch_joint",
+        "right_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "right_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "right_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "right_elbow_joint",
+        "left_wrist_roll_joint",
+        "right_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "right_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_wrist_yaw_joint"
+      ]
+    }
+  ],
+  "actual_policy_claim_when_masked": false,
+  "files": {
+    "evaluate_checkpoint.py": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+    "controller_configuration.py": "efe1689e86de6c947df7372d8e0513e509fb8a9cfdf1115d0ad2a20cbae90966",
+    "entry.py": "c8054b64267eb40141eb8bef539bf80a9f6a1d3f1e6bb3bce07fab9c74ded98a"
+  },
+  "provenance": "Copied workspace support_reach_probe/evaluate_checkpoint/controller_configuration into independent directory; original checkpoint+original root and complete pinned candidate manifest still required."
+}

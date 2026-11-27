@@ -1,0 +1,14 @@
+{
+  "status": "PASS_CPU_COMPILE_AND_SYNTHETIC_ONLY",
+  "real_checkpoint_migrated": false,
+  "Kit_started": false,
+  "network_optimizer_normalizer_RNG_counter_tensor_values_preserved": true,
+  "seven_new_control_fields_shapes_dtypes_zero_verified": true,
+  "optional_arm_reference_from_original43joint_names_q_verified": true,
+  "old_nonempty_bank_rejected": true,
+  "protected_tensor_change_rejected": true,
+  "canonical_schema_matches_runtime_signature": true,
+  "parent_unmodified": true,
+  "entry_sha256": "2c349114fe345861f461b957de4701dfa2b27b4f467e408cbb1698e1b89e5127",
+  "base_helper_sha256": "ea67a06759b847863001547d6cd1cd0dd8cb494694c0b061b82c20798a9f895e"
+}

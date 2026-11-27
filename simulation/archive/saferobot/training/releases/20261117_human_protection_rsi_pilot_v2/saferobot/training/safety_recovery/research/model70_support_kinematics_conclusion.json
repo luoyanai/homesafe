@@ -1,0 +1,112 @@
+{
+  "schema": "model70_support_kinematics_conclusion_v1",
+  "scope": "Read-only original robotUSD FK, model70 CPU native video trace, frozen reachable_support_v1 control. No Kit, control changes, rollout or recording.",
+  "solver_backend_limit": "The supplied model70 preview uses CPU solver; it is not a matched GPU2048 policy evaluation. Kinematic reconstruction remains valid for those measured states.",
+  "validated_FK": {
+    "source49_max_link_origin_error_m": 3.5944746077e-07,
+    "all_model70_frames_max_left_palm_error_m": 4.5883287869e-07,
+    "all_model70_frames_max_right_palm_error_m": 4.3486168114e-07,
+    "method": "USDlocalPos/Rot0, jointaxis/angle, inverseLocalPos/Rot1; recurse from actualpelvisWXYZ; independently compared observedbody/palm positions."
+  },
+  "validated_target_reconstruction": {
+    "ticks": 16,
+    "elapsed_s_range": [
+      0.42,
+      1.92
+    ],
+    "max_target_error_rad": 1.25066083e-07,
+    "method": "NumericalJacobian of validatedFK reconstructs translationDLS(.06), boundedIKdelta, actualsavedactorresidual, jointlimits and3rad/s target_slew.",
+    "conclusion": "No support Jacobian sign/index/COM-offset error detected in tested outside-gate leftarm path."
+  },
+  "current_model70_not_old_model10": {
+    "left_contact_max_N": 0,
+    "left_palm_min_x_before_failure_m": 1.728640914,
+    "right_contact_first_above5N_s": 0.4,
+    "right_contact_first_above50N_s": 1.8,
+    "right_peak_N": 160.5803833,
+    "first_failure_s": 2.519998312,
+    "left_joint_limits": "t1.5 and2.0 no armjoint within.03rad limit; oldmodel10 elbow/wrist saturation is not this run mechanism.",
+    "left_target_minus_actual_max_rad_at1_8s": 0.032075524,
+    "torque_limit": "No native appliedeffort/torque logged. Small targetoffsets and finite response do not establish gravity compensation sufficiency, but cannot justify asserting PDforce deficiency."
+  },
+  "position_IK_at_current_observed_torso": {
+    "left_lowgoal_best_error_m_at1_0_1_5_2_0": [
+      0.1606,
+      0.158,
+      0.1105
+    ],
+    "left_highclearance_goal_best_error_m_at1_0_1_5_2_0": [
+      0.1212,
+      0.1179,
+      0.0734
+    ],
+    "interpretation": "Position-first reduces orientation competition but unchangedwaistyaw and off-axis shoulder geometry leave substantial constrainedposition error. IK multistart results are numerical bestfound, not proofs of globalminimum."
+  },
+  "waist_and_nearedge_candidate": {
+    "reviewed_control": "waisttarget=wrap(\u2212pi\u2212rootyaw),clamp\u00b11.2; allbodyposes unchanged until real motorresponse; nearestedgegoal x=1.41394255\u2212.025",
+    "direction": "Negativewaistrotation is the direction towarddesk from current rootyaw\u2248\u22122; positive similarlysized rotations do not give bilateral reach in scan. This is geometric facingdirection, not a certifiedcollisionfree route.",
+    "at_actual_t1_8s": {
+      "root_xyz": [
+        1.676,
+        0.152,
+        0.768
+      ],
+      "observed_torso_yaw_rad": -1.863,
+      "waist_target_rad": -1.2,
+      "offline_torso_yaw_rad": -3.062,
+      "position_only_left_goal_error_m_less_than": 0.001,
+      "position_only_right_goal_error_m": 0.00011,
+      "threshold_in_scan": "waist\u22121.15 leftlowgoalerror2.08mm;\u22121.17 both<1mm;\u22121.2 supplies some margin",
+      "left_low_solution_q_rad": [
+        -0.7171,
+        -0.2124,
+        -0.1376,
+        1.3291,
+        0.7762,
+        -0.1676,
+        -0.1055
+      ],
+      "right_low_solution_q_rad": [
+        -0.6052,
+        -0.0023,
+        -1.1513,
+        0.9377,
+        -0.1416,
+        0.5793,
+        0.9122
+      ],
+      "left_right_min_joint_limit_margins_rad": [
+        0.7653,
+        0.7022
+      ],
+      "left_right_maxjointmotion_3rad_s_time_lowerbounds_s": [
+        0.3569,
+        0.2341
+      ]
+    },
+    "critical_limits": [
+      "At initial rootx1.81,waist\u22121.2+near-edge alone still leaves positionIK errors~79mmleft/82mmright. Realapproach remains necessary.",
+      "Offline endpointsolutions ignore collisionpaths, dynamics, inertia, torque capacities and finite time. Armclearance must be physically achieved before lowering onto/over tableedge.",
+      "Restoring original full6D fixedpalm orientation afterinsidegate is not fully guaranteed: at t1.8 waist\u22121.2 nearestedge, best4seedleft positionerror15.8mm with rotationerror.00764rad andwristroll nearupperlimit;right6D solves essentiallyexact.",
+      "A1.2rad waist change at existing3rad/s target_slew has at least.4s commandtravel; realresponse may be slower. No instantkinematic restoration permitted."
+    ]
+  },
+  "one_minimal_next_control_measure": "The root-proposed bounded realwaist facingcorrection plus nearesttableedge25mm target directly addresses the demonstrated shouldergeometry. Keep currentPD,physicalassets,surface schedule and existingpositionfirstlogic, then measure both actualpalmcontacts/pose; defer targetaccumulation/gravitygainchanges until nativegeometry check. If leftinsidegate then fails, inspect orientationtask and physicalhand clearance before increasingforces.",
+  "do_not_claim": [
+    "Currenthealthytraining stopped or modified",
+    "Candidate already succeeds",
+    "CPUpreview equals GPUtraining evaluation",
+    "Isolatedinitialkick from no-renderreset is causal leftarm evidence",
+    "OfflineIK path is collisionfree or dynamicalproof"
+  ],
+  "artifacts": [
+    "model70_arm_kinematics_audit.py",
+    "model70_offline_fk_ik_audit.json",
+    "model70_IK_target_reconstruction.json",
+    "model70_waist_reach_scan.py",
+    "model70_waist_reach_scan_audit.json",
+    "model70_waist_refined_ik.json",
+    "model70_aligned_6d_ik.py",
+    "model70_aligned_6d_ik_audit.json"
+  ]
+}

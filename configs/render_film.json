@@ -1,0 +1,37 @@
+{
+  "full_task": "task.mp4",
+  "native_intro": "intro.mp4",
+  "real_photo": "room.jpg",
+  "pickup_csv": "pickup.csv",
+  "candidates": {
+    "A": "baseline.mp4",
+    "C": "rsi.mp4"
+  },
+  "value_assets": {
+    "rgb": "semantic/static_rgb.png"
+  },
+  "native_intro_duration_s": 16,
+  "native_brightness": 1.08,
+  "native_phase_labels": [
+    {
+      "start_s": 0,
+      "end_s": 3,
+      "label": "An interactive room."
+    },
+    {
+      "start_s": 3,
+      "end_s": 6,
+      "label": "Gravity. Contact."
+    },
+    {
+      "start_s": 6,
+      "end_s": 12,
+      "label": "Push. Roll. Settle."
+    },
+    {
+      "start_s": 12,
+      "end_s": 16,
+      "label": "A connected physical scene."
+    }
+  ]
+}

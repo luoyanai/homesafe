@@ -1,0 +1,501 @@
+{
+  "status": "STARTUP_CONTACT_IMPULSE_CONFIRMED_NOT_LEARNING_RESULT",
+  "source_run": "training/logs/safety_recovery/gpu4_readback_initial_impulse01",
+  "initial_contract": {
+    "FK_max_position_error_m": 1.2728069123113528e-06,
+    "FK_max_quat_error_deg": 0.03956468030810356,
+    "q_max_abs_error": 0.0,
+    "qd_max_abs_error": 0.0,
+    "native_target_max_abs_error_vs49_issued": 0.0,
+    "mass_max_abs_error": 0.0,
+    "inertia_max_abs_error": 0.0,
+    "mass_sum_kg": 34.23630299419165,
+    "current_contact_offset_shape": [
+      4,
+      46
+    ],
+    "source41_contact_offset_shape": [
+      1,
+      66
+    ]
+  },
+  "first_substeps_env0": [
+    {
+      "substep": 0,
+      "expected_elapsed_s": 0.0,
+      "root_z_m": 0.7719902992248535,
+      "root_vz_m_s": 0.07882819324731827,
+      "foot_Fz_N": [
+        524.3309936523438,
+        445.043701171875
+      ],
+      "sum_foot_Fz_N": 969.3746948242188,
+      "max_applied_joint_torque_Nm": 24.959611892700195,
+      "top_net_contacts": [
+        {
+          "body": "left_ankle_roll_link",
+          "force_N": [
+            -1.089673638343811,
+            -0.041820358484983444,
+            524.3309936523438
+          ]
+        },
+        {
+          "body": "right_ankle_roll_link",
+          "force_N": [
+            -0.7362654805183411,
+            -0.5383318066596985,
+            445.043701171875
+          ]
+        },
+        {
+          "body": "left_wrist_yaw_link",
+          "force_N": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "substep": 1,
+      "expected_elapsed_s": 0.005,
+      "root_z_m": 0.7862274646759033,
+      "root_vz_m_s": 3.4245054721832275,
+      "foot_Fz_N": [
+        11414.091796875,
+        11940.193359375
+      ],
+      "sum_foot_Fz_N": 23354.28515625,
+      "max_applied_joint_torque_Nm": 24.959611892700195,
+      "top_net_contacts": [
+        {
+          "body": "right_ankle_roll_link",
+          "force_N": [
+            0.0,
+            0.0,
+            11940.193359375
+          ]
+        },
+        {
+          "body": "left_ankle_roll_link",
+          "force_N": [
+            0.0,
+            0.0,
+            11414.091796875
+          ]
+        },
+        {
+          "body": "right_hand_thumb_2_link",
+          "force_N": [
+            17.515676498413086,
+            5.191630840301514,
+            1.281770944595337
+          ]
+        }
+      ]
+    },
+    {
+      "substep": 2,
+      "expected_elapsed_s": 0.01,
+      "root_z_m": 0.8032529354095459,
+      "root_vz_m_s": 3.461458921432495,
+      "foot_Fz_N": [
+        0.0,
+        0.0
+      ],
+      "sum_foot_Fz_N": 0.0,
+      "max_applied_joint_torque_Nm": 139.0,
+      "top_net_contacts": [
+        {
+          "body": "right_hand_middle_1_link",
+          "force_N": [
+            -17.245309829711914,
+            -3.2003536224365234,
+            -2.0290024280548096
+          ]
+        },
+        {
+          "body": "right_hand_thumb_2_link",
+          "force_N": [
+            5.893120765686035,
+            1.8621811866760254,
+            0.48011550307273865
+          ]
+        },
+        {
+          "body": "torso_link",
+          "force_N": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "substep": 3,
+      "expected_elapsed_s": 0.015,
+      "root_z_m": 0.8203213810920715,
+      "root_vz_m_s": 3.437973976135254,
+      "foot_Fz_N": [
+        0.0,
+        0.0
+      ],
+      "sum_foot_Fz_N": 0.0,
+      "max_applied_joint_torque_Nm": 90.79552459716797,
+      "top_net_contacts": [
+        {
+          "body": "right_hand_middle_1_link",
+          "force_N": [
+            -9.846811294555664,
+            -1.4801228046417236,
+            -1.5115587711334229
+          ]
+        },
+        {
+          "body": "right_hand_thumb_2_link",
+          "force_N": [
+            7.551970481872559,
+            2.3909077644348145,
+            0.8222669363021851
+          ]
+        },
+        {
+          "body": "torso_link",
+          "force_N": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "substep": 4,
+      "expected_elapsed_s": 0.02,
+      "root_z_m": 0.8372509479522705,
+      "root_vz_m_s": 3.3858399391174316,
+      "foot_Fz_N": [
+        0.0,
+        0.0
+      ],
+      "sum_foot_Fz_N": 0.0,
+      "max_applied_joint_torque_Nm": 59.36743927001953,
+      "top_net_contacts": [
+        {
+          "body": "right_hand_middle_1_link",
+          "force_N": [
+            -10.95528507232666,
+            -1.5547815561294556,
+            -2.062331438064575
+          ]
+        },
+        {
+          "body": "right_hand_thumb_2_link",
+          "force_N": [
+            6.87634801864624,
+            2.1796696186065674,
+            0.9860697388648987
+          ]
+        },
+        {
+          "body": "torso_link",
+          "force_N": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ],
+  "asset_default_variants": {
+    "Physics": "SimplifiedPhysX",
+    "Sensor": "Sensors",
+    "left_hand": "ThreeFinger",
+    "right_hand": "ThreeFinger"
+  },
+  "authored_variant_comparison": {
+    "SimplifiedPhysX": {
+      "enabled_authored_collider_count": 33,
+      "feet": {
+        "left": [
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_05",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              0.12,
+              0.026000000000000023,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_04",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              0.12,
+              -0.025999999999999968,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_07",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              -0.020000000000000004,
+              -0.025999999999999995,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_06",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              -0.02,
+              0.026000000000000023,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/OutsoleSafetyShell",
+            "enabled": true,
+            "type": "Mesh",
+            "bounds_m": [
+              [
+                -0.06584136933088303,
+                -0.03774179145693779,
+                -0.035409145057201385
+              ],
+              [
+                0.14236199855804443,
+                0.03784090280532837,
+                -0.029000140726566315
+              ]
+            ],
+            "vertices": 408,
+            "approximation": "convexDecomposition"
+          }
+        ],
+        "right": [
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_05",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              0.12,
+              0.02600000000000001,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_04",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              0.12,
+              -0.025999999999999968,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_07",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              -0.020000000000000004,
+              -0.025999999999999995,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_06",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              -0.02,
+              0.02600000000000001,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/OutsoleSafetyShell",
+            "enabled": true,
+            "type": "Mesh",
+            "bounds_m": [
+              [
+                -0.06584136933088303,
+                -0.03784090280532837,
+                -0.035409145057201385
+              ],
+              [
+                0.14236199855804443,
+                0.03774179145693779,
+                -0.029000140726566315
+              ]
+            ],
+            "vertices": 408,
+            "approximation": "convexDecomposition"
+          }
+        ]
+      }
+    },
+    "PhysX": {
+      "enabled_authored_collider_count": 53,
+      "feet": {
+        "left": [
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_05",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              0.12,
+              0.026000000000000023,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_04",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              0.12,
+              -0.025999999999999968,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_07",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              -0.020000000000000004,
+              -0.025999999999999995,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_06",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              -0.02,
+              0.026000000000000023,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/OutsoleSafetyShell",
+            "enabled": true,
+            "type": "Mesh",
+            "bounds_m": [
+              [
+                -0.06584136933088303,
+                -0.03774179145693779,
+                -0.035409145057201385
+              ],
+              [
+                0.14236199855804443,
+                0.03784090280532837,
+                -0.029000140726566315
+              ]
+            ],
+            "vertices": 408,
+            "approximation": "convexDecomposition"
+          }
+        ],
+        "right": [
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_05",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              0.12,
+              0.02600000000000001,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_04",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              0.12,
+              -0.025999999999999968,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_07",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              -0.020000000000000004,
+              -0.025999999999999995,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_06",
+            "enabled": true,
+            "type": "Sphere",
+            "local_center_m": [
+              -0.02,
+              0.02600000000000001,
+              -0.031000000000000028
+            ],
+            "radius_m": 0.004999999888241291
+          },
+          {
+            "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/OutsoleSafetyShell",
+            "enabled": true,
+            "type": "Mesh",
+            "bounds_m": [
+              [
+                -0.06584136933088303,
+                -0.03784090280532837,
+                -0.035409145057201385
+              ],
+              [
+                0.14236199855804443,
+                0.03774179145693779,
+                -0.029000140726566315
+              ]
+            ],
+            "vertices": 408,
+            "approximation": "convexDecomposition"
+          }
+        ]
+      }
+    }
+  },
+  "foot_geometry_identical_between_PhysX_and_SimplifiedPhysX": true,
+  "findings": [
+    "First simulated5ms interval raises root vz from+.07883 to+3.42451m/s, coincident with left/right11.414/11.940kN foot normal force. At second interval feet lose contact; torque peak139Nm appears only after initial launch.",
+    "Initial q/qd/native-issued-targets exactly match recorded49s; FK differs only1.27um, masses/inertias exactly match. These are excluded as direct data-restoration errors.",
+    "Wrong default SimplifiedPhysX variant is a proven scene mismatch and explains20 fewer authored colliders/current property entries. It must be corrected before qualification.",
+    "Foot sphere/outsole shapes and local lowest geometry are identical across both variants. Variant error alone does not establish cause of foot launch; repeat same passive diagnostic with correct PhysX/SensorNone.",
+    "No native contact-point/separation records were captured, so stale warmstart/manifolds vs cross-environment floor contacts vs backend contact cooking cannot be discriminated yet. Do not tune mass/solver to hide launch."
+  ],
+  "scope": "Read-only JSON and in-memory USD session-layer audit; no Kit or source modifications."
+}

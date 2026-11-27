@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "no_Kit": true,
+  "full300steps": true,
+  "episode_limit20_unchanged": true,
+  "physical_gate_no_clock": true,
+  "foot_zero_rejected": true,
+  "human_contact_rejected": true,
+  "natural_release_not_required": true,
+  "hold_telemetry_required": "support_stand_hold_active",
+  "passive_arm_target_and_velocity": true
+}

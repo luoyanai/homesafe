@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "unit_tests": 4,
+  "actual_run41_exports": {
+    "47": {
+      "sources_sha_verified": true,
+      "joint_count": 43,
+      "robot_link_reference_count": 46,
+      "rigid_body_count": 29,
+      "selected_env_origin_rebase": true,
+      "missing_state_explicit": [
+        "actuator",
+        "controller",
+        "native_physics",
+        "runtime",
+        "teacher_history"
+      ],
+      "external_baseline_schedule_samples": 1018,
+      "sample_velocity_world_m_s": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.19650301337242126,
+          0.979496955871582,
+          0.0
+        ],
+        [
+          2.9499837049541572e-33,
+          1.4704610013373303e-32,
+          0.0
+        ]
+      ]
+    },
+    "49": {
+      "sources_sha_verified": true,
+      "joint_count": 43,
+      "robot_link_reference_count": 46,
+      "rigid_body_count": 29,
+      "selected_env_origin_rebase": true,
+      "missing_state_explicit": [
+        "actuator",
+        "controller",
+        "native_physics",
+        "runtime",
+        "teacher_history"
+      ],
+      "external_baseline_schedule_samples": 918,
+      "sample_velocity_world_m_s": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.19650301337242126,
+          0.979496955871582,
+          0.0
+        ],
+        [
+          2.9499837049541572e-33,
+          1.4704610013373303e-32,
+          0.0
+        ]
+      ]
+    }
+  },
+  "helper_sha256": "853abb59dafeaa29e86863df5de9378b2841f7efd5b3da30ba31de4213599105",
+  "native_simulation_started": false,
+  "limitations": [
+    "Not a full PhysX checkpoint.",
+    "Pure tensor reset plan only; no simulator setter/adapter validated.",
+    "Baseline schedule uses recorded control labels; application boundary must be validated before native paired-policy comparisons.",
+    "Cold-reset and common initialization/warmup define a new fair benchmark; exact original video continuation is not claimed."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "bounded_native_execution_gap_audit_v1",
+  "scope": "read_only_source_and_saved_config; no Kit or simulation started",
+  "conclusion": "DirectRLEnv first physics divergence remains unlocalized; no source evidence of actuator gain or reset target mismatch. Parent validated original native ManagerBased prefix to 50s and will retain its complete raw.step and scene for handoff.",
+  "verified_equal": {
+    "actuators": [
+      "stiffness",
+      "damping",
+      "armature",
+      "effort_limit_sim",
+      "velocity_limit_sim",
+      "min_delay",
+      "max_delay"
+    ],
+    "actuator_config_diff": [],
+    "articulation_solver_iterations": [
+      8,
+      4
+    ],
+    "robot_rigid_damping": [
+      0,
+      0
+    ],
+    "max_depenetration_velocity_m_s": 1,
+    "variants": {
+      "Physics": "PhysX",
+      "Sensor": "None",
+      "left_hand": "ThreeFinger",
+      "right_hand": "ThreeFinger"
+    },
+    "initial_root_z_m": 0.7799999713897705,
+    "initial_joint_velocities": "all zero in original initial_before_action; Direct natural reset also zero",
+    "reset_position_targets": "Direct target=q; original reset defaults then left-arm/finger overrides, with reset_joint_targets=True",
+    "physics_step_structure": "both process action once then 4 x apply position targets / scene.write_data_to_sim / sim.step / scene.update at dt .005"
+  },
+  "excluded_explanations": [
+    "Missing action_manager.apply_action hidden teacher update: original lower apply_actions only sets processed position targets.",
+    "Original fallen motor guard gain changes: guard only changes position/velocity targets after fall and preserves gains/effort buffers."
+  ],
+  "limitations": [
+    "Saved configuration equality does not independently prove identical native PhysX properties or contact caches.",
+    "Identical issued first motor targets are accepted from parent evidence; not re-tested.",
+    "No isolated cause for .3153 vs .3708 first-step knee found; do not claim reset target/gain correction solved it."
+  ],
+  "minimal_path_forward": "Reuse successful original ManagerBased native scene and raw.step for natural prefix and safety handoff, preserving controller and all physics integration; stop extending Direct adaptation diagnosis.",
+  "sources": [
+    "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/env.yaml",
+    "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/initial_before_action.json",
+    "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/run_delivery_final41.py",
+    "training/vendor/WBC-AGILE/agile/rl_env/assets/robots/unitree_g1.py",
+    "training/safety_recovery/env.py",
+    "training/vendor/IsaacLab/source/isaaclab/isaaclab/envs/mdp/events.py"
+  ],
+  "camera_single_factor_followup": {
+    "parent_native_evidence": {
+      "only_changed_argument": "--enable_cameras",
+      "without": "native_bridge_cpu1_v4 first root z~.796, vz~.2706; matches Direct divergence",
+      "with": "native_bridge_cpu1_render_sync_v4 first state bitwise matches original film; root z~.7844, vz~.01295"
+    },
+    "source_proven_differences": [
+      {
+        "file": "isaaclab/app/app_launcher.py",
+        "lines": [
+          620,
+          621,
+          871
+        ],
+        "change": "headless enable_cameras sets offscreen=True and fabricUpdateTransformations=True; no cameras leaves fabric transform update False"
+      },
+      {
+        "file": "isaaclab/sim/simulation_context.py",
+        "lines": [
+          186,
+          193,
+          512,
+          529,
+          606,
+          621
+        ],
+        "change": "hard reset always calls render twice. NO_GUI_OR_RENDERING is a no-op; PARTIAL_RENDERING calls forward and app.update with /app/player/playSimulations=False"
+      },
+      {
+        "file": "isaaclab/sim/simulation_context.py",
+        "lines": [
+          533,
+          876
+        ],
+        "change": "forward calls update_articulations_kinematic then Fabric.force_update where supported, specifically intended to propagate reset changes before any physics step"
+      }
+    ],
+    "important_control": "ManagerBasedEnv.reset already calls sim.forward in both modes (line376). Therefore simply adding duplicate forward does not establish a fix; distinguish fabricUpdateTransformations flag from app.update extension synchronization.",
+    "interpretation": "Camera launch changes startup/reset synchronization and Fabric transformation update. Native evidence proves this launch-path dependency; it does not establish a solver bug or which individual synchronization operation is causal.",
+    "bounded_headless_followup": [
+      "Keep no cameras/no render products. Before scene initialization set /physics/fabricUpdateTransformations=True; keep same complete native reset and compare first physics step.",
+      "If first test insufficient, separately invoke one or two app.update calls after scene.write_data_to_sim and sim.forward with /app/player/playSimulations temporarily False, restoring prior setting in finally. Assert time/physical buffers unchanged before first native step.",
+      "Only promote a minimal path after first-step native parity and continued prefix/handoff validation; no need to render 4096 cameras."
+    ],
+    "no_kit_started": true
+  }
+}

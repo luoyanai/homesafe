@@ -1,0 +1,223 @@
+{
+  "status": "PASS_CPU_COMPILE_AND_PURE_MOCK_ONLY",
+  "entry_sha256": "ee716184c51846d3f048f052d3b3e11914d67b6645b332319c6ab6377500d53a",
+  "parameter_matrix": [
+    {
+      "position_first": "false",
+      "body_target_x": 1.66,
+      "substeps": 4,
+      "physics_dt": 0.005,
+      "chair_cap_rad_s": null,
+      "cap_value_is_mock_only_not_physical_recommendation": true
+    },
+    {
+      "position_first": "false",
+      "body_target_x": 1.66,
+      "substeps": 4,
+      "physics_dt": 0.005,
+      "chair_cap_rad_s": 20.0,
+      "cap_value_is_mock_only_not_physical_recommendation": true
+    },
+    {
+      "position_first": "true",
+      "body_target_x": 1.58,
+      "substeps": 4,
+      "physics_dt": 0.005,
+      "chair_cap_rad_s": null,
+      "cap_value_is_mock_only_not_physical_recommendation": true
+    },
+    {
+      "position_first": "true",
+      "body_target_x": 1.58,
+      "substeps": 4,
+      "physics_dt": 0.005,
+      "chair_cap_rad_s": 20.0,
+      "cap_value_is_mock_only_not_physical_recommendation": true
+    },
+    {
+      "position_first": "false",
+      "body_target_x": 1.66,
+      "substeps": 8,
+      "physics_dt": 0.0025,
+      "chair_cap_rad_s": null,
+      "cap_value_is_mock_only_not_physical_recommendation": true
+    },
+    {
+      "position_first": "false",
+      "body_target_x": 1.66,
+      "substeps": 8,
+      "physics_dt": 0.0025,
+      "chair_cap_rad_s": 20.0,
+      "cap_value_is_mock_only_not_physical_recommendation": true
+    },
+    {
+      "position_first": "true",
+      "body_target_x": 1.58,
+      "substeps": 8,
+      "physics_dt": 0.0025,
+      "chair_cap_rad_s": null,
+      "cap_value_is_mock_only_not_physical_recommendation": true
+    },
+    {
+      "position_first": "true",
+      "body_target_x": 1.58,
+      "substeps": 8,
+      "physics_dt": 0.0025,
+      "chair_cap_rad_s": 20.0,
+      "cap_value_is_mock_only_not_physical_recommendation": true
+    }
+  ],
+  "checks": [
+    "matchednominal(false,1.66)andcandidate(true,1.58)acceptsameexplicitchaircap",
+    "omittedchaircapremainsNone",
+    "explicitcaprequiresexistingcandidatecfgfield",
+    "caprejectsnonfinite/out-of-boundvalues",
+    "nativepropertiesincludeROBOTandCHAIRmaxvelocity",
+    "4or8substepskeep20mscontrol",
+    "original49/fulllevel1/noRSI/immediatefailure",
+    "candidateentiremanifesthashverificationandtamperrejection"
+  ],
+  "GPU2048_chair_quality_fix_verified": false,
+  "Kit_started": false,
+  "checkpoint_loaded": false,
+  "native_runtime_tested": false,
+  "optimizer_created": false,
+  "native_properties_mock": {
+    "robot": {
+      "available": true,
+      "joint_names": [
+        "r1",
+        "r2"
+      ],
+      "body_names": [
+        "robot"
+      ],
+      "get_masses": {
+        "available": true,
+        "value": [
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      },
+      "get_inertias": {
+        "available": false
+      },
+      "get_coms": {
+        "available": false
+      },
+      "get_contact_offsets": {
+        "available": false
+      },
+      "get_rest_offsets": {
+        "available": false
+      },
+      "get_material_properties": {
+        "available": false
+      },
+      "get_dof_stiffnesses": {
+        "available": false
+      },
+      "get_dof_dampings": {
+        "available": false
+      },
+      "get_dof_max_forces": {
+        "available": false
+      },
+      "get_dof_armatures": {
+        "available": false
+      },
+      "get_dof_max_velocities": {
+        "available": true,
+        "value": [
+          [
+            32.0,
+            20.0
+          ]
+        ]
+      }
+    },
+    "chair": {
+      "available": true,
+      "joint_names": [
+        "chair0",
+        "chair1",
+        "chair2",
+        "chair3",
+        "chair4",
+        "chair5",
+        "chair6",
+        "chair7",
+        "chair8",
+        "chair9"
+      ],
+      "body_names": [
+        "chairmain"
+      ],
+      "get_masses": {
+        "available": true,
+        "value": [
+          [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        ]
+      },
+      "get_inertias": {
+        "available": false
+      },
+      "get_coms": {
+        "available": false
+      },
+      "get_contact_offsets": {
+        "available": false
+      },
+      "get_rest_offsets": {
+        "available": false
+      },
+      "get_material_properties": {
+        "available": false
+      },
+      "get_dof_stiffnesses": {
+        "available": false
+      },
+      "get_dof_dampings": {
+        "available": false
+      },
+      "get_dof_max_forces": {
+        "available": false
+      },
+      "get_dof_armatures": {
+        "available": false
+      },
+      "get_dof_max_velocities": {
+        "available": true,
+        "value": [
+          [
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0,
+            20.0
+          ]
+        ]
+      }
+    }
+  },
+  "required_next_step": "root review/freeze and native cap validation before matched-control candidate use; no candidate trained-success claim"
+}

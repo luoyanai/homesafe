@@ -1,0 +1,75 @@
+{
+  "schema": "chair49s_root_plus10hinges_CPU_forward_kinematic_audit",
+  "source_time_s": 49.0,
+  "links_reconstructed": 11,
+  "joints": 10,
+  "root_state_preserved_exact": true,
+  "max_position_error_m": 2.2791803951219092e-07,
+  "max_orientation_error_rad": 1.2287812309317772e-07,
+  "max_world_angular_velocity_error_rad_s": 3.597456573355142e-08,
+  "rows": [
+    {
+      "body": "chair/fork0",
+      "position_error_m": 1.9706358134623495e-07,
+      "orientation_error_rad": 0.0,
+      "world_angular_velocity_error_rad_s": 4.073265888450335e-09
+    },
+    {
+      "body": "chair/fork1",
+      "position_error_m": 1.5662413374323432e-07,
+      "orientation_error_rad": 0.0,
+      "world_angular_velocity_error_rad_s": 3.441258565819943e-08
+    },
+    {
+      "body": "chair/fork2",
+      "position_error_m": 1.840676708457674e-07,
+      "orientation_error_rad": 0.0,
+      "world_angular_velocity_error_rad_s": 1.543925981560998e-08
+    },
+    {
+      "body": "chair/fork3",
+      "position_error_m": 3.332779516897083e-08,
+      "orientation_error_rad": 5.960464477539063e-08,
+      "world_angular_velocity_error_rad_s": 1.6119391831782115e-08
+    },
+    {
+      "body": "chair/fork4",
+      "position_error_m": 1.9230348222047947e-07,
+      "orientation_error_rad": 5.960464477539063e-08,
+      "world_angular_velocity_error_rad_s": 2.964082547503489e-08
+    },
+    {
+      "body": "chair/wheel0",
+      "position_error_m": 1.9522523819269006e-07,
+      "orientation_error_rad": 0.0,
+      "world_angular_velocity_error_rad_s": 4.261929450298647e-09
+    },
+    {
+      "body": "chair/wheel1",
+      "position_error_m": 1.5111576369785385e-07,
+      "orientation_error_rad": 1.2287812309317772e-07,
+      "world_angular_velocity_error_rad_s": 3.42988318647185e-08
+    },
+    {
+      "body": "chair/wheel2",
+      "position_error_m": 1.9620630702069792e-07,
+      "orientation_error_rad": 0.0,
+      "world_angular_velocity_error_rad_s": 2.7294920880329328e-08
+    },
+    {
+      "body": "chair/wheel3",
+      "position_error_m": 4.6503742884330046e-08,
+      "orientation_error_rad": 1.032382731180714e-07,
+      "world_angular_velocity_error_rad_s": 2.448639255205519e-08
+    },
+    {
+      "body": "chair/wheel4",
+      "position_error_m": 2.2791803951219092e-07,
+      "orientation_error_rad": 1.2287812309317772e-07,
+      "world_angular_velocity_error_rad_s": 3.597456573355142e-08
+    }
+  ],
+  "acceptance": "CPU observable geometry/angular-state reconstruction accepted below1micrometer and1microradian; GPU native articulation reset readback still required. COM linear-velocity reconstruction not independently certified here because source chair COM was auto-computed.",
+  "native_dynamics_changes": false,
+  "Kit_started": false
+}

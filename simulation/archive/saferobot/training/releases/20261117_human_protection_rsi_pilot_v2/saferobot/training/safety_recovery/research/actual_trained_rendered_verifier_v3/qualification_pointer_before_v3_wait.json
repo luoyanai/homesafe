@@ -1,0 +1,22 @@
+{
+  "status": "needs_targeted_diagnosis",
+  "training_run": "/home/ly/saferobot/training/logs/safety_recovery/teacher_support_recovery_v2_gpu2048_20261116T132101Z",
+  "training_pid": 478021,
+  "watcher_pid": 480242,
+  "target_iteration": 100,
+  "target_optimizer_updates": 4200,
+  "previous_evaluation_report": "/home/ly/saferobot/training/logs/safety_recovery/teacher_support_recovery_v2_qualification/trained75_20261116T133918Z/actual_trained_evaluation_report.json",
+  "previous_unmet": "left hand table contact absent",
+  "max_evaluations": 1,
+  "same_full_disturbance": 1.0,
+  "training_num_envs": 2048,
+  "record_only_after_actual_pass": true,
+  "started_utc": "2026-11-16T13:43:02.163143+00:00",
+  "updated_utc": "2026-11-16T14:21:04.968847+00:00",
+  "checkpoint": "/home/ly/saferobot/training/logs/safety_recovery/teacher_support_recovery_v2_gpu2048_20261116T132101Z/model_100.pt",
+  "checkpoint_sha256": "24fd4411616ff18bef862fdb4ffa4587761c078941ae11dcc669c7edc73006de",
+  "cpu_child_group": null,
+  "cpu_output": "/home/ly/saferobot/training/logs/safety_recovery/teacher_support_recovery_v2_qualification/trained100_20261116T142034Z",
+  "evaluation_report": "/home/ly/saferobot/training/logs/safety_recovery/teacher_support_recovery_v2_qualification/trained100_20261116T142034Z/actual_trained_evaluation_report.json",
+  "video_created": false
+}

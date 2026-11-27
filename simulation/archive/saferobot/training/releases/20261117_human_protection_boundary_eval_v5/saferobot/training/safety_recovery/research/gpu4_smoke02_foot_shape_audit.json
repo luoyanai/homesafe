@@ -1,0 +1,491 @@
+{
+  "verdict": "REAL_FOOT_GROUND_CONTACT_ABSENT_NOT_SENSOR_ONLY",
+  "scope": "Read-only source USD shapes + recorded GPU4 telemetry; no Kit/source modification",
+  "robot_asset_sha256": "69c53da60a7199f0bafd6a7330de70ec1d1bbd99c034373e42c497c093d045b1",
+  "feet": {
+    "left": {
+      "source49_link_root13": [
+        1.8950339555740356,
+        0.12552262842655182,
+        0.0404982790350914,
+        0.4886209964752197,
+        -0.006321454420685768,
+        0.025533640757203102,
+        -0.8720995187759399,
+        -0.011744664050638676,
+        0.03199797123670578,
+        0.17986880242824554,
+        0.827454149723053,
+        1.2714805603027344,
+        0.2966030538082123
+      ],
+      "enabled": true,
+      "shapes": [
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_05",
+          "enabled": true,
+          "type": "Sphere",
+          "effective_radius_m": 0.004999999888241291,
+          "local_center_m": [
+            0.12,
+            0.026000000000000023,
+            -0.031000000000000028
+          ],
+          "source49_world_bottom_z_m": 0.0015514312049894965
+        },
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_04",
+          "enabled": true,
+          "type": "Sphere",
+          "effective_radius_m": 0.004999999888241291,
+          "local_center_m": [
+            0.12,
+            -0.025999999999999968,
+            -0.031000000000000028
+          ],
+          "source49_world_bottom_z_m": 0.0041885250072064215
+        },
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_07",
+          "enabled": true,
+          "type": "Sphere",
+          "effective_radius_m": 0.004999999888241291,
+          "local_center_m": [
+            -0.020000000000000004,
+            -0.025999999999999995,
+            -0.031000000000000028
+          ],
+          "source49_world_bottom_z_m": 0.006138258984217038
+        },
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/spheres/Sphere_06",
+          "enabled": true,
+          "type": "Sphere",
+          "effective_radius_m": 0.004999999888241291,
+          "local_center_m": [
+            -0.02,
+            0.026000000000000023,
+            -0.031000000000000028
+          ],
+          "source49_world_bottom_z_m": 0.00350116518200011
+        },
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/left_ankle_roll_link/collisions/OutsoleSafetyShell",
+          "enabled": true,
+          "type": "Mesh",
+          "approximation": "convexDecomposition",
+          "source49_author_mesh_min_z_m": 0.0018962106482679833
+        }
+      ]
+    },
+    "right": {
+      "source49_link_root13": [
+        1.7460092306137085,
+        0.23289288580417633,
+        0.036000050604343414,
+        0.5428746342658997,
+        5.763024091720581e-06,
+        -2.906797135437955e-06,
+        -0.839813768863678,
+        0.001524661434814334,
+        -0.0010260436683893204,
+        -0.00013394078996498138,
+        0.00018442890723235905,
+        -0.01047611515969038,
+        0.01631961204111576
+      ],
+      "enabled": true,
+      "shapes": [
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_05",
+          "enabled": true,
+          "type": "Sphere",
+          "effective_radius_m": 0.004999999888241291,
+          "local_center_m": [
+            0.12,
+            0.02600000000000001,
+            -0.031000000000000028
+          ],
+          "source49_world_bottom_z_m": -4.424951186507431e-07
+        },
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_04",
+          "enabled": true,
+          "type": "Sphere",
+          "effective_radius_m": 0.004999999888241291,
+          "local_center_m": [
+            0.12,
+            -0.025999999999999968,
+            -0.031000000000000028
+          ],
+          "source49_world_bottom_z_m": -1.0217509754315013e-06
+        },
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_07",
+          "enabled": true,
+          "type": "Sphere",
+          "effective_radius_m": 0.004999999888241291,
+          "local_center_m": [
+            -0.020000000000000004,
+            -0.025999999999999995,
+            -0.031000000000000028
+          ],
+          "source49_world_bottom_z_m": -1.0843562122872519e-07
+        },
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/spheres/Sphere_06",
+          "enabled": true,
+          "type": "Sphere",
+          "effective_radius_m": 0.004999999888241291,
+          "local_center_m": [
+            -0.02,
+            0.02600000000000001,
+            -0.031000000000000028
+          ],
+          "source49_world_bottom_z_m": 4.70820235552033e-07
+        },
+        {
+          "path": "/g1_29dof_with_hand_rev_1_0/right_ankle_roll_link/collisions/OutsoleSafetyShell",
+          "enabled": true,
+          "type": "Mesh",
+          "approximation": "convexDecomposition",
+          "source49_author_mesh_min_z_m": 0.0005912088854512498
+        }
+      ]
+    }
+  },
+  "gpu_first_episode_env0": [
+    {
+      "t": 0.019999999552965164,
+      "root_z": 0.7711288928985596,
+      "root_vz": -0.12036895006895065,
+      "feet_xyz": [
+        [
+          5.895576000213623,
+          -3.874788522720337,
+          0.04321928322315216
+        ],
+        [
+          5.740756511688232,
+          -3.769364833831787,
+          0.028822092339396477
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0015004277229309082,
+      "chair_vz": 4.16695729654748e-05
+    },
+    {
+      "t": 0.03999999910593033,
+      "root_z": 0.766015350818634,
+      "root_vz": -0.3334531784057617,
+      "feet_xyz": [
+        [
+          5.897885322570801,
+          -3.8774750232696533,
+          0.04285043478012085
+        ],
+        [
+          5.729784965515137,
+          -3.7708845138549805,
+          0.01568966545164585
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0015001296997070312,
+      "chair_vz": -0.00015888143389020115
+    },
+    {
+      "t": 0.05999999865889549,
+      "root_z": 0.7566874027252197,
+      "root_vz": -0.5399264097213745,
+      "feet_xyz": [
+        [
+          5.901994705200195,
+          -3.8830902576446533,
+          0.03751768916845322
+        ],
+        [
+          5.717251300811768,
+          -3.768923759460449,
+          0.0007659588009119034
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0015000104904174805,
+      "chair_vz": -7.695999374845996e-05
+    },
+    {
+      "t": 0.07999999821186066,
+      "root_z": 0.7433362603187561,
+      "root_vz": -0.7389860153198242,
+      "feet_xyz": [
+        [
+          5.907163619995117,
+          -3.891309976577759,
+          0.02694454975426197
+        ],
+        [
+          5.7052507400512695,
+          -3.7629199028015137,
+          -0.015363875776529312
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0015000700950622559,
+      "chair_vz": 2.1212053979979828e-05
+    },
+    {
+      "t": 0.09999999403953552,
+      "root_z": 0.7260998487472534,
+      "root_vz": -0.932636559009552,
+      "feet_xyz": [
+        [
+          5.912651062011719,
+          -3.901474952697754,
+          0.011460063979029655
+        ],
+        [
+          5.695063591003418,
+          -3.7532339096069336,
+          -0.033117763698101044
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0015000700950622559,
+      "chair_vz": -0.00029597902903333306
+    },
+    {
+      "t": 0.11999998986721039,
+      "root_z": 0.7050330638885498,
+      "root_vz": -1.1245704889297485,
+      "feet_xyz": [
+        [
+          5.917864799499512,
+          -3.912834644317627,
+          -0.008589247241616249
+        ],
+        [
+          5.687439918518066,
+          -3.7409353256225586,
+          -0.053047508001327515
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0015000700950622559,
+      "chair_vz": -0.00035807452513836324
+    },
+    {
+      "t": 0.13999998569488525,
+      "root_z": 0.6801181435585022,
+      "root_vz": -1.3182379007339478,
+      "feet_xyz": [
+        [
+          5.922519683837891,
+          -3.9243743419647217,
+          -0.03279607370495796
+        ],
+        [
+          5.682671546936035,
+          -3.727457284927368,
+          -0.07562121748924255
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.001499950885772705,
+      "chair_vz": -0.0003210651339031756
+    },
+    {
+      "t": 0.15999998152256012,
+      "root_z": 0.6513087749481201,
+      "root_vz": -1.5144011974334717,
+      "feet_xyz": [
+        [
+          5.926463603973389,
+          -3.934994697570801,
+          -0.06080014258623123
+        ],
+        [
+          5.6808061599731445,
+          -3.714061975479126,
+          -0.10118973255157471
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0015001893043518066,
+      "chair_vz": -0.0002643747429829091
+    },
+    {
+      "t": 0.17999997735023499,
+      "root_z": 0.6185801029205322,
+      "root_vz": -1.7113040685653687,
+      "feet_xyz": [
+        [
+          5.929502964019775,
+          -3.943985939025879,
+          -0.09254664182662964
+        ],
+        [
+          5.681732177734375,
+          -3.7017428874969482,
+          -0.13004329800605774
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0014998912811279297,
+      "chair_vz": -0.0005999431014060974
+    },
+    {
+      "t": 0.19999997317790985,
+      "root_z": 0.5819239020347595,
+      "root_vz": -1.9083561897277832,
+      "feet_xyz": [
+        [
+          5.931484222412109,
+          -3.9509966373443604,
+          -0.1281587779521942
+        ],
+        [
+          5.685241222381592,
+          -3.6911957263946533,
+          -0.16243648529052734
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0015001893043518066,
+      "chair_vz": -0.00020483114349190146
+    },
+    {
+      "t": 0.21999996900558472,
+      "root_z": 0.5413346886634827,
+      "root_vz": -2.1055378913879395,
+      "feet_xyz": [
+        [
+          5.932350158691406,
+          -3.9558000564575195,
+          -0.1677529513835907
+        ],
+        [
+          5.691036224365234,
+          -3.682849168777466,
+          -0.19857561588287354
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        0.0
+      ],
+      "chair_z": 0.0015000700950622559,
+      "chair_vz": -0.0003411489014979452
+    },
+    {
+      "t": 0.23999996483325958,
+      "root_z": 0.4968084692955017,
+      "root_vz": -2.2945120334625244,
+      "feet_xyz": [
+        [
+          5.932144641876221,
+          -3.9580960273742676,
+          -0.21128228306770325
+        ],
+        [
+          5.6987080574035645,
+          -3.6767213344573975,
+          -0.23868680000305176
+        ]
+      ],
+      "feet_Fz": [
+        0.0,
+        0.0
+      ],
+      "hand_support_N": [
+        0.0,
+        40.66054153442383
+      ],
+      "chair_z": 0.001499950885772705,
+      "chair_vz": -0.0005410547601059079
+    }
+  ],
+  "conclusions": [
+    "All original four support spheres and outsole shell remain enabled on each foot in source asset. Effective spheres radius is5mm.",
+    "Right source49 foot support is at floorz0, not initially floating0.2m. GPU link positions fall through floor, proving physical failure independently of contact readings.",
+    "Robot right palm reports table support40.66N at.24s; whole robot collision/reporting is not disabled.",
+    "Chair remains supported nearz.0015 while robot feet fall. At.20s both feet localXY lie inside shared kinematic SlipTestFloor/Surface. Prioritize Surface-specific filter/owner/pose audit.",
+    "native.log contains no sphere/outsole/convex cooking failure. Collision-isolation warning exists because replicate_physics=False; global actor isolation/floor path investigation belongs to parallel floor audit."
+  ],
+  "not_claimed": "No native shape flags readback is present in these artifacts. SourceUSD enabled flags do not prove GPU cooked shapes are enabled; a minimal native shape/actor readback would discriminate if Surface audit is inconclusive."
+}

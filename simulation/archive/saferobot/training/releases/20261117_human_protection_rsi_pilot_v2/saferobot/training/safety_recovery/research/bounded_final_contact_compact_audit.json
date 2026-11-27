@@ -1,0 +1,381 @@
+{
+  "status": "RAW_CONTACT_REVIEW_COMPLETE_NO_NEW_EXPERIMENT",
+  "scope": "Read-only completed bounded_final_contact_check01, no Kit/source changes",
+  "first_two_substep_pair_evidence": [
+    {
+      "substep": 0,
+      "body": "left_ankle_roll_link",
+      "net_force_N": [
+        -1.1061543226242065,
+        -0.041942253708839417,
+        526.9815063476562
+      ],
+      "filtered_force_N": [
+        -1.1061543226242065,
+        -0.041942253708839417,
+        526.9815063476562
+      ],
+      "net_minus_filtered_norm_N": 0.0,
+      "buffer_at_capacity": false,
+      "pairs": [
+        {
+          "target": "/World/envs/env_0/Office/SlipTestFloor/West",
+          "count": 20,
+          "normal_force_sum_N": 526.983520925045,
+          "separation_min_m": -0.00833145622164011,
+          "separation_max_m": -0.006190664600580931,
+          "positive_force_point_count": 12,
+          "positive_force_points_world_m": [
+            [
+              0.11998169869184494,
+              0.09250548481941223,
+              9.313225746154785e-10
+            ],
+            [
+              0.11998247355222702,
+              0.14450548589229584,
+              0.0
+            ],
+            [
+              0.06025702878832817,
+              0.15626947581768036,
+              -0.006579948589205742
+            ],
+            [
+              0.06025422364473343,
+              0.08121905475854874,
+              -0.0069047752767801285
+            ],
+            [
+              0.12069578468799591,
+              0.1501559168100357,
+              -0.0063293371349573135
+            ],
+            [
+              0.06025702878832817,
+              0.15626947581768036,
+              -0.006579948589205742
+            ],
+            [
+              0.001638216432183981,
+              0.08555573225021362,
+              -0.0071806106716394424
+            ],
+            [
+              -0.05363606661558151,
+              0.09466598927974701,
+              -0.007133306935429573
+            ],
+            [
+              -0.060231372714042664,
+              0.1356331706047058,
+              -0.007173521444201469
+            ],
+            [
+              0.14181534945964813,
+              0.11193586140871048,
+              -0.006281109526753426
+            ],
+            [
+              0.12125484645366669,
+              0.149897038936615,
+              -0.006327388808131218
+            ],
+            [
+              0.12138324975967407,
+              0.11854398995637894,
+              -0.006331628188490868
+            ]
+          ],
+          "positive_force_separation_m": [
+            -0.0077828047797083855,
+            -0.007775074802339077,
+            -0.006579808425158262,
+            -0.006904638838022947,
+            -0.006329200696200132,
+            -0.006579808425158262,
+            -0.007180474232882261,
+            -0.007133166771382093,
+            -0.007173388730734587,
+            -0.006280973087996244,
+            -0.006327252369374037,
+            -0.0063316491432487965
+          ],
+          "positive_force_scalars_N": [
+            78.9653549194336,
+            140.62066650390625,
+            41.43241500854492,
+            4.6487812995910645,
+            1.3016459941864014,
+            2.1427395343780518,
+            65.40145111083984,
+            75.58064270019531,
+            65.84269714355469,
+            34.082759857177734,
+            16.66314697265625,
+            0.3012198805809021
+          ]
+        }
+      ]
+    },
+    {
+      "substep": 0,
+      "body": "right_ankle_roll_link",
+      "net_force_N": [
+        -0.7443310618400574,
+        -0.5445136427879333,
+        448.6954345703125
+      ],
+      "filtered_force_N": [
+        -0.7443310618400574,
+        -0.5445136427879333,
+        448.6954345703125
+      ],
+      "net_minus_filtered_norm_N": 0.0,
+      "buffer_at_capacity": false,
+      "pairs": [
+        {
+          "target": "/World/envs/env_0/Office/SlipTestFloor/West",
+          "count": 20,
+          "normal_force_sum_N": 448.69729816913605,
+          "separation_min_m": -0.008347452618181705,
+          "separation_max_m": -0.005972718819975853,
+          "positive_force_point_count": 15,
+          "positive_force_points_world_m": [
+            [
+              0.11998523026704788,
+              -0.14451539516448975,
+              -9.313225746154785e-10
+            ],
+            [
+              0.11998438835144043,
+              -0.09251556545495987,
+              -9.313225746154785e-10
+            ],
+            [
+              0.1384880542755127,
+              -0.10191058367490768,
+              -0.006276767700910568
+            ],
+            [
+              0.12828662991523743,
+              -0.1461804360151291,
+              -0.00640515610575676
+            ],
+            [
+              0.03404741734266281,
+              -0.082203209400177,
+              -0.005972780287265778
+            ],
+            [
+              0.03389694541692734,
+              -0.1544865518808365,
+              -0.007116522639989853
+            ],
+            [
+              -0.014485711231827736,
+              -0.1500801295042038,
+              -0.00726744532585144
+            ],
+            [
+              -0.014335701242089272,
+              -0.0865984857082367,
+              -0.006781507283449173
+            ],
+            [
+              -0.014487812295556068,
+              -0.1500846892595291,
+              -0.007267452776432037
+            ],
+            [
+              -0.059369754046201706,
+              -0.13686120510101318,
+              -0.007153097540140152
+            ],
+            [
+              -0.051645874977111816,
+              -0.0933024138212204,
+              -0.006988704204559326
+            ],
+            [
+              0.08078127354383469,
+              -0.1446157991886139,
+              -0.007400497794151306
+            ],
+            [
+              0.08076165616512299,
+              -0.15587259829044342,
+              -0.006875380873680115
+            ],
+            [
+              0.07344501465559006,
+              -0.15591610968112946,
+              -0.006952393800020218
+            ],
+            [
+              0.0734514519572258,
+              -0.14461292326450348,
+              -0.007426124066114426
+            ]
+          ],
+          "positive_force_separation_m": [
+            -0.007867286913096905,
+            -0.00773682352155447,
+            -0.0062767136842012405,
+            -0.006405102089047432,
+            -0.005972718819975853,
+            -0.007116461172699928,
+            -0.007267449516803026,
+            -0.006781453266739845,
+            -0.007267402485013008,
+            -0.007153036072850227,
+            -0.006988635286688805,
+            -0.007400447502732277,
+            -0.0068753305822610855,
+            -0.006952343508601189,
+            -0.007426125928759575
+          ],
+          "positive_force_scalars_N": [
+            63.99905776977539,
+            147.2156219482422,
+            13.178290367126465,
+            1.6370207071304321,
+            10.721864700317383,
+            2.2764294147491455,
+            15.189682006835938,
+            6.8049139976501465,
+            54.69871139526367,
+            50.48640823364258,
+            50.45647048950195,
+            8.857604026794434,
+            10.578850746154785,
+            2.87336802482605,
+            9.723004341125488
+          ]
+        }
+      ]
+    },
+    {
+      "substep": 1,
+      "body": "left_ankle_roll_link",
+      "net_force_N": [
+        0.0,
+        0.0,
+        11805.6201171875
+      ],
+      "filtered_force_N": [
+        0.0,
+        0.0,
+        11805.6201171875
+      ],
+      "net_minus_filtered_norm_N": 0.0,
+      "buffer_at_capacity": false,
+      "pairs": [
+        {
+          "target": "/World/envs/env_0/Office/SlipTestFloor/Surface",
+          "count": 8,
+          "normal_force_sum_N": 11805.620361328125,
+          "separation_min_m": 0.0015513012185692787,
+          "separation_max_m": 0.006138146854937077,
+          "positive_force_point_count": 3,
+          "positive_force_points_world_m": [
+            [
+              1.853378415107727,
+              0.010851696133613586,
+              0.0
+            ],
+            [
+              1.926517128944397,
+              0.1302122324705124,
+              0.0
+            ],
+            [
+              1.8822168111801147,
+              0.15731438994407654,
+              0.0
+            ]
+          ],
+          "positive_force_separation_m": [
+            0.0015513012185692787,
+            0.0035010473802685738,
+            0.006138146854937077
+          ],
+          "positive_force_scalars_N": [
+            1657.6605224609375,
+            8410.88671875,
+            1737.0731201171875
+          ]
+        }
+      ]
+    },
+    {
+      "substep": 1,
+      "body": "right_ankle_roll_link",
+      "net_force_N": [
+        0.0,
+        0.0,
+        12645.1123046875
+      ],
+      "filtered_force_N": [
+        0.0,
+        0.0,
+        12645.1123046875
+      ],
+      "net_minus_filtered_norm_N": 0.0,
+      "buffer_at_capacity": false,
+      "pairs": [
+        {
+          "target": "/World/envs/env_0/Office/SlipTestFloor/Surface",
+          "count": 20,
+          "normal_force_sum_N": 12645.11149597168,
+          "separation_min_m": -1.0682269930839539e-06,
+          "separation_max_m": 0.002033330500125885,
+          "positive_force_point_count": 4,
+          "positive_force_points_world_m": [
+            [
+              1.6730332374572754,
+              0.13414858281612396,
+              0.0
+            ],
+            [
+              1.7204482555389404,
+              0.11279872059822083,
+              0.0
+            ],
+            [
+              1.7779287099838257,
+              0.2404545247554779,
+              0.0
+            ],
+            [
+              1.7305136919021606,
+              0.26180440187454224,
+              0.0
+            ]
+          ],
+          "positive_force_separation_m": [
+            -1.0682269930839539e-06,
+            -4.870817065238953e-07,
+            4.256144165992737e-07,
+            -1.5366822481155396e-07
+          ],
+          "positive_force_scalars_N": [
+            62.23088073730469,
+            1766.337158203125,
+            6094.48095703125,
+            4722.0625
+          ]
+        }
+      ]
+    }
+  ],
+  "decisive_findings": [
+    "Launch-frame left/right force11805.62/12645.11N is fully assigned to own Surface filter bucket; net minus filtered0 and buffers not saturated.",
+    "Launch-frame right sphere contacts have separation\u22121.068um..+.426um; left positive-force sphere-like points have positive separation1.55..6.14mm. No deep initial foot penetration explains the24.45kN impulse.",
+    "All launch-frame nonzero force points occupy the four original support-ball contact-point positions; outsole contact points in this frame carry zero normal force. Raw API does not expose sensor subshape IDs, so point-to-sphere association is geometric, not a reported native shape path.",
+    "Before first simulated substep, native contacts still refer to startup West at x~0,y\u00b1.12 although restored bodyFK is at49s pose. This is previous-physics-frame contact data; it is evidence that telemetry reset is not a full native physics checkpoint, not proof of a specific faulty cache.",
+    "After first frame contacts switch to correct Surface at x1.67..1.93,y.01..29; after second frame both feet airborne."
+  ],
+  "root_cause_limit": "These records identify force source and exclude gross foot overlap, filter mismatch and buffer saturation; they do not uniquely distinguish native solver/warmstart/constraint history causes.",
+  "single_direct_recommendation": "Use real natural prefix to49s in the same engine instance, then hand off in place to NEW safety policy without root/joint/object teleport or native reset. Keep old queued walking training stopped; retain shared exogenous disturbance and common handoff protocol for comparisons."
+}

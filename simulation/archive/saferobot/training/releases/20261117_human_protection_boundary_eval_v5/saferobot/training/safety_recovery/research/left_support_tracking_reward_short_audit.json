@@ -1,0 +1,231 @@
+{
+  "schema": "left_support_tracking_reward_short_audit_v1",
+  "read_only": true,
+  "source_run": "training/logs/safety_recovery/chair_root_cause_20261116/reachable_support_native1_full01",
+  "active_training_untouched": true,
+  "controller_facts": [
+    "Arm nominal is actual q+bounded IK delta each control tick, not accumulated position target. Prior delta <=.06rad/tick; subsequent actor residual,blend,limits and slew remain.",
+    "No explicit gravity feedforward or integral in this arm prior. PD stiffness100Nm/rad gives a prior-only spring component <=6Nm per joint for delta.06; this is not measured torque or actual available torque after residual/slew.",
+    "Issued targets from saved trace track q with small typical offsets (examples .001-.028rad), so a gross motor tracking lag is not supported. Static gravity cancellation limitation remains possible but not established."
+  ],
+  "observed_limits": "By2s elbow~2.084rad near120deg upperlimit, wristroll~\u22121.972rad atlowerlimit, wristpitch~1.587rad near92.5deg upperlimit. Multiple saturated joints remain despite position-first.",
+  "reward_facts": {
+    "formula": "reach=sum(exp(-8*palm_error)); running includes2*reach; multiplied by.02s",
+    "left_half_to_two_s_distance_m": [
+      0.6806,
+      0.4634
+    ],
+    "left_half_to_two_s_exp_reward": [
+      0.00432,
+      0.02455
+    ],
+    "interpretation": "Left distance reward is exponentially attenuated: perstep contribution~.000173 to.000982, versus terminalfailure\u221280. Not identically zero; this is reward sensitivity, not a directly computed policygradient.",
+    "support_reward": "positiveZ support capped at50N; discontinuous usefulness untilcontact; no explicit longrange linear progress term"
+  },
+  "samples": [
+    {
+      "time_s": 0.5000000596046448,
+      "left_palm_world_m": [
+        2.005082130432129,
+        -0.009273895062506199,
+        0.6268326640129089
+      ],
+      "left_q_rad": [
+        0.19745276868343353,
+        0.2939259111881256,
+        -0.07297345250844955,
+        1.3153761625289917,
+        -0.5675788521766663,
+        0.05433902144432068,
+        -0.2805244028568268
+      ],
+      "issued_target_minus_poststep_actual_rad": [
+        0.01836244761943817,
+        -0.015942364931106567,
+        -0.005920037627220154,
+        0.001099705696105957,
+        0.017173171043395996,
+        0.008395463228225708,
+        -0.009931385517120361
+      ],
+      "saved_actor_left_arm_residual_rad": [
+        0.02505279406905174,
+        0.005941495299339294,
+        -0.008514545392245054,
+        0.017276585288345813,
+        -0.01893511191010475,
+        0.012202147394418716,
+        -0.019831456430256366
+      ],
+      "left_goal_distance_m": 0.6806113044789768,
+      "unweighted_left_reach_exp": 0.00431831311409916,
+      "left_reach_per_step_reward": 0.0001727325245639664,
+      "distance_sensitivity_per_m_per_step": 0.001381860196511731
+    },
+    {
+      "time_s": 0.9999995827674866,
+      "left_palm_world_m": [
+        1.9750977754592896,
+        0.05445876717567444,
+        0.7225263714790344
+      ],
+      "left_q_rad": [
+        0.3955772817134857,
+        0.37450119853019714,
+        -0.323594868183136,
+        1.530716896057129,
+        -1.402358055114746,
+        0.7523021101951599,
+        -1.2253146171569824
+      ],
+      "issued_target_minus_poststep_actual_rad": [
+        0.010484695434570312,
+        0.005967766046524048,
+        0.012112259864807129,
+        -0.01082003116607666,
+        0.003412008285522461,
+        -0.012828648090362549,
+        -0.0029402971267700195
+      ],
+      "saved_actor_left_arm_residual_rad": [
+        0.025517338141798972,
+        0.007749002613127231,
+        -0.007092389464378356,
+        0.018107889778912065,
+        -0.01912160702049732,
+        0.01307975947856903,
+        -0.01958323959261179
+      ],
+      "left_goal_distance_m": 0.6241141414477323,
+      "unweighted_left_reach_exp": 0.006785867545618191,
+      "left_reach_per_step_reward": 0.00027143470182472765,
+      "distance_sensitivity_per_m_per_step": 0.002171477614597821
+    },
+    {
+      "time_s": 1.4999991655349731,
+      "left_palm_world_m": [
+        1.8749899864196777,
+        0.1927187442779541,
+        0.7855965495109558
+      ],
+      "left_q_rad": [
+        0.5844384431838989,
+        -0.05860172584652901,
+        -0.6522320508956909,
+        1.8886213302612305,
+        -1.972221851348877,
+        1.5860507488250732,
+        -1.6069979667663574
+      ],
+      "issued_target_minus_poststep_actual_rad": [
+        0.02700108289718628,
+        -0.014550771564245224,
+        -0.001026749610900879,
+        0.004904985427856445,
+        0.0,
+        0.028378844261169434,
+        -0.007431626319885254
+      ],
+      "saved_actor_left_arm_residual_rad": [
+        0.027622333541512487,
+        0.007047808170318603,
+        -0.007039712555706501,
+        0.01987910699099302,
+        -0.023059311881661413,
+        0.01338752582669258,
+        -0.019838342070579527
+      ],
+      "left_goal_distance_m": 0.5212748973237677,
+      "unweighted_left_reach_exp": 0.015449182671015065,
+      "left_reach_per_step_reward": 0.0006179673068406026,
+      "distance_sensitivity_per_m_per_step": 0.004943738454724821
+    },
+    {
+      "time_s": 1.999998688697815,
+      "left_palm_world_m": [
+        1.7857648134231567,
+        0.3002496063709259,
+        0.7889067530632019
+      ],
+      "left_q_rad": [
+        0.5161293148994446,
+        -0.06432868540287018,
+        -0.7471761703491211,
+        2.083974838256836,
+        -1.9722217321395874,
+        1.586737871170044,
+        -1.6054835319519043
+      ],
+      "issued_target_minus_poststep_actual_rad": [
+        0.022290825843811035,
+        -0.016997098922729492,
+        0.0002484917640686035,
+        0.01042485237121582,
+        -1.1920928955078125e-07,
+        0.02769172191619873,
+        -0.008946061134338379
+      ],
+      "saved_actor_left_arm_residual_rad": [
+        0.02511436194181442,
+        0.007377656549215316,
+        -0.005664094351232052,
+        0.020451012812554833,
+        -0.019870226457715034,
+        0.012646552175283432,
+        -0.01901878137141466
+      ],
+      "left_goal_distance_m": 0.46339602501109084,
+      "unweighted_left_reach_exp": 0.024546936956328366,
+      "left_reach_per_step_reward": 0.0009818774782531347,
+      "distance_sensitivity_per_m_per_step": 0.007855019826025078
+    },
+    {
+      "time_s": 2.4399983882904053,
+      "left_palm_world_m": [
+        1.7703349590301514,
+        0.21106687188148499,
+        0.5102418065071106
+      ],
+      "left_q_rad": [
+        0.6658962965011597,
+        -0.11946671456098557,
+        -0.8116143941879272,
+        2.069021224975586,
+        -1.972221851348877,
+        1.5878981351852417,
+        -1.6028618812561035
+      ],
+      "issued_target_minus_poststep_actual_rad": [
+        0.05401408672332764,
+        -0.013030029833316803,
+        0.0010346770286560059,
+        0.02537846565246582,
+        0.0,
+        0.02068352699279785,
+        -0.01156771183013916
+      ],
+      "saved_actor_left_arm_residual_rad": [
+        0.034716728329658504,
+        0.005561795458197593,
+        -0.0015769452787935732,
+        0.02465939335525036,
+        -0.026565178483724593,
+        0.008388665039092302,
+        -0.024885927140712735
+      ],
+      "left_goal_distance_m": 0.5097838482099228,
+      "unweighted_left_reach_exp": 0.016936727577215198,
+      "left_reach_per_step_reward": 0.000677469103088608,
+      "distance_sensitivity_per_m_per_step": 0.005419752824708864
+    }
+  ],
+  "known_actor_interaction": "Saved leftarm residuals persist around.01-.03rad/tick. Left elbow residual is positive~.017-.025rad while elbow approaches upperlimit (folding), wristroll residual negative~\u2212.019..\u2212.027rad while it hitslowerlimit. Since nominal follows actual each tick, persistent residual can create sustained joint bias/rate and compete with IK rather than merely a fixed poseoffset. Actual perjoint IK delta not saved, so opposition magnitude cannot be fully reconstructed.",
+  "one_next_evaluation_suggestion": "At the next evaluation point only, compare identical actor/reset/surface protocol with ONLY the seven leftarm actor residual channels setzero afteractorinference (teacher/rightarm unchanged). Record actual IKdelta and q-target error to distinguish saved residual bias from prior geometry/tracking. Treat it strictly as a diagnostic ablation, never as an unmodified trainedpolicy success or deployedfix. Do not alter current healthy productiontraining.",
+  "why_this_before_accumulating_targets": "Multiple physical limits and persistent learned elbow/wrist bias are measured. Accumulating targets or adding integral without separating those effects could increase limitloading; trace does not establish gravitytracking as solecause.",
+  "unknown": [
+    "No applied actuator efforts/torques in this trace; cannot identify gravity torque, dampingeffort, torque saturation or exact netsupportwork.",
+    "No perstep IKdelta or separate nominalbeforeactor buffer; poststep q-target error mixes true tracking with.02s evolution.",
+    "No controlled nextcheckpoint ablation performed; suggested change is not a verified improvement."
+  ],
+  "no_kit_started": true
+}

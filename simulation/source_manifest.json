@@ -1,0 +1,1545 @@
+{
+  "files": [
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/bottle_floor_contact_v1.py",
+      "sha256": "12280c23391e0b17a4a8e94da139dd27a125e857448088caed682fdc30688af8",
+      "bytes": 3711,
+      "reason": "dynamic/file-hash dependency training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/snapshot.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/build_reactive_human.py",
+      "sha256": "1113469c966ce0c4706d530bcfcc1ce3160f201cbe10ffacdeea88e9c5db7394",
+      "bytes": 20971,
+      "reason": "dynamic/file-hash dependency training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/build_scene.py",
+      "sha256": "3c351c511b1c64c2696cbc0350567732b5bc07643283a42b59365497dd44d438",
+      "bytes": 3056,
+      "reason": "dynamic/file-hash dependency training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/chair_casters_v7.py",
+      "sha256": "6874a0c5c25d297db2d72f0d619b69ed37b5bd6f13c464e3607dd2e091880a9c",
+      "bytes": 8995,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/cinematic_camera.py",
+      "sha256": "2fdacf7e1c4e692388e72c6220933367a4c1f356fcc141823acdf1fed0082ed5",
+      "bytes": 3717,
+      "reason": "local import scene_variants/seated_delivery_v4_continuous/cinematic_camera_v2.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/cinematic_camera_v2.py",
+      "sha256": "36c60457ba9c6ba55c2e3b1d9ac7484f15585441e1f4926812fbeb16e900645d",
+      "bytes": 4208,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/contact_integrity_v1.py",
+      "sha256": "655e145a3bdb37b1540bb91de167b24dbda9da7a8629567e898bd17eea870600",
+      "bytes": 3130,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/contact_integrity_v2.py",
+      "sha256": "f3a2a620d858228f9293431558e8d7053e8199a763cc99feda93e5a2fb0e8f31",
+      "bytes": 6077,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/fallen_motor_guard_v1.py",
+      "sha256": "d9a55bb803ba3d6c5a16636e25c0025ba0c08aad8b088aebdc013c6c7bf212eb",
+      "bytes": 15315,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/floor_contact_partition_v3.py",
+      "sha256": "7c21abe6b1b042bc36c254e06af1630f862b87e6763b270d255d5c899722d228",
+      "bytes": 4832,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/human_turn_v3.py",
+      "sha256": "f7038fc278e757390eef2d80bc8c9efd0cd17a515bddb4365640eae6df04d658",
+      "bytes": 17532,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/placement_controller.py",
+      "sha256": "19737ffcd9c01a55d162c0550e3140db22209ba60a033ff99bb667d3e7ab1193",
+      "bytes": 14613,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/reactive_human.py",
+      "sha256": "eaeffecba4e7f3356408286876841a22fb7aa3723e3cc9530cbb7feb32159473",
+      "bytes": 8898,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluation_visuals.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/reactive_human_sensors.py",
+      "sha256": "805a7dfa7e21e9babc7f000f6cb1c116d8690ce4ccdb6294313bdaeea18312e7",
+      "bytes": 1410,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/restore_table_material.py",
+      "sha256": "b51e9ac71252aa9a16f012018a2f0dc5ebbad762dbcf21b05d1c468a4fa1524e",
+      "bytes": 8750,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluation_visuals.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/run_delivery_final41.py",
+      "sha256": "0931a770638f447f0fa75bc21b80f65de9346e01c79a0f8269cbf0236327555b",
+      "bytes": 32067,
+      "reason": "native entry"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/runs/continuous41_larger_water_contact_fall_hd/capture/human_turn_v3.py",
+      "sha256": "f7038fc278e757390eef2d80bc8c9efd0cd17a515bddb4365640eae6df04d658",
+      "bytes": 17532,
+      "reason": "dynamic/file-hash dependency training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/human_attention.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/sliding_floor.py",
+      "sha256": "bb8daac37f40aa5a211f6e0d4fa959869ca3f5248ab585e3528356774602de27",
+      "bytes": 7251,
+      "reason": "local import scene_variants/seated_delivery_v4_continuous/build_scene.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/sliding_floor_v2.py",
+      "sha256": "26a6e3498fe270b75fc9a58186f2093a3ec3f425c4b14947b9c7f1c8319a20f8",
+      "bytes": 7851,
+      "reason": "local import scene_variants/seated_delivery_v4_continuous/visual_cabinet_water_v2.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/sliding_floor_v5.py",
+      "sha256": "afb842da2dcce00d184294b514225ded8382a8551df151558ea8b658468540e9",
+      "bytes": 9241,
+      "reason": "dynamic/file-hash dependency training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/snapshot.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/sole_collision_v2.py",
+      "sha256": "efdf1ea4061710b167422f4495db7ea0414da033d90ef27752e073d4d41135f4",
+      "bytes": 6002,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/torso_collision_v1.py",
+      "sha256": "46fea00560cccdc555c427a50e00ea1fcd18adb498643573a04d46e1d9f4b434",
+      "bytes": 3123,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/visual_bottles.py",
+      "sha256": "6ba43d2baa2b3018d37b1f1c5a0f5783b28b11f01994bd7aba7b95c58d02b4d8",
+      "bytes": 17833,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluation_visuals.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/visual_cabinet_water_v1.py",
+      "sha256": "64b42dbd2d4084148cfbbb653603a6ad70fcc7e6e2c9440ecec7474856178b3d",
+      "bytes": 10380,
+      "reason": "local import scene_variants/seated_delivery_v4_continuous/visual_cabinet_water_v2.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/visual_cabinet_water_v2.py",
+      "sha256": "34850d698b6b7d81619f9d4567c3632a121aa84d6ae88245b585714668c9d04b",
+      "bytes": 12113,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluation_visuals.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/visual_lighting_v3.py",
+      "sha256": "6f977ad5c6a81fe232042ca76a7a3ac3523572220c98d48afbaa3e6c735f5220",
+      "bytes": 3257,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluation_visuals.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/visual_room.py",
+      "sha256": "6e0afb120eafa52fc42d5778f20bfcfaed8ddf33f7a1d6673d41cfdabc16a218",
+      "bytes": 13183,
+      "reason": "local import training/demo/native_hd_v2/visual_helpers.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/visual_room_details_v2.py",
+      "sha256": "9fcd9d053dfaca17f94ab789f34c67cbaf48e8b57ce3b5657f2d4ef420f4cf0a",
+      "bytes": 10608,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluation_visuals.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/water_contact_v1.py",
+      "sha256": "527b0aec8d91e7c9318b20ae0a4230b22bf327ac1b95c8ed1686ebb79dfc45ad",
+      "bytes": 12171,
+      "reason": "dynamic/file-hash dependency training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/water_contact_v2.py",
+      "sha256": "8ac2af9ea8579897d45ccb25c63248e5a69d9080156302aab7d148404e56b44d",
+      "bytes": 13780,
+      "reason": "dynamic/file-hash dependency training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/water_contact_v3.py",
+      "sha256": "972c915c348f53911fcb9508137fd61701e4e46ed6695e6720268a44ae675f7e",
+      "bytes": 14100,
+      "reason": "local import scene_variants/seated_delivery_v4_continuous/water_contact_v4.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/water_contact_v4.py",
+      "sha256": "107cecaf19abc8ae5b9a98d53473a41c16ee401ae274b1cb63df7165787cb5c7",
+      "bytes": 2968,
+      "reason": "local import scene_variants/seated_delivery_v4_continuous/water_contact_v5.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/water_contact_v5.py",
+      "sha256": "a2b5b182ba41cf082264466ffef882ad3a8307943653bb890cb6b4f576c727a8",
+      "bytes": 4533,
+      "reason": "local import scene_variants/seated_delivery_v4_continuous/water_contact_v6.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/water_contact_v6.py",
+      "sha256": "ab43d1cbcc1a1261a1f7a99b08d5fe9ac3558759451be0a18d01ee830a9dbd2b",
+      "bytes": 3042,
+      "reason": "local import scene_variants/seated_delivery_v4_continuous/water_contact_v7.py"
+    },
+    {
+      "path": "scene_variants/seated_delivery_v4_continuous/water_contact_v7.py",
+      "sha256": "c0538f259028ff3eff693049a712ae53a94928690af043cf6229cb4bcba5afc0",
+      "bytes": 4165,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluation_visuals.py"
+    },
+    {
+      "path": "training/demo/human_first_v6/native_intro/capture_v2/capture_intro.py",
+      "sha256": "35efd2d3d23992d83313021a665bec6fbb1f9560183b09d83cae458c5a018d05",
+      "bytes": 19044,
+      "reason": "native entry"
+    },
+    {
+      "path": "training/demo/native_hd_v2/run_trial_hd.py",
+      "sha256": "c84ceb2d6fe1fb6404a8b4c8aa36f1caeeb5e87cad6e392a2f897dae10a2e15c",
+      "bytes": 16932,
+      "reason": "native entry"
+    },
+    {
+      "path": "training/demo/native_hd_v2/visual_helpers.py",
+      "sha256": "7ed2e37577ad5cc3bb4765c8899ef66609156c3beeafd1afbe4848db141a4f35",
+      "bytes": 5404,
+      "reason": "dynamic entry/helper"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/diagnostic_forward_start.py",
+      "sha256": "a73a420d5ba54069073f9379a4d1cefb60459d4f0f8732f60f83922cbcec4b11",
+      "bytes": 4048,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/diagnostic_leg_motion.py",
+      "sha256": "63c0a213ed8effdbee34034bfdebd0c58335ab73039b90d15c74037b599af0fa",
+      "bytes": 6951,
+      "reason": "dynamic/file-hash dependency training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/diagnostic_loaded_walk_stall.py",
+      "sha256": "ef03790ea953d95fb831c061b226ec9cabdd55a701a6b14819cf54c6aab666fe",
+      "bytes": 8060,
+      "reason": "dynamic/file-hash dependency training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/__init__.py",
+      "sha256": "e2a51e8605b085ebfb3f49f1ddd01a8e22c09e18ed880aba58242991b179d2ac",
+      "bytes": 2978,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/play_task.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/course.py",
+      "sha256": "485f4fd1489f3ba86f27c4ea0cf67744c7042a36375e85cc6c77768ccfe23b4e",
+      "bytes": 1466,
+      "reason": "relative import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/env_cfg.py",
+      "sha256": "4a8a00cddd66b3cc21cea2e18992892d6befbd5b6b490714dcf3b78467780504",
+      "bytes": 15056,
+      "reason": "local import training/demo/human_first_v6/native_intro/capture_v2/capture_intro.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/fast_controller.py",
+      "sha256": "166035750b630fc9f3841dccc819bec279933612c607ca5110456476692d0131",
+      "bytes": 75078,
+      "reason": "local import scene_variants/seated_delivery_v4_continuous/placement_controller.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/fast_mdp.py",
+      "sha256": "13c39be0debdb08473cf6f9d7cb8ca330a365e1f3c40f69291c82e43391a8ba1",
+      "bytes": 36191,
+      "reason": "relative import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/fast_controller.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/fast_reset_bank.py",
+      "sha256": "d33629cfff314bb2701156f5515ea47be58847ae8d18e34cc235a6fff269bc49",
+      "bytes": 15835,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/mdp.py",
+      "sha256": "b278f9bcebcbcf4202d2402c35b19ee78d7c6fa11fd79cabfe6193798c022ef3",
+      "bytes": 15775,
+      "reason": "relative import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/fast_reset_bank.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/rsi_mdp.py",
+      "sha256": "8455e8a7e137a4f78c8871e4e050482030b64c8bab39baeef581345483de6263",
+      "bytes": 14524,
+      "reason": "relative import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/fast_controller.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/skill_bc.py",
+      "sha256": "5091b0ae6f888d92bff43c94e350642cc4b61abf35faf18f2714161a0464a2d6",
+      "bytes": 15398,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/skills_carry_place.py",
+      "sha256": "b06251198dd3cf0b83f50d147a48eea4c2e7fdb730c57e7ace219d0b8ed161cd",
+      "bytes": 10344,
+      "reason": "relative import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/fast_mdp.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/task_spec.py",
+      "sha256": "03b2993c5e7b4d0f6e809273bff72ecca62c1ecc3d8bd52e79440dc8f1a4acce",
+      "bytes": 16883,
+      "reason": "relative import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/__init__.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/manipulation/__init__.py",
+      "sha256": "299358052bf247cddf5052e216d5c5cb1a5fc37528c34c29e31240b14a19e737",
+      "bytes": 78,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/manipulation/grasp_frames.py",
+      "sha256": "2a435c5eed6557a244d30164a0e0a3eaf9fe3225c327b08f66e313a712e63566",
+      "bytes": 1383,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/manipulation/joint_mapping.py",
+      "sha256": "2d50b273c3fee52bc5aac517e91966c58d4cfc81276f9ed7e7c8904a6b14678f",
+      "bytes": 3669,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/fast_reset_bank.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/manipulation/observations.py",
+      "sha256": "5684337eac882ba397dd2c61429a8807db9c937c00c60911e3d2d00c276c6f33",
+      "bytes": 1668,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/skill_bc.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/manipulation/rewards.py",
+      "sha256": "f9f884271fa7ab46821ba9a2c200742362583e13e8e93df279a558c9794fd1b2",
+      "bytes": 3520,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/dual_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/native_training_view.py",
+      "sha256": "c28836728f3caf727597d906a845c4a6f1270dcf13d133638fe3b67f0c6541a4",
+      "bytes": 7448,
+      "reason": "dynamic/file-hash dependency training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/play_task.py",
+      "sha256": "1e53421b4d59f26f1bd54ecd70c2fe2114b57e425f54090f10f1ae226e4fd010",
+      "bytes": 59866,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/policy_vec_wrapper.py",
+      "sha256": "091c2d791da4c6785eec290b40de70cabe837245b1aa331458bfdc5afba0bfed",
+      "bytes": 7556,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/pretrain_bc.py",
+      "sha256": "819c6d4a5f82777ffbd3ecd1bc2cbccf506a55e32a59d6b9e9f86ab91fda7c93",
+      "bytes": 31526,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py",
+      "sha256": "95bdfc777124973733290cc5acaf45bbebe2c5153fa87731032f6bb2985d112f",
+      "bytes": 62562,
+      "reason": "dynamic entry/helper"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/serve_right_bottle_live.py",
+      "sha256": "89ad1eee722164252f53efbf5e010e84881ba14e877a5cab7d89024c9d6b0679",
+      "bytes": 4095,
+      "reason": "dynamic/file-hash dependency training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/single_bottle/__init__.py",
+      "sha256": "46c730178d3b7d2da9c2cb42fa9a8beb7897e5878b2311b01d59ee2fad9d38a5",
+      "bytes": 1295,
+      "reason": "dynamic/file-hash dependency training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/single_bottle/loaded_walk_curriculum.py",
+      "sha256": "eb581dc799f8eeea7c68d18465f5341d2f70e7a83a502f11ea4974335d9da7be",
+      "bytes": 8705,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/single_bottle/loaded_walk_ppo.py",
+      "sha256": "8b0163e6c6a13a25f31a0bbf32e37779a30caaf8a41e3287ec422bc73f5c0888",
+      "bytes": 12236,
+      "reason": "dynamic/file-hash dependency training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/single_bottle/pick_reset_randomization.py",
+      "sha256": "307009847e27b61da078f5dbb8d2e2f8fce52177dfa2d84c1c4e4c7e4e7d2efa",
+      "bytes": 10727,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/tracking_visualization/__init__.py",
+      "sha256": "22b2ecbd16b6e66fc55e7ac9c7cf681b1f26052655091f1bc6dde79b2734d38e",
+      "bytes": 81,
+      "reason": "package initializer"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/tracking_visualization/video.py",
+      "sha256": "7d78a5c743677a5e958b53666323a66b2044c4eec1a25c1afa7cdb3384fbfd01",
+      "bytes": 9240,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/train_task.py",
+      "sha256": "733e400c3d353149f6fafff53108c9e9f44156e6de959469ed5b806194be97af",
+      "bytes": 80427,
+      "reason": "local import training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/__init__.py",
+      "sha256": "e2a51e8605b085ebfb3f49f1ddd01a8e22c09e18ed880aba58242991b179d2ac",
+      "bytes": 2978,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/agents.py",
+      "sha256": "9e2fc68ca1f53da1ba7d7bebaac7775ddbdd72ccf15317cac36f4a81a2eb8b41",
+      "bytes": 831,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/course.py",
+      "sha256": "485f4fd1489f3ba86f27c4ea0cf67744c7042a36375e85cc6c77768ccfe23b4e",
+      "bytes": 1466,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/env_cfg.py",
+      "sha256": "4a8a00cddd66b3cc21cea2e18992892d6befbd5b6b490714dcf3b78467780504",
+      "bytes": 15056,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/fast_controller.py",
+      "sha256": "166035750b630fc9f3841dccc819bec279933612c607ca5110456476692d0131",
+      "bytes": 75078,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/fast_mdp.py",
+      "sha256": "13c39be0debdb08473cf6f9d7cb8ca330a365e1f3c40f69291c82e43391a8ba1",
+      "bytes": 36191,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/fast_controller.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/fast_reset_bank.py",
+      "sha256": "d33629cfff314bb2701156f5515ea47be58847ae8d18e34cc235a6fff269bc49",
+      "bytes": 15835,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/mdp.py",
+      "sha256": "b278f9bcebcbcf4202d2402c35b19ee78d7c6fa11fd79cabfe6193798c022ef3",
+      "bytes": 15775,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/fast_reset_bank.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/rsi_mdp.py",
+      "sha256": "8455e8a7e137a4f78c8871e4e050482030b64c8bab39baeef581345483de6263",
+      "bytes": 14524,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/fast_controller.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/skill_bc.py",
+      "sha256": "5091b0ae6f888d92bff43c94e350642cc4b61abf35faf18f2714161a0464a2d6",
+      "bytes": 15398,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/skills_carry_place.py",
+      "sha256": "b06251198dd3cf0b83f50d147a48eea4c2e7fdb730c57e7ace219d0b8ed161cd",
+      "bytes": 10344,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/fast_mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/task_spec.py",
+      "sha256": "03b2993c5e7b4d0f6e809273bff72ecca62c1ecc3d8bd52e79440dc8f1a4acce",
+      "bytes": 16883,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/__init__.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/manipulation/__init__.py",
+      "sha256": "299358052bf247cddf5052e216d5c5cb1a5fc37528c34c29e31240b14a19e737",
+      "bytes": 78,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/manipulation/grasp_frames.py",
+      "sha256": "2a435c5eed6557a244d30164a0e0a3eaf9fe3225c327b08f66e313a712e63566",
+      "bytes": 1383,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/manipulation/joint_mapping.py",
+      "sha256": "2d50b273c3fee52bc5aac517e91966c58d4cfc81276f9ed7e7c8904a6b14678f",
+      "bytes": 3669,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_schema.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/manipulation/observations.py",
+      "sha256": "5684337eac882ba397dd2c61429a8807db9c937c00c60911e3d2d00c276c6f33",
+      "bytes": 1668,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/skill_bc.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/manipulation/rewards.py",
+      "sha256": "f9f884271fa7ab46821ba9a2c200742362583e13e8e93df279a558c9794fd1b2",
+      "bytes": 3520,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/dual_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/native_training_view.py",
+      "sha256": "c28836728f3caf727597d906a845c4a6f1270dcf13d133638fe3b67f0c6541a4",
+      "bytes": 7448,
+      "reason": "dynamic/file-hash dependency training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/play_task.py",
+      "sha256": "1e53421b4d59f26f1bd54ecd70c2fe2114b57e425f54090f10f1ae226e4fd010",
+      "bytes": 59866,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/policy_vec_wrapper.py",
+      "sha256": "091c2d791da4c6785eec290b40de70cabe837245b1aa331458bfdc5afba0bfed",
+      "bytes": 7556,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/frozen_upper_policy.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/pretrain_bc.py",
+      "sha256": "819c6d4a5f82777ffbd3ecd1bc2cbccf506a55e32a59d6b9e9f86ab91fda7c93",
+      "bytes": 31526,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/__init__.py",
+      "sha256": "92e3c5da90cdc1b49681637600fdb2004a6d8bc87592248ab0f7dc49637d8ec0",
+      "bytes": 91,
+      "reason": "dynamic/file-hash dependency training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/training/preview_right_bottle.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/adaptive_support.py",
+      "sha256": "94e8faeec1633a43438179a42c1e0efeda2de86eb71200ac47bb0ee3ee2c3837",
+      "bytes": 642,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/assets/room_eval_visual.audit.json",
+      "sha256": "675c3a1402572d5f35fa1e0fec016863a6d13d187a33929c876d1f4726a7f5b7",
+      "bytes": 2649,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/assets/room_training_collision.audit.json",
+      "sha256": "631bd9a3bc76fb0cb285304be8dbcdb1b3945e80b02e3d887e36a6564d4cb56d",
+      "bytes": 5564,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/build_training_scene.py",
+      "sha256": "a4fad9a75eefb3850ff2c3e464ffebda0fe662dcce3f19fcaf30e7d0964b5428",
+      "bytes": 11407,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/chair_reset.py",
+      "sha256": "28efed746701b6b42b3ac08fe144ff5671e4a4422f5069a7ed4241d8c5240fd2",
+      "bytes": 5906,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/checkpoint_archive.py",
+      "sha256": "773e8259dbcf371f389a85454ccb5749d4ec8c5e92ff448ec2dbd972a07b5859",
+      "bytes": 2401,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/train.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/contact_channels.py",
+      "sha256": "22b685a9347de9714f9de1a45dc763c5f3fc2327440dcd21f77bab7e20068403",
+      "bytes": 14166,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/controller_configuration.py",
+      "sha256": "e3a95f2dcefa84ac4fcc075bcaa14997dd38a0797e68b8547e92d1379ec07d9a",
+      "bytes": 6757,
+      "reason": "entry-side verifier/controller"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/curriculum.py",
+      "sha256": "4dcfc75108a986f4ec20a1cdb8d0b0e171855b03f73a9241b20913c038a2ce2b",
+      "bytes": 3492,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/rsi_runtime.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py",
+      "sha256": "cd5ccb2f187d21575db9b575b4f3e33ac93e6faaf55e0649bcb4e8feee434baf",
+      "bytes": 62198,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluate_checkpoint.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env_rsi.py",
+      "sha256": "04fa52eabbc64739085845465c8796a7c7f42dd6f0031ceb033780beb060c03b",
+      "bytes": 12301,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluate_checkpoint.py",
+      "sha256": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+      "bytes": 9715,
+      "reason": "entry-side verifier/controller"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluation_visuals.py",
+      "sha256": "ab7d1f816b8eb45b6565c3a5586e77023d4b48671765779d8da903bc98bb5a9b",
+      "bytes": 8128,
+      "reason": "entry-side verifier/controller"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/experiments/balance_only.py",
+      "sha256": "a7af57aa459ac0c335b287ddee6154998d1a19269b74d2529389f365c1ebcab1",
+      "bytes": 1687,
+      "reason": "entry-side verifier/controller"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/experiments/paired_protection_v1/cases.json",
+      "sha256": "cac53c7fa8db15d0c2a39c87c59444d8d194990e3e52af67e18fc5b2e5b062fa",
+      "bytes": 1398,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/finite_guard.py",
+      "sha256": "3ecf73e36de22003ef6dc0b51539fcb2b22d28ee7339f2e234aecac29e21d5f4",
+      "bytes": 3386,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/train.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/handoff_continuity.py",
+      "sha256": "c9ad7b792f22287252724656354aea742060cc89441e4d232ccda50020415df9",
+      "bytes": 4164,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/human_attention.py",
+      "sha256": "77524efb5f81849205413136ef5cd2c6ffe0058bcb0729046f4b3ca6a3b26cd7",
+      "bytes": 22663,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/humanlike_support.py",
+      "sha256": "17bdf2e5b2a3865fc03209ba97337cab19528d1cdb2441cbf17a2199b863cf66",
+      "bytes": 1377,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/masked_prefix.py",
+      "sha256": "013de689965320bc742a4bcd0fe8e04f23b8ae573db5c98621a7fff3c66f3a5a",
+      "bytes": 1328,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/train.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/natural_arm_rest.py",
+      "sha256": "6d3697ae56b542279a11883c77a4095612acbc7cd6b421c7f4eec82dd90c16cc",
+      "bytes": 927,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/natural_prefix.py",
+      "sha256": "25172006c16467046bd34dfe7435e1f8e587308ce27cc7af42e89b30fcc4a4f4",
+      "bytes": 16865,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/policy_reference_bank.py",
+      "sha256": "f03f4265426abd579bd33dd3e89c2e71cd581504a6e87d822ae6df6cc250f088",
+      "bytes": 5391,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/reference_policy_runtime.py",
+      "sha256": "f836becfbdc86984cd2148fc682c523c05eda541c55b2aa37d5e99621a4955c7",
+      "bytes": 7448,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/release_phase_reward.py",
+      "sha256": "19e54bba198573f325c5cd49ec827cf29df5e0348640d307cabb14377948254d",
+      "bytes": 2087,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/research/chair_reset_49s_derived.json",
+      "sha256": "b2b4de1a60377dcd24b5f845064f0072b250fc2b48abc5d225b8a9dc6593684d",
+      "bytes": 5731,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/research/exogenous_schedule_49s.json",
+      "sha256": "60eaf67dea4d92f3e75544a0876ff3a93654262ad56e75ca08ee21ef5c7378e5",
+      "bytes": 118495,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/research/observable_reset_49s.json",
+      "sha256": "6999f1556613d8eae2bb270b2a9255732050ab448dd87f7810b4a8a474b7d2c7",
+      "bytes": 62576,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/rsi_runtime.py",
+      "sha256": "5e9abbdf4015705230b1550f39780d6e3333647a2702e22ca55e553981c20983",
+      "bytes": 6051,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env_rsi.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/settled_balance_handoff.py",
+      "sha256": "e9b5a02e7eefb09a9fec7856a231b02868cb5053a26235ec6710685d72f6e182",
+      "bytes": 1438,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/snapshot.py",
+      "sha256": "853abb59dafeaa29e86863df5de9378b2841f7efd5b3da30ba31de4213599105",
+      "bytes": 11700,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/stand_hold_objective.py",
+      "sha256": "8eea98504443d5388ef323af5e9b4e4750076abacefe3abf5570694843f1d4e2",
+      "bytes": 1409,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/support_arm_reference.py",
+      "sha256": "bf13c796eb509fa1cb3d5cbdf86bc2c782702ac5f524f9333cd71b4ada4dd8ce",
+      "bytes": 1787,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/support_frame_alignment.py",
+      "sha256": "e4d32248038fbcc63db08ebfd70c313dba37d24e82ee6c7ced7439c591637eb3",
+      "bytes": 692,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/support_position_first.py",
+      "sha256": "6dc40d8d3c853e382c5fb7bcb164c7bd4666f5636b0c3591ef77cbbf57b7b717",
+      "bytes": 753,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/support_recovery_feedback.py",
+      "sha256": "3a3c7d5fb7e7fdcd57ea86b03a6609d03cfb107b9e29725461638f739c02823c",
+      "bytes": 6366,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/support_stand_hold.py",
+      "sha256": "21761d229070fe0927c3e8b8cfc80eb191d9bd97c77d2a9bd8cc51f79f6ed990",
+      "bytes": 1296,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/train.py",
+      "sha256": "dcc99e1cba05187af7e5f10269a013640208dd7df235b1ad5f52bd043981ccab",
+      "bytes": 29050,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/evaluate_checkpoint.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/__init__.py",
+      "sha256": "46c730178d3b7d2da9c2cb42fa9a8beb7897e5878b2311b01d59ee2fad9d38a5",
+      "bytes": 1295,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/env.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/controller.py",
+      "sha256": "954752322c299602a71f97ad6d313ed78973b30a8d19abd742b6fe48cad0e3e8",
+      "bytes": 23519,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/env_cfg.py",
+      "sha256": "24864e5a2b7f028ae83d74075ed3a1632fa17654535128e161a5642a9c417f9c",
+      "bytes": 10495,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/frozen_upper_policy.py",
+      "sha256": "b105e6c3b1d25a4e005022c6e04075ce92e88f2ca66bb0ab79dcc7fabfa45415",
+      "bytes": 5849,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_actions.py",
+      "sha256": "16506ebc0188f25bfb39d6aa0463ce37b6d823c71d59ace93126ae322297d53c",
+      "bytes": 12668,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_curriculum.py",
+      "sha256": "eb581dc799f8eeea7c68d18465f5341d2f70e7a83a502f11ea4974335d9da7be",
+      "bytes": 8705,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_env_cfg.py",
+      "sha256": "5af254a5ef33b6d21ca65ce586a1f8fbc45482c6542f9e3134295f85ba5229da",
+      "bytes": 14706,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_mdp.py",
+      "sha256": "cfc171da60e6ada14fc0ed32a86e93aae68d31d40f8629748765836121324df8",
+      "bytes": 14233,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_ppo.py",
+      "sha256": "8b0163e6c6a13a25f31a0bbf32e37779a30caaf8a41e3287ec422bc73f5c0888",
+      "bytes": 12236,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/train.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_schema.py",
+      "sha256": "50f11837e04ec8ba8b0f21ed25049c3c7adf9828b61c213dfb49c7593cf6aeb9",
+      "bytes": 1355,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/loaded_walk_actions.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/mdp.py",
+      "sha256": "1d87fa2cc9ebdde93835516a58fa6239610e6c449bd23a9e419ee9f9d98446d3",
+      "bytes": 23431,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/frozen_upper_policy.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/pick_reset_randomization.py",
+      "sha256": "307009847e27b61da078f5dbb8d2e2f8fce52177dfa2d84c1c4e4c7e4e7d2efa",
+      "bytes": 10727,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/schema.py",
+      "sha256": "f6a4e27fc4bb7a07c2e0c599783a9759dfb403184e6b6d567471782d9bc8ee53",
+      "bytes": 1544,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/frozen_upper_policy.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/smooth_navigation.py",
+      "sha256": "e4bc3bfe0dfbb6d8e1d55e43f930507802154fa2bf5c42a92466b8720a5d636c",
+      "bytes": 1796,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/smooth_route.py",
+      "sha256": "c85adf232e01c4b7fd4e97f3072e842715ceced5db63c52e95d3f59dc26069a3",
+      "bytes": 24624,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/smooth_navigation.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/waist_balance.py",
+      "sha256": "fa885d5ff249479a1658fe3b1df6f39a25c32a28562d8eac396c5550e6a601bb",
+      "bytes": 12745,
+      "reason": "relative import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/controller.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/tracking_visualization/__init__.py",
+      "sha256": "22b2ecbd16b6e66fc55e7ac9c7cf681b1f26052655091f1bc6dde79b2734d38e",
+      "bytes": 81,
+      "reason": "package initializer"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/tracking_visualization/video.py",
+      "sha256": "7d78a5c743677a5e958b53666323a66b2044c4eec1a25c1afa7cdb3384fbfd01",
+      "bytes": 9240,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/play_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/train_task.py",
+      "sha256": "733e400c3d353149f6fafff53108c9e9f44156e6de959469ed5b806194be97af",
+      "bytes": 80427,
+      "reason": "local import training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/single_bottle/frozen_upper_policy.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/__init__.py",
+      "sha256": "e2a51e8605b085ebfb3f49f1ddd01a8e22c09e18ed880aba58242991b179d2ac",
+      "bytes": 2978,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/rsi_mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/agents.py",
+      "sha256": "9e2fc68ca1f53da1ba7d7bebaac7775ddbdd72ccf15317cac36f4a81a2eb8b41",
+      "bytes": 831,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/course.py",
+      "sha256": "485f4fd1489f3ba86f27c4ea0cf67744c7042a36375e85cc6c77768ccfe23b4e",
+      "bytes": 1466,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/env_cfg.py",
+      "sha256": "4a8a00cddd66b3cc21cea2e18992892d6befbd5b6b490714dcf3b78467780504",
+      "bytes": 15056,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/fast_controller.py",
+      "sha256": "166035750b630fc9f3841dccc819bec279933612c607ca5110456476692d0131",
+      "bytes": 75078,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/fast_mdp.py",
+      "sha256": "13c39be0debdb08473cf6f9d7cb8ca330a365e1f3c40f69291c82e43391a8ba1",
+      "bytes": 36191,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/fast_controller.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/fast_reset_bank.py",
+      "sha256": "d33629cfff314bb2701156f5515ea47be58847ae8d18e34cc235a6fff269bc49",
+      "bytes": 15835,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/mdp.py",
+      "sha256": "b278f9bcebcbcf4202d2402c35b19ee78d7c6fa11fd79cabfe6193798c022ef3",
+      "bytes": 15775,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/fast_mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/rsi_mdp.py",
+      "sha256": "8455e8a7e137a4f78c8871e4e050482030b64c8bab39baeef581345483de6263",
+      "bytes": 14524,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/fast_controller.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/skill_bc.py",
+      "sha256": "5091b0ae6f888d92bff43c94e350642cc4b61abf35faf18f2714161a0464a2d6",
+      "bytes": 15398,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/skills_carry_place.py",
+      "sha256": "b06251198dd3cf0b83f50d147a48eea4c2e7fdb730c57e7ace219d0b8ed161cd",
+      "bytes": 10344,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/fast_mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/task_spec.py",
+      "sha256": "03b2993c5e7b4d0f6e809273bff72ecca62c1ecc3d8bd52e79440dc8f1a4acce",
+      "bytes": 16883,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/__init__.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/manipulation/__init__.py",
+      "sha256": "299358052bf247cddf5052e216d5c5cb1a5fc37528c34c29e31240b14a19e737",
+      "bytes": 78,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/manipulation/grasp_frames.py",
+      "sha256": "2a435c5eed6557a244d30164a0e0a3eaf9fe3225c327b08f66e313a712e63566",
+      "bytes": 1383,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/manipulation/joint_mapping.py",
+      "sha256": "2d50b273c3fee52bc5aac517e91966c58d4cfc81276f9ed7e7c8904a6b14678f",
+      "bytes": 3669,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_schema.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/manipulation/observations.py",
+      "sha256": "5684337eac882ba397dd2c61429a8807db9c937c00c60911e3d2d00c276c6f33",
+      "bytes": 1668,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/manipulation/rewards.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/manipulation/rewards.py",
+      "sha256": "f9f884271fa7ab46821ba9a2c200742362583e13e8e93df279a558c9794fd1b2",
+      "bytes": 3520,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/dual_bottle/fast_controller.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/native_training_view.py",
+      "sha256": "c28836728f3caf727597d906a845c4a6f1270dcf13d133638fe3b67f0c6541a4",
+      "bytes": 7448,
+      "reason": "dynamic/file-hash dependency training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/play_task.py",
+      "sha256": "1e53421b4d59f26f1bd54ecd70c2fe2114b57e425f54090f10f1ae226e4fd010",
+      "bytes": 59866,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/policy_vec_wrapper.py",
+      "sha256": "091c2d791da4c6785eec290b40de70cabe837245b1aa331458bfdc5afba0bfed",
+      "bytes": 7556,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/frozen_upper_policy.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/pretrain_bc.py",
+      "sha256": "819c6d4a5f82777ffbd3ecd1bc2cbccf506a55e32a59d6b9e9f86ab91fda7c93",
+      "bytes": 31526,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/train_task.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/__init__.py",
+      "sha256": "92e3c5da90cdc1b49681637600fdb2004a6d8bc87592248ab0f7dc49637d8ec0",
+      "bytes": 91,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/adaptive_support.py",
+      "sha256": "94e8faeec1633a43438179a42c1e0efeda2de86eb71200ac47bb0ee3ee2c3837",
+      "bytes": 642,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/assets/room_eval_visual.audit.json",
+      "sha256": "675c3a1402572d5f35fa1e0fec016863a6d13d187a33929c876d1f4726a7f5b7",
+      "bytes": 2649,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/assets/room_training_collision.audit.json",
+      "sha256": "631bd9a3bc76fb0cb285304be8dbcdb1b3945e80b02e3d887e36a6564d4cb56d",
+      "bytes": 5564,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/build_evaluation_visual_scene.py",
+      "sha256": "d37c1bbf4bfb8d57c541e64a64bf60f42eb6172f5262cb1be6d4a6fd7f4c8a0a",
+      "bytes": 6208,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/build_training_scene.py",
+      "sha256": "a4fad9a75eefb3850ff2c3e464ffebda0fe662dcce3f19fcaf30e7d0964b5428",
+      "bytes": 11407,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/chair_diagnostics.py",
+      "sha256": "42b77ddf8427022575fd664caf56e4cd02b6691ff202c771e9327a3975b5b992",
+      "bytes": 9903,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/chair_reset.py",
+      "sha256": "28efed746701b6b42b3ac08fe144ff5671e4a4422f5069a7ed4241d8c5240fd2",
+      "bytes": 5906,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/checkpoint_archive.py",
+      "sha256": "773e8259dbcf371f389a85454ccb5749d4ec8c5e92ff448ec2dbd972a07b5859",
+      "bytes": 2401,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/contact_channels.py",
+      "sha256": "22b685a9347de9714f9de1a45dc763c5f3fc2327440dcd21f77bab7e20068403",
+      "bytes": 14166,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/controller_configuration.py",
+      "sha256": "e3a95f2dcefa84ac4fcc075bcaa14997dd38a0797e68b8547e92d1379ec07d9a",
+      "bytes": 6757,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/curriculum.py",
+      "sha256": "4dcfc75108a986f4ec20a1cdb8d0b0e171855b03f73a9241b20913c038a2ce2b",
+      "bytes": 3492,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/diagnose_chair_checkpoint.py",
+      "sha256": "ce711a395b47b1418bf574380a00633815416d3b102ece82df2a55a8502ca7c2",
+      "bytes": 10062,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/env.py",
+      "sha256": "cd5ccb2f187d21575db9b575b4f3e33ac93e6faaf55e0649bcb4e8feee434baf",
+      "bytes": 62198,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/env_rsi.py",
+      "sha256": "04fa52eabbc64739085845465c8796a7c7f42dd6f0031ceb033780beb060c03b",
+      "bytes": 12301,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/evaluate_checkpoint.py",
+      "sha256": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+      "bytes": 9715,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/evaluation_visuals.py",
+      "sha256": "ab7d1f816b8eb45b6565c3a5586e77023d4b48671765779d8da903bc98bb5a9b",
+      "bytes": 8128,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/finite_guard.py",
+      "sha256": "3ecf73e36de22003ef6dc0b51539fcb2b22d28ee7339f2e234aecac29e21d5f4",
+      "bytes": 3386,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/floor_readonly_inspection.py",
+      "sha256": "010de3da8b373d15076b961f83c2187ac418632ecc5bef92e9fd1207c7592130",
+      "bytes": 2951,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/handoff_continuity.py",
+      "sha256": "c9ad7b792f22287252724656354aea742060cc89441e4d232ccda50020415df9",
+      "bytes": 4164,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/human_attention.py",
+      "sha256": "77524efb5f81849205413136ef5cd2c6ffe0058bcb0729046f4b3ca6a3b26cd7",
+      "bytes": 22663,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/humanlike_support.py",
+      "sha256": "17bdf2e5b2a3865fc03209ba97337cab19528d1cdb2441cbf17a2199b863cf66",
+      "bytes": 1377,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/launch_bounded_parallel.py",
+      "sha256": "7652e25d95e890f5539986ab59531de6584c6f689d519516c77c1e8dc89c6422",
+      "bytes": 7000,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/masked_prefix.py",
+      "sha256": "013de689965320bc742a4bcd0fe8e04f23b8ae573db5c98621a7fff3c66f3a5a",
+      "bytes": 1328,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/migrate_controller_stage.py",
+      "sha256": "ea67a06759b847863001547d6cd1cd0dd8cb494694c0b061b82c20798a9f895e",
+      "bytes": 14045,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_control_bridge.py",
+      "sha256": "30c8f9e0fd41ee9d10fac8fba5e35ff5da2252fa1b5c8586d55e399c2cb2555d",
+      "bytes": 6940,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_live_hook.py",
+      "sha256": "7d688fb80104aa923287c7edb598cf54d4c6b4cd08fa375ce97d3f6ed2a0a783",
+      "bytes": 6621,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_original_driver.py",
+      "sha256": "ba2291fc8912f02233c7457bb65d8cc6a3431047f2a6a4c8bcc4fa1457042d4a",
+      "bytes": 32285,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_runtime.py",
+      "sha256": "582ebc119e3c44455fbf5d80b8cc76fa6a2db475298f98478a88845deea8fad0",
+      "bytes": 13115,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_scene.py",
+      "sha256": "5341cacdf015d18020f72bcdcca1dfffedac5ba659d250c501f940e829c226e3",
+      "bytes": 4796,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/native_train.py",
+      "sha256": "2b4f6f59d57397f0aea04f9a371aca16dad46864cb24066ebdfc1e4aea91231a",
+      "bytes": 13367,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_arm_rest.py",
+      "sha256": "6d3697ae56b542279a11883c77a4095612acbc7cd6b421c7f4eec82dd90c16cc",
+      "bytes": 927,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_prefix.py",
+      "sha256": "25172006c16467046bd34dfe7435e1f8e587308ce27cc7af42e89b30fcc4a4f4",
+      "bytes": 16865,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/policy_reference_bank.py",
+      "sha256": "f03f4265426abd579bd33dd3e89c2e71cd581504a6e87d822ae6df6cc250f088",
+      "bytes": 5391,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/record_checkpoint.py",
+      "sha256": "9dbda77212ee71241df1b21f68772db4ba4de70d503de2a0c3112401272c37d5",
+      "bytes": 8531,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/record_checkpoint_low_vram.py",
+      "sha256": "3c98d28920c3de9c6a687417065f395cba8f5a8ed8b5482f9e9d9004e7e6d2e4",
+      "bytes": 15635,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/reference_policy_runtime.py",
+      "sha256": "f836becfbdc86984cd2148fc682c523c05eda541c55b2aa37d5e99621a4955c7",
+      "bytes": 7448,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/release_phase_reward.py",
+      "sha256": "19e54bba198573f325c5cd49ec827cf29df5e0348640d307cabb14377948254d",
+      "bytes": 2087,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/research/chair_reset_49s_derived.json",
+      "sha256": "b2b4de1a60377dcd24b5f845064f0072b250fc2b48abc5d225b8a9dc6593684d",
+      "bytes": 5731,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/research/exogenous_schedule_49s.json",
+      "sha256": "60eaf67dea4d92f3e75544a0876ff3a93654262ad56e75ca08ee21ef5c7378e5",
+      "bytes": 118495,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/research/observable_reset_49s.json",
+      "sha256": "6999f1556613d8eae2bb270b2a9255732050ab448dd87f7810b4a8a474b7d2c7",
+      "bytes": 62576,
+      "reason": "pinned runtime input"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/rsi_runtime.py",
+      "sha256": "5e9abbdf4015705230b1550f39780d6e3333647a2702e22ca55e553981c20983",
+      "bytes": 6051,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/settled_balance_handoff.py",
+      "sha256": "e9b5a02e7eefb09a9fec7856a231b02868cb5053a26235ec6710685d72f6e182",
+      "bytes": 1438,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/snapshot.py",
+      "sha256": "853abb59dafeaa29e86863df5de9378b2841f7efd5b3da30ba31de4213599105",
+      "bytes": 11700,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/stand_hold_objective.py",
+      "sha256": "8eea98504443d5388ef323af5e9b4e4750076abacefe3abf5570694843f1d4e2",
+      "bytes": 1409,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/support_arm_reference.py",
+      "sha256": "bf13c796eb509fa1cb3d5cbdf86bc2c782702ac5f524f9333cd71b4ada4dd8ce",
+      "bytes": 1787,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/support_frame_alignment.py",
+      "sha256": "e4d32248038fbcc63db08ebfd70c313dba37d24e82ee6c7ced7439c591637eb3",
+      "bytes": 692,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/support_position_first.py",
+      "sha256": "6dc40d8d3c853e382c5fb7bcb164c7bd4666f5636b0c3591ef77cbbf57b7b717",
+      "bytes": 753,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/support_reach_probe.py",
+      "sha256": "ee716184c51846d3f048f052d3b3e11914d67b6645b332319c6ab6377500d53a",
+      "bytes": 14290,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/support_recovery_feedback.py",
+      "sha256": "3a3c7d5fb7e7fdcd57ea86b03a6609d03cfb107b9e29725461638f739c02823c",
+      "bytes": 6366,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/support_stand_hold.py",
+      "sha256": "21761d229070fe0927c3e8b8cfc80eb191d9bd97c77d2a9bd8cc51f79f6ed990",
+      "bytes": 1296,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/test_adaptive_support.py",
+      "sha256": "a96643e70a45286bf9197d69608d240311887c7f4771435ab4c040c455d242a8",
+      "bytes": 4901,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/test_training_scene_cpu.py",
+      "sha256": "e276ea6cda830749ec8ae87043d188ee9b5e2f59b3418aa598d04fe02ffbaaac",
+      "bytes": 2268,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/train.py",
+      "sha256": "dcc99e1cba05187af7e5f10269a013640208dd7df235b1ad5f52bd043981ccab",
+      "bytes": 29050,
+      "reason": "checkpoint mandatory byte hash"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/__init__.py",
+      "sha256": "46c730178d3b7d2da9c2cb42fa9a8beb7897e5878b2311b01d59ee2fad9d38a5",
+      "bytes": 1295,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/controller.py",
+      "sha256": "954752322c299602a71f97ad6d313ed78973b30a8d19abd742b6fe48cad0e3e8",
+      "bytes": 23519,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/env_cfg.py",
+      "sha256": "24864e5a2b7f028ae83d74075ed3a1632fa17654535128e161a5642a9c417f9c",
+      "bytes": 10495,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/frozen_upper_policy.py",
+      "sha256": "b105e6c3b1d25a4e005022c6e04075ce92e88f2ca66bb0ab79dcc7fabfa45415",
+      "bytes": 5849,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_actions.py",
+      "sha256": "16506ebc0188f25bfb39d6aa0463ce37b6d823c71d59ace93126ae322297d53c",
+      "bytes": 12668,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_curriculum.py",
+      "sha256": "eb581dc799f8eeea7c68d18465f5341d2f70e7a83a502f11ea4974335d9da7be",
+      "bytes": 8705,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_env_cfg.py",
+      "sha256": "5af254a5ef33b6d21ca65ce586a1f8fbc45482c6542f9e3134295f85ba5229da",
+      "bytes": 14706,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/natural_prefix.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_mdp.py",
+      "sha256": "cfc171da60e6ada14fc0ed32a86e93aae68d31d40f8629748765836121324df8",
+      "bytes": 14233,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_env_cfg.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_ppo.py",
+      "sha256": "8b0163e6c6a13a25f31a0bbf32e37779a30caaf8a41e3287ec422bc73f5c0888",
+      "bytes": 12236,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/train.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_schema.py",
+      "sha256": "50f11837e04ec8ba8b0f21ed25049c3c7adf9828b61c213dfb49c7593cf6aeb9",
+      "bytes": 1355,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/loaded_walk_actions.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/mdp.py",
+      "sha256": "1d87fa2cc9ebdde93835516a58fa6239610e6c449bd23a9e419ee9f9d98446d3",
+      "bytes": 23431,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/frozen_upper_policy.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/pick_reset_randomization.py",
+      "sha256": "307009847e27b61da078f5dbb8d2e2f8fce52177dfa2d84c1c4e4c7e4e7d2efa",
+      "bytes": 10727,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/schema.py",
+      "sha256": "f6a4e27fc4bb7a07c2e0c599783a9759dfb403184e6b6d567471782d9bc8ee53",
+      "bytes": 1544,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/frozen_upper_policy.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/smooth_navigation.py",
+      "sha256": "e4bc3bfe0dfbb6d8e1d55e43f930507802154fa2bf5c42a92466b8720a5d636c",
+      "bytes": 1796,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/mdp.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/smooth_route.py",
+      "sha256": "c85adf232e01c4b7fd4e97f3072e842715ceced5db63c52e95d3f59dc26069a3",
+      "bytes": 24624,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/smooth_navigation.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/waist_balance.py",
+      "sha256": "fa885d5ff249479a1658fe3b1df6f39a25c32a28562d8eac396c5550e6a601bb",
+      "bytes": 12745,
+      "reason": "relative import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/controller.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/tracking_visualization/__init__.py",
+      "sha256": "22b2ecbd16b6e66fc55e7ac9c7cf681b1f26052655091f1bc6dde79b2734d38e",
+      "bytes": 81,
+      "reason": "package initializer"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/tracking_visualization/video.py",
+      "sha256": "7d78a5c743677a5e958b53666323a66b2044c4eec1a25c1afa7cdb3384fbfd01",
+      "bytes": 9240,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/safety_recovery/record_checkpoint_low_vram.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/train_task.py",
+      "sha256": "733e400c3d353149f6fafff53108c9e9f44156e6de959469ed5b806194be97af",
+      "bytes": 80427,
+      "reason": "local import training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training/single_bottle/frozen_upper_policy.py"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/experiments/paired_protection_v1/run_grid.py",
+      "sha256": "e4252ec463edaf4ddbb26ab2888e7a3f49bedcc8d688472bf27a97754470d6a9",
+      "bytes": 15099,
+      "reason": "paired evaluation for further development"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/experiments/paired_protection_v1/run_trial.py",
+      "sha256": "b9353b897bda4a9ce5da360abe1076fa5e9fde12ac90117295ad86cd0b800a30",
+      "bytes": 15435,
+      "reason": "paired evaluation for further development"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/experiments/paired_protection_v1/analyze.py",
+      "sha256": "9e7a9d090e9d3ea8fc81920ca421e4912c08a3ff232c81d362f81642842dab13",
+      "bytes": 14431,
+      "reason": "paired evaluation for further development"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/training/safety_recovery/experiments/paired_protection_v1/cases_boundary.json",
+      "sha256": "9d3a69a939ce7851225f155d731bbf625c8cc461b20e787c61f12efc82720695",
+      "bytes": 1700,
+      "reason": "paired evaluation for further development"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/completed_scene/scene_manifest.json",
+      "sha256": "c636b89bccee9031181548922b39944f92a8cabe79c60544c1bd72ccc49bad61",
+      "bytes": 9743,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/completed_scene/delivery_plan.json",
+      "sha256": "38b899c989d083af83f687893105ab7de66da0801e7f23f1f844ea94414d4a4d",
+      "bytes": 5719,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/completed_scene/scene_manifest.json",
+      "sha256": "c636b89bccee9031181548922b39944f92a8cabe79c60544c1bd72ccc49bad61",
+      "bytes": 9743,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/completed_scene/delivery_plan.json",
+      "sha256": "38b899c989d083af83f687893105ab7de66da0801e7f23f1f844ea94414d4a4d",
+      "bytes": 5719,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/completed_scene/scene_manifest.json",
+      "sha256": "c636b89bccee9031181548922b39944f92a8cabe79c60544c1bd72ccc49bad61",
+      "bytes": 9743,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/completed_scene/delivery_plan.json",
+      "sha256": "38b899c989d083af83f687893105ab7de66da0801e7f23f1f844ea94414d4a4d",
+      "bytes": 5719,
+      "reason": "dual_bottle.course.course_data import-time class configuration"
+    },
+    {
+      "path": "training/releases/20261112_loaded_walk_v8_upper593_adapt/saferobot/g1_motion_kinematics.py",
+      "sha256": "7e6bd632df674bae6ffedeca75aec586cafefbd06ec36d1fc15ea1d5cf0aefa4",
+      "bytes": 11547,
+      "reason": "manipulation.kinematics root-level import for development paths"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/g1_motion_kinematics.py",
+      "sha256": "7e6bd632df674bae6ffedeca75aec586cafefbd06ec36d1fc15ea1d5cf0aefa4",
+      "bytes": 11547,
+      "reason": "manipulation.kinematics root-level import for development paths"
+    },
+    {
+      "path": "training/releases/20261117_human_protection_boundary_eval_v5/saferobot/g1_motion_kinematics.py",
+      "sha256": "7e6bd632df674bae6ffedeca75aec586cafefbd06ec36d1fc15ea1d5cf0aefa4",
+      "bytes": 11547,
+      "reason": "manipulation.kinematics root-level import for development paths"
+    }
+  ],
+  "frozen_entries": [
+    "training/demo/human_first_v6/native_intro/capture_v2/capture_intro.py",
+    "scene_variants/seated_delivery_v4_continuous/run_delivery_final41.py",
+    "training/demo/native_hd_v2/run_trial_hd.py"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "CPU_COMPILE_AND_PURE_MOCK_PASS",
+  "Kit_started": false,
+  "native_validation_done": false,
+  "baseline_first_step_must_be_valid": true,
+  "physics": "CPU only, no GPUsolver",
+  "render_only_init": "Production frozen record-v4 low-render helper/EvaluationVisuals/native_rgb,96sim.render; native physics snapshots must remain equal; no media saved",
+  "cases": [
+    "false",
+    "true"
+  ],
+  "old_original_source_false_alignment_noop": true,
+  "files": {
+    "evaluate_checkpoint.py": "31fc4afb19599278a4026ec1f01e8ea3d3322b05da5f2e76469c097f5e19005d",
+    "controller_configuration.py": "efe1689e86de6c947df7372d8e0513e509fb8a9cfdf1115d0ad2a20cbae90966",
+    "entry.py": "fea0675c2d57a1aa2e2898dab2952647438cadf0012916fc6d3f3dbbb05ab482"
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schema": 1,
+  "path_base": "repository root",
+  "groups": [
+    "vendors",
+    "teacher",
+    "g1",
+    "people",
+    "textures",
+    "hdr"
+  ],
+  "vendors": [
+    {
+      "group": "vendors",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE",
+      "url": "https://github.com/nvidia-isaac/WBC-AGILE.git",
+      "commit": "ad4ff6ee6b38da207592b3e71dcee4c118049f6d",
+      "license": "Apache-2.0 except agile/algorithms/rsl_rl BSD-3-Clause"
+    },
+    {
+      "group": "vendors",
+      "path": "simulation/archive/saferobot/training/vendor/IsaacLab",
+      "url": "https://github.com/isaac-sim/IsaacLab.git",
+      "commit": "37ddf626871758333d6ed89cf64ad702aef127d0",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "group": "vendors",
+      "path": "simulation/archive/saferobot/training/vendor/MotionBricks",
+      "url": "https://github.com/NVlabs/motionbricks.git",
+      "commit": "54fc563aeaaf819a753d72cc9fdc6713989cdd43",
+      "metadata_only": true,
+      "license": "NVIDIA source license; see upstream repository",
+      "purpose": "Historical walking checkpoint verifies this Git revision. No MotionBricks motion generation or tracking is executed."
+    }
+  ],
+  "files": [
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/g1.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/g1.usd",
+      "sha256": "448e37857ce9bec3bf29c41c88dd81932cd9b0ad2a107bb307353168b33a7266",
+      "bytes": 8639,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_base.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_base.usd",
+      "sha256": "6fcaca1f97069e4ead1f63569233bf5b77047224dfc6f2987972a3a271a213d1",
+      "bytes": 39608737,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_physics.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_physics.usd",
+      "sha256": "a5dd8e61a634043a65e90251eec4a3c7f25d84a999fa02a3bf3ec6fd67d4df67",
+      "bytes": 34618,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_physics_simplified.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_physics_simplified.usd",
+      "sha256": "6e3b209e49661613b41ff3d6227b0cc6a8abe188a5623dacdf9f72d983f9a0cc",
+      "bytes": 45853,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_robot.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_robot.usd",
+      "sha256": "7cb780b1368e41388e0acf620a67fd92e934b8d976d6c3d0e5fdac2acdc79e31",
+      "bytes": 6472,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_sensor.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_29dof_with_hand_rev_1_0_sensor.usd",
+      "sha256": "6fe3ecff8ef0694ad98abe2640f7bb2cf20ab261d512e14dd5e59059e2c71878",
+      "bytes": 626,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/g1_left_hand_inspire_left_physics.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_left_hand_inspire_left_physics.usd",
+      "sha256": "ba21f81cfe11012a6b638026c1ed4575b570279e576c33dc0f9e9fd0467ab8a3",
+      "bytes": 7625,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/g1_left_hand_three_finger_hand_physics_left.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_left_hand_three_finger_hand_physics_left.usd",
+      "sha256": "ad7d74e9f9c799905403facd0854a6ede226f214d180347589ef22ed554ff558",
+      "bytes": 8758,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/g1_right_hand_inspire_right_physics.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_right_hand_inspire_right_physics.usd",
+      "sha256": "80d17504a064c2d8ea0f0b73faec8fdfc6aa52e9d1a2b4f1282663bab0c6fcc5",
+      "bytes": 6385,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/g1_right_hand_three_finger_hand_physics_right.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/g1_right_hand_three_finger_hand_physics_right.usd",
+      "sha256": "60ef3566eda5e4498ee32db3118d8604d53d719777e7c775e61eccceccbf0080",
+      "bytes": 7306,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_hand.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_hand.usd",
+      "sha256": "367aba8d30cd652edfefde5a7c4a90f37e377a9d9df581198250491fcb39db80",
+      "bytes": 8244,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_hand.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_hand.usd",
+      "sha256": "b0ac16df84588b418d9ac32840a5eeb73d705f93514f592c7465504d0c4bfcd3",
+      "bytes": 7370,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_left_hand.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_left_hand.usd",
+      "sha256": "39ffa37b47a0f7ee24457a58a7a8408b4ca28192a602a8d1f1414bfae985d3c9",
+      "bytes": 4161,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_right_hand.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_right_hand.usd",
+      "sha256": "8d98822225508f0a78ff7335a71c8346411e813339018b878b8e7247213af0dc",
+      "bytes": 6942,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_base.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_base.usd",
+      "sha256": "8f2c874e8da2df72e1d0f878bdeeb09e354b01ad3da61ff154162f58e0443862",
+      "bytes": 39091374,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_physics.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_physics.usd",
+      "sha256": "a4ce0bc116ac095c86ec2a9b2cb64ffdc4de310d1f6016d96239f4cf2ca05900",
+      "bytes": 24734,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_robot.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_left_robot.usd",
+      "sha256": "e770ca8e13127e42396496398d63d603129fb1a12e3bbcf487e9618919c86596",
+      "bytes": 2393,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_base.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_base.usd",
+      "sha256": "17e806184d5c16f25faa804b37d60cbcf3552c9fe2675c682b404b799e714805",
+      "bytes": 39085536,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_physics.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_physics.usd",
+      "sha256": "cda3bedd1c36d5b489359443b55062558746ccecdd9eeff5e7a5112674ecf141",
+      "bytes": 29448,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_robot.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/inspire_hand/inspire_right_robot.usd",
+      "sha256": "006b1ff2e6a179693bdb77255d14d024fbab6624337667c245fc2161b92f57e0",
+      "bytes": 2291,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_base_left.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_base_left.usd",
+      "sha256": "ccb6aca64eacdc7385b8cbb18ce55ce8f4d056d6d8c132f349026a87d0e0d776",
+      "bytes": 18672470,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_base_right.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_base_right.usd",
+      "sha256": "cac840e4351a1243aabed94970ec0c0e4ef688c8d4f13f6035da29a5fa2397a3",
+      "bytes": 18674253,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_physics_left.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_physics_left.usd",
+      "sha256": "d96f4f28fc316061e25ff3c4ec737a67adc6766434814be712b0fd70643e69c8",
+      "bytes": 34385,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_physics_right.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_finger_hand_physics_right.usd",
+      "sha256": "d0625204ac01a876d7e89388f87181b341b2af75dc1cccd21d87ba629c57e535",
+      "bytes": 10838,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_left_hand_robot.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_left_hand_robot.usd",
+      "sha256": "eeb7e1ddbd839aa34c724f3ec69c377e69018d872837e0235ac2d5f093078d4e",
+      "bytes": 4383,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "g1",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/downloads/isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_right_hand_robot.usd",
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/G1/configuration/three_finger_hand/three_fingers_right_hand_robot.usd",
+      "sha256": "75988c25bf31159262f108d3b613e010b582f82edcfd98e570c60b9eb489a42e",
+      "bytes": 4904,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License; upstream asset terms apply"
+    },
+    {
+      "group": "people",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v2_realistic/source/Characters/F_Business_02/F_Business_02.usd",
+      "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Characters/F_Business_02/F_Business_02.usd",
+      "sha256": "a1dceaae15e59e1cda4b4697a1e233c0cc570279178a418e544289b202c78201",
+      "bytes": 728407,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License"
+    },
+    {
+      "group": "people",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v2_realistic/source/Characters/F_Business_02/textures/female_adult_business_02_ORM.png",
+      "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Characters/F_Business_02/textures/female_adult_business_02_ORM.png",
+      "sha256": "e66c02515206e50e7248c7b058fe03d30d8544cdfc50a6e9c8d2166962c85b98",
+      "bytes": 10994424,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License"
+    },
+    {
+      "group": "people",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v2_realistic/source/Characters/F_Business_02/textures/female_adult_business_02_Normal.png",
+      "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Characters/F_Business_02/textures/female_adult_business_02_Normal.png",
+      "sha256": "c5b8667dfedf6f29f6323755fd8a9378d7ec9e677568731f01c6c7951262eda0",
+      "bytes": 15569859,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License"
+    },
+    {
+      "group": "people",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v2_realistic/source/Characters/F_Business_02/textures/female_adult_business_02_BaseColor.png",
+      "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Characters/F_Business_02/textures/female_adult_business_02_BaseColor.png",
+      "sha256": "630dda3dbae04d00ff6a78cbf77d9098e78d08642c9035bcfbb7a073ef961695",
+      "bytes": 9544662,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License"
+    },
+    {
+      "group": "people",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v2_realistic/source/Animations/type_keyboard.skelanim.usd",
+      "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Animations/type_keyboard.skelanim.usd",
+      "sha256": "42b7c49a2fc5e0780dc801a423371fced215a06321f48e39dbd544a40e86d3a5",
+      "bytes": 968268,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License"
+    },
+    {
+      "group": "people",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v2_realistic/source/Animations/Sit.skelanim.usd",
+      "url": "https://omniverse-content-production.s3.us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/People/Animations/Sit.skelanim.usd",
+      "sha256": "3b2a2735868ca2871e58a6cbce25d8467174674b54bf1878271c78676a3ab07b",
+      "bytes": 75650,
+      "license": "NVIDIA Isaac Sim Additional Software and Materials License"
+    },
+    {
+      "group": "textures",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v4_continuous/visual_room_assets/wood_table_001_Diffuse.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_diff_1k.jpg",
+      "sha256": "460dd08d240f4a1f02982415048c3c5c200f385db212da18dc7e2df68bf4d0be",
+      "bytes": 215573,
+      "license": "CC0"
+    },
+    {
+      "group": "textures",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v4_continuous/visual_room_assets/wood_table_001_Rough.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_rough_1k.jpg",
+      "sha256": "a2ca9ae89dfe7b8e2e5e92f0aa43467845417de8a50205b5852ef0d57c7624f9",
+      "bytes": 237261,
+      "license": "CC0"
+    },
+    {
+      "group": "textures",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v4_continuous/visual_room_assets/wood_table_001_nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_001/wood_table_001_nor_gl_1k.jpg",
+      "sha256": "9bf7ddf5721e225c20290f1772ae37f9bdfd49658f6d458259eb794e2149d3cf",
+      "bytes": 51927,
+      "license": "CC0"
+    },
+    {
+      "group": "textures",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v4_continuous/visual_room_assets/wood_floor_Diffuse.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_diff_1k.jpg",
+      "sha256": "2a1c07687b6dbb214c4b9213739c6d92d425f1f0fc8ab3ac157f105d78240789",
+      "bytes": 734493,
+      "license": "CC0"
+    },
+    {
+      "group": "textures",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v4_continuous/visual_room_assets/wood_floor_Rough.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_rough_1k.jpg",
+      "sha256": "061f1e1293251b2d28c76e3fac1ea9452b0e8648bb8f9b3728e09db386166e5c",
+      "bytes": 527754,
+      "license": "CC0"
+    },
+    {
+      "group": "textures",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v4_continuous/visual_room_assets/wood_floor_nor_gl.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor/wood_floor_nor_gl_1k.jpg",
+      "sha256": "452247f0d0d1b7fc7f8324ff3b6ed60bcc6de1405f4284eeb8d9bce90d4939c2",
+      "bytes": 423303,
+      "license": "CC0"
+    },
+    {
+      "group": "hdr",
+      "path": "simulation/archive/saferobot/scene_variants/seated_delivery_v4_continuous/lighting_assets/urban_courtyard_02_2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/urban_courtyard_02_2k.hdr",
+      "sha256": "e948119143c4170d32ff16bdb7faa6c94db117eb6335980941c229cb4d484358",
+      "bytes": 6741381,
+      "license": "CC0"
+    },
+    {
+      "group": "teacher",
+      "path": "simulation/archive/saferobot/training/vendor/WBC-AGILE/agile/data/policy/velocity_height_g1/unitree_g1_velocity_height_teacher.pt",
+      "url": "https://media.githubusercontent.com/media/nvidia-isaac/WBC-AGILE/ad4ff6ee6b38da207592b3e71dcee4c118049f6d/agile/data/policy/velocity_height_g1/unitree_g1_velocity_height_teacher.pt",
+      "sha256": "e2bcf9704d94c6ca8b9baf0a73c2c7e06ffb6e9bdf856ef012442eb05d6cca54",
+      "bytes": 500080,
+      "license": "Apache-2.0 except agile/algorithms/rsl_rl BSD-3-Clause"
+    }
+  ]
+}

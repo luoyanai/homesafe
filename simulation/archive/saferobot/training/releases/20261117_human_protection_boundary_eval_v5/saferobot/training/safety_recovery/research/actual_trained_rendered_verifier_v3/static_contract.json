@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "no_Kit": true,
+  "production_helpers_exact": true,
+  "no_candidate_override": true,
+  "steps998": true,
+  "steps999_rejected": true,
+  "strict_final_visible_gate": true,
+  "one_rendered_episode": true
+}

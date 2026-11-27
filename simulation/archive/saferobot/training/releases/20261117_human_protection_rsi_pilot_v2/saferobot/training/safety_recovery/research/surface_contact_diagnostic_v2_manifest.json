@@ -1,0 +1,28 @@
+{
+  "status": "CPU_COMPILE_ONLY_NOT_RUN",
+  "entry": "/home/ly/saferobot/training/safety_recovery/research/surface_contact_diagnostic_v2.py",
+  "sha256": "c0cef18bb192675ba2cd360c01febaa38c0c73ed795fe85e04d3ea4d4c870346",
+  "base_v1_unchanged": true,
+  "mode": "gpu_solver_cpu_tensor",
+  "requested_app_device": "cuda:0",
+  "cfg_sim_device": "cpu",
+  "setup_hook_after_original_before_reset": [
+    "SimulationManager.enable_gpu_dynamics(True)",
+    "SimulationManager.set_broadphase_type(\"GPU\")",
+    "/physics/suppressReadback=False",
+    "/physics/suppressFabricUpdate=False"
+  ],
+  "native_readback": [
+    "is_gpu_dynamics_enabled",
+    "broadphase",
+    "simulation_backend",
+    "physics_sim_device",
+    "env_device",
+    "root_tensor_device",
+    "native_surface_tensor_device",
+    "ccd_enabled"
+  ],
+  "contract": "GPU solver must remain enabled with all environment/state tensors on CPU; fail if not. No optimizer. Four envs, zero43 action,20controlsteps.",
+  "installed_api_note": "SimulationManager.enable_gpu_dynamics(True) disables CCD if previously enabled; native ccd_enabled is recorded, no manual solver/mass/drive changes.",
+  "frozen_training": "/home/ly/saferobot/training/releases/20261116_safety_recovery_native_smoke_v2/saferobot/training"
+}

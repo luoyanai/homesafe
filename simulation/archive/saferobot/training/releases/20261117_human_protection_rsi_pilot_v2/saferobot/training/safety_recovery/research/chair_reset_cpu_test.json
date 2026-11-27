@@ -1,0 +1,16 @@
+{
+  "CPU_test": "passed",
+  "Kit_started": false,
+  "env_subset": [
+    3,
+    1
+  ],
+  "native_joint_count": 10,
+  "native_link_count": 11,
+  "principal_q_mapping_checked": true,
+  "asset_hash_unchanged": true,
+  "max_joint_anchor_error_m": 1.9706358134623495e-07,
+  "max_off_axis_orientation_residual": 6.608623627089196e-08,
+  "max_off_axis_angular_velocity_residual_rad_s": 3.441258565799505e-08,
+  "GPU_runtime_reset_validation": "required after native articulation init; not tested here"
+}

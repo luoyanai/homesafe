@@ -1,0 +1,38 @@
+{
+  "schema": "local_render_only_pet_v1",
+  "asset": "pet_water_bottle.usda",
+  "asset_sha256": "f9e030e9d1e549f3bd32ae3861f12e7ba1d2958a6b7900f0cbcd2af9be965080",
+  "envelope_radius_m": 0.032,
+  "envelope_height_m": 0.215,
+  "shell_thickness_m": 0.00045,
+  "PET_ior": 1.57,
+  "water_ior": 1.333,
+  "water_surface_local_z_m": 0.0514,
+  "water_is_rigid_visual_not_fluid": true,
+  "new_physics_apis": [],
+  "render_context": "Local NVIDIA OmniGlass MDL surface/volume with universal UsdPreviewSurface fallback; native rendering still must be inspected.",
+  "mdl_sources": {
+    "OmniGlass.mdl": {
+      "original_local_path": "/home/ly/Isaac/isaac-sim/kit/mdl/core/Base/OmniGlass.mdl",
+      "sha256": "c3f9555fbf8db2c4d47ac25501afaf23720260255381bde3df003fecf01869af",
+      "license": "NVIDIA notices retained verbatim in file"
+    },
+    "OmniGlass_Opacity.mdl": {
+      "original_local_path": "/home/ly/Isaac/isaac-sim/kit/mdl/core/Base/OmniGlass_Opacity.mdl",
+      "sha256": "87facd037b11888d3052b663bb20e41367b769095bde4c9cf686925fa17eb2a4",
+      "license": "NVIDIA notices retained verbatim in file"
+    },
+    "OmniPBRBase.mdl": {
+      "original_local_path": "/home/ly/Isaac/isaac-sim/kit/mdl/core/Base/OmniPBRBase.mdl",
+      "sha256": "edcc669a238798a4d90ce36bd535282d23f88cddc544d68a532a5b732432788e",
+      "license": "NVIDIA notices retained verbatim in file"
+    }
+  },
+  "files": {
+    "mdl/OmniGlass.mdl": "c3f9555fbf8db2c4d47ac25501afaf23720260255381bde3df003fecf01869af",
+    "mdl/OmniGlass_Opacity.mdl": "87facd037b11888d3052b663bb20e41367b769095bde4c9cf686925fa17eb2a4",
+    "mdl/OmniPBRBase.mdl": "edcc669a238798a4d90ce36bd535282d23f88cddc544d68a532a5b732432788e",
+    "pet_water_bottle.usda": "f9e030e9d1e549f3bd32ae3861f12e7ba1d2958a6b7900f0cbcd2af9be965080",
+    "spring_label.png": "0d676c1f24dfca69318a2795068899b1ce26ea21742a5d9e8e7b69454b28e884"
+  }
+}

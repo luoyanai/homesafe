@@ -1,0 +1,358 @@
+{
+  "schema": "adaptive02_first_withdrawal_fallback_exact_diagnosis_v1",
+  "trace": "training/logs/paper_assets/adaptive_candidate02_trained130_20261116T164308Z/physical_trace.jsonl",
+  "read_only_no_kit": true,
+  "key_samples": [
+    {
+      "time_s": 4.099997043609619,
+      "stage": 2,
+      "root_z_m": 0.7335955500602722,
+      "linear_speed_m_s": 0.022939124689749037,
+      "angular_speed_rad_s": 0.06005840646026747,
+      "foot_force_N_LR": [
+        143.8264617919922,
+        170.18801879882812
+      ],
+      "torso_up": 0.9998676776885986,
+      "rest_latched": false,
+      "angular_unstable_s": 0.0,
+      "palm_xyz_LR": [
+        [
+          1.6597506999969482,
+          0.2050120234489441,
+          0.7026485800743103
+        ],
+        [
+          1.3792110681533813,
+          0.3389582931995392,
+          0.9595238566398621
+        ]
+      ],
+      "goals_LR": [
+        [
+          1.790310263633728,
+          0.20846125483512878,
+          0.5115641355514526
+        ],
+        [
+          1.6839425563812256,
+          0.38500282168388367,
+          0.9768959283828735
+        ]
+      ]
+    },
+    {
+      "time_s": 4.999996185302734,
+      "stage": 2,
+      "root_z_m": 0.73965984582901,
+      "linear_speed_m_s": 0.014671805533414774,
+      "angular_speed_rad_s": 0.18848898056111568,
+      "foot_force_N_LR": [
+        142.92965698242188,
+        177.38792419433594
+      ],
+      "torso_up": 0.9998888969421387,
+      "rest_latched": false,
+      "angular_unstable_s": 0.0,
+      "palm_xyz_LR": [
+        [
+          1.736906886100769,
+          0.19627192616462708,
+          0.6300041675567627
+        ],
+        [
+          1.4355299472808838,
+          0.38891440629959106,
+          0.9570823311805725
+        ]
+      ],
+      "goals_LR": [
+        [
+          1.7732142210006714,
+          0.1979551613330841,
+          0.5197181701660156
+        ],
+        [
+          1.6839425563812256,
+          0.4081355333328247,
+          0.9768959283828735
+        ]
+      ]
+    },
+    {
+      "time_s": 7.999993324279785,
+      "stage": 2,
+      "root_z_m": 0.7364633679389954,
+      "linear_speed_m_s": 0.02400502524142602,
+      "angular_speed_rad_s": 0.16054430540614048,
+      "foot_force_N_LR": [
+        152.3411102294922,
+        191.46682739257812
+      ],
+      "torso_up": 0.9999792575836182,
+      "rest_latched": false,
+      "angular_unstable_s": 0.0,
+      "palm_xyz_LR": [
+        [
+          1.67290461063385,
+          0.18260571360588074,
+          0.6221781969070435
+        ],
+        [
+          1.4341843128204346,
+          0.43429210782051086,
+          0.9437869191169739
+        ]
+      ],
+      "goals_LR": [
+        [
+          1.708590030670166,
+          0.1478184461593628,
+          0.5194494128227234
+        ],
+        [
+          1.6839425563812256,
+          0.464155375957489,
+          0.9768959283828735
+        ]
+      ]
+    },
+    {
+      "time_s": 10.000039100646973,
+      "stage": 2,
+      "root_z_m": 0.7273702621459961,
+      "linear_speed_m_s": 0.012560678545138803,
+      "angular_speed_rad_s": 0.3319612467188525,
+      "foot_force_N_LR": [
+        141.40565490722656,
+        205.63902282714844
+      ],
+      "torso_up": 0.9998852610588074,
+      "rest_latched": false,
+      "angular_unstable_s": 0.019999999552965164,
+      "palm_xyz_LR": [
+        [
+          1.6330525875091553,
+          0.16127556562423706,
+          0.6165816187858582
+        ],
+        [
+          1.4695327281951904,
+          0.47510093450546265,
+          0.9009182453155518
+        ]
+      ],
+      "goals_LR": [
+        [
+          1.6538844108581543,
+          0.12725889682769775,
+          0.5115552544593811
+        ],
+        [
+          1.6839425563812256,
+          0.5157153010368347,
+          0.9768959283828735
+        ]
+      ]
+    },
+    {
+      "time_s": 11.840081214904785,
+      "stage": 2,
+      "root_z_m": 0.7361619472503662,
+      "linear_speed_m_s": 0.0261186399753288,
+      "angular_speed_rad_s": 0.11732262352184487,
+      "foot_force_N_LR": [
+        153.3303680419922,
+        190.1884765625
+      ],
+      "torso_up": 0.9986443519592285,
+      "rest_latched": false,
+      "angular_unstable_s": 0.0,
+      "palm_xyz_LR": [
+        [
+          1.6038391590118408,
+          0.16746443510055542,
+          0.6286864280700684
+        ],
+        [
+          1.527664065361023,
+          0.5599225163459778,
+          0.9087602496147156
+        ]
+      ],
+      "goals_LR": [
+        [
+          1.6139426231384277,
+          0.12711650133132935,
+          0.5214866399765015
+        ],
+        [
+          1.6839425563812256,
+          0.5867049694061279,
+          0.9768959283828735
+        ]
+      ]
+    },
+    {
+      "time_s": 11.860081672668457,
+      "stage": 2,
+      "root_z_m": 0.7360531091690063,
+      "linear_speed_m_s": 0.010512814878179295,
+      "angular_speed_rad_s": 0.18070031654539714,
+      "foot_force_N_LR": [
+        158.56761169433594,
+        5.762898921966553
+      ],
+      "torso_up": 0.9986590147018433,
+      "rest_latched": false,
+      "angular_unstable_s": 0.0,
+      "palm_xyz_LR": [
+        [
+          1.6030408143997192,
+          0.16655084490776062,
+          0.628810703754425
+        ],
+        [
+          1.528362512588501,
+          0.5609052777290344,
+          0.9091199636459351
+        ]
+      ],
+      "goals_LR": [
+        [
+          1.6139426231384277,
+          0.12745386362075806,
+          0.5216861367225647
+        ],
+        [
+          1.6839425563812256,
+          0.5871405601501465,
+          0.9768959283828735
+        ]
+      ]
+    },
+    {
+      "time_s": 11.880082130432129,
+      "stage": 0,
+      "root_z_m": 0.7359890341758728,
+      "linear_speed_m_s": 0.017343057535289162,
+      "angular_speed_rad_s": 0.09986711843051697,
+      "foot_force_N_LR": [
+        161.4488525390625,
+        181.73208618164062
+      ],
+      "torso_up": 0.9987059235572815,
+      "rest_latched": false,
+      "angular_unstable_s": 0.0,
+      "palm_xyz_LR": [
+        [
+          1.6028672456741333,
+          0.1648879200220108,
+          0.629611611366272
+        ],
+        [
+          1.528816819190979,
+          0.5609981417655945,
+          0.9088788628578186
+        ]
+      ],
+      "goals_LR": [
+        [
+          1.6030408143997192,
+          0.16655084490776062,
+          0.8968959450721741
+        ],
+        [
+          1.3589425086975098,
+          0.3199999928474426,
+          0.8968959450721741
+        ]
+      ]
+    },
+    {
+      "time_s": 12.00008487701416,
+      "stage": 0,
+      "root_z_m": 0.7221903800964355,
+      "linear_speed_m_s": 0.2786706547378049,
+      "angular_speed_rad_s": 0.49450154205434976,
+      "foot_force_N_LR": [
+        240.14515686035156,
+        67.87836456298828
+      ],
+      "torso_up": 0.9976483583450317,
+      "rest_latched": false,
+      "angular_unstable_s": 0.0,
+      "palm_xyz_LR": [
+        [
+          1.6092954874038696,
+          0.14891621470451355,
+          0.6417937278747559
+        ],
+        [
+          1.5147199630737305,
+          0.5500368475914001,
+          0.8783038258552551
+        ]
+      ],
+      "goals_LR": [
+        [
+          1.6079875230789185,
+          0.15304048359394073,
+          0.8968959450721741
+        ],
+        [
+          1.3589425086975098,
+          0.3199999928474426,
+          0.8968959450721741
+        ]
+      ]
+    }
+  ],
+  "exact_fallback": "At11.86008s oneobserved20mscontrolsample rightfootload5.756N (left158.57N) violatesbothfeet>20. Nextcontroller11.88008 returnsstage2\u21920 evenasrightloadhasreturned181.73N. Rootheight.736,linear.011,angular.181,up.9987 andangularcounter0 excludeotherthresholds. Notprovencontactsensorerror; itmayberealbriefunloading.",
+  "immediate_goal_reversal": {
+    "left_goal_z_m": [
+      0.522,
+      0.897
+    ],
+    "right_goal_xyz_before_m": [
+      1.684,
+      0.587,
+      0.977
+    ],
+    "right_goal_xyz_after_m": [
+      1.359,
+      0.32,
+      0.897
+    ],
+    "effect": "Physicalmotortargetsstillslewbounded,butreferencegoalsreverseandapproachXY/heightcontrollerreturnsupportmode. Subsequentbasev.279/w.495at12s occurafterfallback,notitsinitialcause."
+  },
+  "pre_fallback_withdrawal": {
+    "stage2_duration_s": 7.76008463,
+    "right_actual_palm_x_range_m": [
+      1.3792110681533813,
+      1.528362512588501
+    ],
+    "right_goal_x_range_m": [
+      1.6839425563812256,
+      1.6839425563812256
+    ],
+    "right_clearance_threshold_x_m": 1.58394255,
+    "right_palm_never_passed_clearanceX": true,
+    "right_goal_z_constant_m": 0.97689595,
+    "left_already_lowered": "Leftpalmz .703\u2192~.629 while rightstays.96\u2192.909. Naturalhandreadyrequiresbothbelowroot+.04,sooverallrestlatchnevereligible.",
+    "no_early_clearance_chatter": "Rightgoalheightstayshighentire4.10\u201311.86interval; the11.88targetreversalcomesfromstagefallback,notrepeatedclearanceXbranchcrossings. Leftnaturaltargetsvariescontinuouslywithrootpose.",
+    "arm_rest_latch": "recovery_rest_seen staysFalsebecausebothhandsnaturalreadyFalse; no evidenceoflatchincorrectlyclearing beforefallback."
+  },
+  "posture_samples": {
+    "at4_10_right_palm_plane_tilt_deg": 89.7,
+    "at8_right_tilt_deg": 78.1,
+    "at11_86_right_tilt_deg": 37.7,
+    "right_wrist_yaw_margin_at4_10_rad": 0.0143,
+    "right_wrist_pitch_margin_at11_86_rad": 0.0213,
+    "left_wrist_roll_margin_at11_86_rad": 0.0051,
+    "interpretation": "Withdrawalmakeslargeposturechangesandapproacheswristlimits; endpointforearmtrackingdifficultycoexistswithfootgateissue. Do notclaimonefootgatefixwillautomaticallyacceleraterighthandlowering."
+  },
+  "minimal_single_factor_candidate": "Innaturalstage2 only, require singlefootload<20Npersist40\u201360ms beforefallback whenotherfoot/totalstillloaded(e.gotherfoot>100N) ANDbasev<.08/w<.20/tilt<10deg. Preserveimmediatefallbackforbothfeetunloaded,lossremainingload,fall/failure/highspeed/tilt, andkeepstrictfinalstandingbothfeet>20Nfor2s unchanged. Thisdirectlytestsobservedone-sampletriggerwithoutchanginghandtargets/PD/teacher/pulse.",
+  "claim_limit": "Candidateisnotimplementedorvalidatedhere; puretracediscriminationidentifiesexacttriggerbutcannotpredictcounterfactualcontinuousrecoverytime. Noadditionaltrialproposed.",
+  "same_external_disturbance": "Originalschedule andinitialstatepreserved; noforce/asset/controllerwrite performed."
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "installation_path": "kit/mdl/core/Base/OmniGlass.mdl",
+    "archive_path": "scene_variants/seated_delivery_v4_continuous/visual_assets/mdl/OmniGlass.mdl",
+    "sha256": "c3f9555fbf8db2c4d47ac25501afaf23720260255381bde3df003fecf01869af",
+    "license": "NVIDIA notices retained; supplied by licensed Isaac Sim install, not bundled"
+  },
+  {
+    "installation_path": "kit/mdl/core/Base/OmniGlass_Opacity.mdl",
+    "archive_path": "scene_variants/seated_delivery_v4_continuous/visual_assets/mdl/OmniGlass_Opacity.mdl",
+    "sha256": "87facd037b11888d3052b663bb20e41367b769095bde4c9cf686925fa17eb2a4",
+    "license": "NVIDIA notices retained; supplied by licensed Isaac Sim install, not bundled"
+  },
+  {
+    "installation_path": "kit/mdl/core/Base/OmniPBRBase.mdl",
+    "archive_path": "scene_variants/seated_delivery_v4_continuous/visual_assets/mdl/OmniPBRBase.mdl",
+    "sha256": "edcc669a238798a4d90ce36bd535282d23f88cddc544d68a532a5b732432788e",
+    "license": "NVIDIA notices retained; supplied by licensed Isaac Sim install, not bundled"
+  }
+]

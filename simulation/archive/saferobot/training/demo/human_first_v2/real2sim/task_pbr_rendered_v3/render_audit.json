@@ -1,0 +1,3628 @@
+{
+  "status": "completed",
+  "entry_sha256": "8c666a9f835d39b7b7a1e35ede6e0bfe31107532a61fe5c4a4f3ac590e03f142",
+  "checkpoint_sha256": "08b92b35171352848e2fa8e6bbba875237da36b9a16d7ecf6400201f6818cf93",
+  "source_root": "/home/ly/saferobot/training/releases/20261117_human_protection_rsi_pilot_v2/saferobot/training",
+  "scope": "Enhanced PBR task-room semantic recreation, not pixel-exact capture; aisle widened45cm. Static presentation, zero actions or physics steps.",
+  "env_step_calls": 0,
+  "source_scene_sha256": "94b887bfd4babe42bfa6a7863e69f34e270c116857a77a9a48f0663a8d5ca3c4",
+  "hd_helper_sha256": "7ed2e37577ad5cc3bb4765c8899ef66609156c3beeafd1afbe4848db141a4f35",
+  "views": [
+    {
+      "frame_index": 93,
+      "real_image": "/home/ly/saferobot/roomscan/frame_00093.jpg",
+      "source_metadata": "/home/ly/saferobot/roomscan/frame_00093.json",
+      "source_image_sha256": "058933e4412a32a7a2862a3a54d6804aca16d71f5cbaa15cf0b4617f3f6b3288",
+      "source_metadata_sha256": "2f4e437f35e875b322b32a9d0114301babb3689a34fa7a67fd403a92c290baff",
+      "source_size": [
+        1920,
+        1440
+      ],
+      "camera_to_world_isaac_gl": [
+        [
+          -0.59307945,
+          0.31771562,
+          -0.7398064,
+          -0.31108726415551186
+        ],
+        [
+          -0.80338234,
+          -0.29426852,
+          0.5176704,
+          0.4589709054346752
+        ],
+        [
+          -0.053229768,
+          0.9013671,
+          0.42977172,
+          1.4276557155026675
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.9999998
+        ]
+      ],
+      "intrinsics": [
+        [
+          1336.231,
+          0.0,
+          960.8258
+        ],
+        [
+          0.0,
+          1336.231,
+          722.931
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "focal_length_mm": 35.0,
+      "horizontal_aperture_mm": 50.290705723785784,
+      "vertical_aperture_mm": 37.71802929283934,
+      "horizontal_aperture_offset_mm": -0.021630242076406358,
+      "vertical_aperture_offset_mm": 0.07677190545646778,
+      "presentation_chair1_visible": false,
+      "sim_image": "/home/ly/saferobot/training/demo/human_first_v2/real2sim/task_pbr_rendered_v3/sim_frame_00093.png",
+      "sim_image_sha256": "3fa9d3fc49d56461f0315aa7fffbb14213119b1e48b020121038909c0401bb1c",
+      "camera_to_world_task_gl": [
+        [
+          -0.11001180409556688,
+          -0.43305549397890264,
+          0.8946285522423914,
+          2.0380523567553803
+        ],
+        [
+          0.9925038141971125,
+          0.00034086604904934314,
+          0.12221254448624719,
+          -0.5458976000666337
+        ],
+        [
+          -0.053229768,
+          0.9013671,
+          0.42977172,
+          1.4276557155026675
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.9999998
+        ]
+      ]
+    },
+    {
+      "frame_index": 80,
+      "real_image": "/home/ly/saferobot/roomscan/frame_00080.jpg",
+      "source_metadata": "/home/ly/saferobot/roomscan/frame_00080.json",
+      "source_image_sha256": "02e39444a89d3f28b662cc14e2c0af8f70d5bfc94a95d3852822090c3da023e6",
+      "source_metadata_sha256": "1c572a4abbba9dfa6d8760117e19f839512be25ef3e14b1027cb8c2d4d95a311",
+      "source_size": [
+        1920,
+        1440
+      ],
+      "camera_to_world_isaac_gl": [
+        [
+          0.71086365,
+          -0.07684153,
+          0.69911975,
+          1.333875657581973
+        ],
+        [
+          0.7030688,
+          0.050553076,
+          -0.7093227,
+          -1.445784674132943
+        ],
+        [
+          0.019162783,
+          0.9957609,
+          0.08996123,
+          1.6144052937051607
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.9999999
+        ]
+      ],
+      "intrinsics": [
+        [
+          1328.8458,
+          0.0,
+          960.163
+        ],
+        [
+          0.0,
+          1328.8458,
+          723.6235
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "focal_length_mm": 35.0,
+      "horizontal_aperture_mm": 50.57020159901171,
+      "vertical_aperture_mm": 37.92765119925878,
+      "horizontal_aperture_offset_mm": -0.004293199406583053,
+      "vertical_aperture_offset_mm": 0.09543808619480246,
+      "presentation_chair1_visible": true,
+      "sim_image": "/home/ly/saferobot/training/demo/human_first_v2/real2sim/task_pbr_rendered_v3/sim_frame_00080.png",
+      "sim_image_sha256": "b8d3c2a36bf2e6e2696dda1f4af36dc7d6f1cec94168efa2f09dc45b05336b8d",
+      "camera_to_world_task_gl": [
+        [
+          -0.04457150407962729,
+          0.09073909800418598,
+          -0.9948768477901155,
+          -0.4628833693117498
+        ],
+        [
+          -0.9988224303893272,
+          0.015054910135547453,
+          0.046121310763636014,
+          -0.2642656542564574
+        ],
+        [
+          0.019162783,
+          0.9957609,
+          0.08996123,
+          1.6144052937051607
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.9999999
+        ]
+      ]
+    }
+  ],
+  "started": 1794893677.8225515,
+  "presentation_hidden_paths": [
+    "/World/envs/env_0/BottleRight",
+    "/World/envs/env_0/Robot",
+    "/World/envs/env_0/Office/ReactiveHuman/Visual",
+    "/World/envs/env_0/Office/PassiveChairCasters",
+    "/World/envs/env_0/Office/Room/Furniture/Chair1"
+  ],
+  "presentation_note": "Robot/human, held-right-bottle and foreground chair occluders hidden only via session-layer visibility. No physical geometry/body/state edits; remaining original/task chairs retained.",
+  "room_world_transform": [
+    [
+      -0.7341946971470256,
+      0.6789389859782596,
+      0.0,
+      1.498040795541245
+    ],
+    [
+      -0.6789389859782596,
+      -0.7341946971470256,
+      0.0,
+      -0.4201329508548106
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "full_native_control_buffers_before": {
+    "episode_length_buf": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.int64",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "reset_terminated": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "reset_time_outs": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "reset_buf": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "actions": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "leg_ids": {
+      "shape": [
+        12
+      ],
+      "dtype": "torch.int64",
+      "sha256": "b484eab2fc78ddfe6000426203537a1ed15996fab61eb39692587418d745655b"
+    },
+    "nohand_ids": {
+      "shape": [
+        29
+      ],
+      "dtype": "torch.int64",
+      "sha256": "e42d489f38967946c76d4b6b973c8e39a27e76d27de5c2965da378848c97d587"
+    },
+    "hand_ids": {
+      "shape": [
+        14
+      ],
+      "dtype": "torch.int64",
+      "sha256": "42b7507b0812d71f8eee2d3e86b13eafa142555157c5637c2a5f64c3f345b68c"
+    },
+    "teacher_raw": {
+      "shape": [
+        1,
+        12
+      ],
+      "dtype": "torch.float32",
+      "sha256": "9942f3011decf0eb562576fdb563b3bddb462217043c1469d5602c3014037e9c"
+    },
+    "teacher_scale": {
+      "shape": [
+        12
+      ],
+      "dtype": "torch.float32",
+      "sha256": "d1d3286cd05275d0f034ad47e4e526ea1c7981293b8c02eaeab512d478ef3b47"
+    },
+    "low": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "93105f97e87e0013c25cdaa19e9e93e88f3d4308de24ce4a2560d6677a8fabde"
+    },
+    "high": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "f5ceea97776f07de780d2636cb53e515238eda7a894580e1263e4462bf96218b"
+    },
+    "start_target": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+    },
+    "targets": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+    },
+    "previous_actions": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "arm_nominal_reference": {
+      "shape": [
+        1,
+        2,
+        7
+      ],
+      "dtype": "torch.float32",
+      "sha256": "b3efc36b473930ca176fa5a7d5a835a3ca898082e6e0db173f16636561a03dd7"
+    },
+    "leg_residual_command": {
+      "shape": [
+        1,
+        12
+      ],
+      "dtype": "torch.float32",
+      "sha256": "17b0761f87b081d5cf10757ccc89f12be355c70e2e29df288b65b30710dcbcd1"
+    },
+    "scale": {
+      "shape": [
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "3a3348ee51fbc3879037ff08885a8c01b0c2994ae86ef755376ad263748c1913"
+    },
+    "slew": {
+      "shape": [
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "e80c7ed22023db18ebdeb59872718905faf807fa232182152b315eb983085b47"
+    },
+    "contact_clear_remaining": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.int64",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "contacts_disabled": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "prefix_clock": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "safety_active": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    "clock": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "support_time": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "support_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "table_hand_duration": {
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float32",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "table_hand_seen": {
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.bool",
+      "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+    },
+    "adaptive_support_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "release_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "unsafe_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "stand_time": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "peak_human": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "peak_bottle_human": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "human_impulse": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "bottle_human_impulse": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "fall_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "difficulty": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+    },
+    "target_palm": {
+      "shape": [
+        1,
+        2,
+        3
+      ],
+      "dtype": "torch.float32",
+      "sha256": "bcbfd79352c44e08c46b5b33d94cef6ac08595e7cf32f8154042296dfb6b8a0e"
+    },
+    "target_quat": {
+      "shape": [
+        1,
+        2,
+        4
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2d63e3dddfc245423366b941991cc8bde976d530fce9db9ad25d0d799ec4fc77"
+    },
+    "peak_support": {
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float32",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "last_floor_values": {
+      "shape": [
+        1,
+        3
+      ],
+      "dtype": "torch.float32",
+      "sha256": "79a48569b1efb0d9bf9bacd0c802a2d672630bdb412759ea5d35e15042b7116f"
+    },
+    "schedule": {
+      "shape": [
+        918,
+        3
+      ],
+      "dtype": "torch.float32",
+      "sha256": "06653de5b4e9622d87b10f9387daf3e1b2d11516b39477f5d90fb48a74a3318e"
+    },
+    "success": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "failure": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_height_command": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68"
+    },
+    "recovery_stage": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.int64",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "recovery_stable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_clear_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_bimanual_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_support_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_bimanual_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_angular_unstable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_brace_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_rest_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_rest_arm_reference": {
+      "shape": [
+        1,
+        2,
+        7
+      ],
+      "dtype": "torch.float32",
+      "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+    },
+    "candidate_valid": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "robot.root_state_w": {
+      "shape": [
+        1,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "208c1f4fbcacdaf36e29e68ecdf34120128bae65c4191c24bcad2eb3cce79227"
+    },
+    "robot.joint_pos": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "3d77bdb788ab82150d0b504dd90c505dc39ce4cb0fafef9c4d4010357ca34e93"
+    },
+    "robot.joint_vel": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "21e3636ae63a19531fbccbe6a53feeb897a2043e892df380d1eb54794172a317"
+    },
+    "robot.joint_pos_target": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+    },
+    "robot.joint_vel_target": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "robot.joint_effort_target": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "chair.root_state_w": {
+      "shape": [
+        1,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "e15d66f79398bdb01f0bef7b89866144f015e27fb12fbf7d1b3679606d07c3d7"
+    },
+    "chair.joint_pos": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "8e31d1285adde746444b51802eb8c2ea8b6e23859e3ecac4920feaaa1e32add9"
+    },
+    "chair.joint_vel": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "b4dd9008b3c206ba0330e48ddb3eddec53663f7d937cf8492c61711c6ed4f37b"
+    },
+    "chair.joint_pos_target": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+    },
+    "chair.joint_vel_target": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+    },
+    "chair.joint_effort_target": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+    },
+    "human.object_state_w": {
+      "shape": [
+        1,
+        16,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "cd9aa25ec0d29298616a115f308cb35f3e69fdacd4369ea881f85c6aef63d618"
+    },
+    "left.root_state_w": {
+      "shape": [
+        1,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "9c34ae3473bd6a3fc2f465a40263e16e03185f79921f73e9ebee3c294e328111"
+    },
+    "right.root_state_w": {
+      "shape": [
+        1,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "ad9ef24d20da543337775080ceafbbd9c7261fe1088666955b00b841bd358b35"
+    },
+    "stand_hold.active": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "stand_hold.stable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "stand_hold.heading": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "stand_hold.yaw_command": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "settled_balance.active": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "settled_balance.elapsed": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "settled_balance.entry_residual": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "settled_balance.held_arm_targets": {
+      "shape": [
+        1,
+        2,
+        7
+      ],
+      "dtype": "torch.float32",
+      "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+    },
+    "recovery_controller.stage": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.int64",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "recovery_controller.stable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_controller.clear_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_controller.bimanual_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_controller.support_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_controller.bimanual_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_controller.angular_unstable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_controller.foot_unstable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "arm_rest.seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "arm_rest.reference": {
+      "shape": [
+        1,
+        2,
+        7
+      ],
+      "dtype": "torch.float32",
+      "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+    }
+  },
+  "full_native_control_buffers_after": {
+    "episode_length_buf": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.int64",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "reset_terminated": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "reset_time_outs": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "reset_buf": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "actions": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "leg_ids": {
+      "shape": [
+        12
+      ],
+      "dtype": "torch.int64",
+      "sha256": "b484eab2fc78ddfe6000426203537a1ed15996fab61eb39692587418d745655b"
+    },
+    "nohand_ids": {
+      "shape": [
+        29
+      ],
+      "dtype": "torch.int64",
+      "sha256": "e42d489f38967946c76d4b6b973c8e39a27e76d27de5c2965da378848c97d587"
+    },
+    "hand_ids": {
+      "shape": [
+        14
+      ],
+      "dtype": "torch.int64",
+      "sha256": "42b7507b0812d71f8eee2d3e86b13eafa142555157c5637c2a5f64c3f345b68c"
+    },
+    "teacher_raw": {
+      "shape": [
+        1,
+        12
+      ],
+      "dtype": "torch.float32",
+      "sha256": "9942f3011decf0eb562576fdb563b3bddb462217043c1469d5602c3014037e9c"
+    },
+    "teacher_scale": {
+      "shape": [
+        12
+      ],
+      "dtype": "torch.float32",
+      "sha256": "d1d3286cd05275d0f034ad47e4e526ea1c7981293b8c02eaeab512d478ef3b47"
+    },
+    "low": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "93105f97e87e0013c25cdaa19e9e93e88f3d4308de24ce4a2560d6677a8fabde"
+    },
+    "high": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "f5ceea97776f07de780d2636cb53e515238eda7a894580e1263e4462bf96218b"
+    },
+    "start_target": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+    },
+    "targets": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+    },
+    "previous_actions": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "arm_nominal_reference": {
+      "shape": [
+        1,
+        2,
+        7
+      ],
+      "dtype": "torch.float32",
+      "sha256": "b3efc36b473930ca176fa5a7d5a835a3ca898082e6e0db173f16636561a03dd7"
+    },
+    "leg_residual_command": {
+      "shape": [
+        1,
+        12
+      ],
+      "dtype": "torch.float32",
+      "sha256": "17b0761f87b081d5cf10757ccc89f12be355c70e2e29df288b65b30710dcbcd1"
+    },
+    "scale": {
+      "shape": [
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "3a3348ee51fbc3879037ff08885a8c01b0c2994ae86ef755376ad263748c1913"
+    },
+    "slew": {
+      "shape": [
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "e80c7ed22023db18ebdeb59872718905faf807fa232182152b315eb983085b47"
+    },
+    "contact_clear_remaining": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.int64",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "contacts_disabled": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "prefix_clock": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "safety_active": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+    },
+    "clock": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "support_time": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "support_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "table_hand_duration": {
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float32",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "table_hand_seen": {
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.bool",
+      "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+    },
+    "adaptive_support_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "release_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "unsafe_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "stand_time": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "peak_human": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "peak_bottle_human": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "human_impulse": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "bottle_human_impulse": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "fall_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "difficulty": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+    },
+    "target_palm": {
+      "shape": [
+        1,
+        2,
+        3
+      ],
+      "dtype": "torch.float32",
+      "sha256": "bcbfd79352c44e08c46b5b33d94cef6ac08595e7cf32f8154042296dfb6b8a0e"
+    },
+    "target_quat": {
+      "shape": [
+        1,
+        2,
+        4
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2d63e3dddfc245423366b941991cc8bde976d530fce9db9ad25d0d799ec4fc77"
+    },
+    "peak_support": {
+      "shape": [
+        1,
+        2
+      ],
+      "dtype": "torch.float32",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "last_floor_values": {
+      "shape": [
+        1,
+        3
+      ],
+      "dtype": "torch.float32",
+      "sha256": "79a48569b1efb0d9bf9bacd0c802a2d672630bdb412759ea5d35e15042b7116f"
+    },
+    "schedule": {
+      "shape": [
+        918,
+        3
+      ],
+      "dtype": "torch.float32",
+      "sha256": "06653de5b4e9622d87b10f9387daf3e1b2d11516b39477f5d90fb48a74a3318e"
+    },
+    "success": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "failure": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_height_command": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68"
+    },
+    "recovery_stage": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.int64",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "recovery_stable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_clear_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_bimanual_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_support_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_bimanual_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_angular_unstable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_brace_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_rest_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_rest_arm_reference": {
+      "shape": [
+        1,
+        2,
+        7
+      ],
+      "dtype": "torch.float32",
+      "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+    },
+    "candidate_valid": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "robot.root_state_w": {
+      "shape": [
+        1,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "208c1f4fbcacdaf36e29e68ecdf34120128bae65c4191c24bcad2eb3cce79227"
+    },
+    "robot.joint_pos": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "3d77bdb788ab82150d0b504dd90c505dc39ce4cb0fafef9c4d4010357ca34e93"
+    },
+    "robot.joint_vel": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "21e3636ae63a19531fbccbe6a53feeb897a2043e892df380d1eb54794172a317"
+    },
+    "robot.joint_pos_target": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+    },
+    "robot.joint_vel_target": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "robot.joint_effort_target": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "chair.root_state_w": {
+      "shape": [
+        1,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "e15d66f79398bdb01f0bef7b89866144f015e27fb12fbf7d1b3679606d07c3d7"
+    },
+    "chair.joint_pos": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "8e31d1285adde746444b51802eb8c2ea8b6e23859e3ecac4920feaaa1e32add9"
+    },
+    "chair.joint_vel": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "b4dd9008b3c206ba0330e48ddb3eddec53663f7d937cf8492c61711c6ed4f37b"
+    },
+    "chair.joint_pos_target": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+    },
+    "chair.joint_vel_target": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+    },
+    "chair.joint_effort_target": {
+      "shape": [
+        1,
+        10
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+    },
+    "human.object_state_w": {
+      "shape": [
+        1,
+        16,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "cd9aa25ec0d29298616a115f308cb35f3e69fdacd4369ea881f85c6aef63d618"
+    },
+    "left.root_state_w": {
+      "shape": [
+        1,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "9c34ae3473bd6a3fc2f465a40263e16e03185f79921f73e9ebee3c294e328111"
+    },
+    "right.root_state_w": {
+      "shape": [
+        1,
+        13
+      ],
+      "dtype": "torch.float32",
+      "sha256": "ad9ef24d20da543337775080ceafbbd9c7261fe1088666955b00b841bd358b35"
+    },
+    "stand_hold.active": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "stand_hold.stable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "stand_hold.heading": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "stand_hold.yaw_command": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "settled_balance.active": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "settled_balance.elapsed": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "settled_balance.entry_residual": {
+      "shape": [
+        1,
+        43
+      ],
+      "dtype": "torch.float32",
+      "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+    },
+    "settled_balance.held_arm_targets": {
+      "shape": [
+        1,
+        2,
+        7
+      ],
+      "dtype": "torch.float32",
+      "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+    },
+    "recovery_controller.stage": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.int64",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+    },
+    "recovery_controller.stable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_controller.clear_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_controller.bimanual_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_controller.support_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_controller.bimanual_seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "recovery_controller.angular_unstable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "recovery_controller.foot_unstable_s": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    "arm_rest.seen": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.bool",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    "arm_rest.reference": {
+      "shape": [
+        1,
+        2,
+        7
+      ],
+      "dtype": "torch.float32",
+      "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+    }
+  },
+  "physics_signature_unchanged": true,
+  "clock_s": [
+    0.0
+  ],
+  "visual_audit": {
+    "schema": "safety_eval_native_visuals_v1",
+    "no_new_physics_views_or_sensors": true,
+    "skin_motion_source": "existing dynamics object_state_w, WXYZ; original ReactiveHuman skin math",
+    "bottles": {
+      "schema": "visual_pet_bottles_v1",
+      "bottle_paths": [
+        "/World/envs/env_0/BottleLeft",
+        "/World/envs/env_0/BottleRight"
+      ],
+      "original_physics_properties_exactly_equal": true,
+      "original_property_snapshot_sha256_before": "45519e54e1a81f3d9e4e504042057e9c3e94d01eeeeed9fffc4b732f281fc96a",
+      "original_property_snapshot_sha256_after": "45519e54e1a81f3d9e4e504042057e9c3e94d01eeeeed9fffc4b732f281fc96a",
+      "physics_schema_signature": {
+        "before": "45519e54e1a81f3d9e4e504042057e9c3e94d01eeeeed9fffc4b732f281fc96a",
+        "after": "45519e54e1a81f3d9e4e504042057e9c3e94d01eeeeed9fffc4b732f281fc96a",
+        "equal": true,
+        "exclusions": [
+          "visibility",
+          "new render-only VisualPET subtree"
+        ],
+        "retained": "Every original prim type/API/active flag/attribute/relationship, including physics material binding targets and cylinder geometry"
+      },
+      "hidden_original_collider_still_enabled": true,
+      "new_visual_physics_apis": [],
+      "relative_to_original_rigid_body": true,
+      "body_root_or_bottle_state_writes": false,
+      "asset_path": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/visual_assets/pet_water_bottle.usda",
+      "asset_sha256": "f9e030e9d1e549f3bd32ae3861f12e7ba1d2958a6b7900f0cbcd2af9be965080",
+      "installer_path": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/visual_bottles.py",
+      "installer_sha256": "6ba43d2baa2b3018d37b1f1c5a0f5783b28b11f01994bd7aba7b95c58d02b4d8",
+      "asset_manifest": {
+        "schema": "local_render_only_pet_v1",
+        "asset": "pet_water_bottle.usda",
+        "asset_sha256": "f9e030e9d1e549f3bd32ae3861f12e7ba1d2958a6b7900f0cbcd2af9be965080",
+        "envelope_radius_m": 0.032,
+        "envelope_height_m": 0.215,
+        "shell_thickness_m": 0.00045,
+        "PET_ior": 1.57,
+        "water_ior": 1.333,
+        "water_surface_local_z_m": 0.0514,
+        "water_is_rigid_visual_not_fluid": true,
+        "new_physics_apis": [],
+        "render_context": "Local NVIDIA OmniGlass MDL surface/volume with universal UsdPreviewSurface fallback; native rendering still must be inspected.",
+        "mdl_sources": {
+          "OmniGlass.mdl": {
+            "original_local_path": "/home/ly/Isaac/isaac-sim/kit/mdl/core/Base/OmniGlass.mdl",
+            "sha256": "c3f9555fbf8db2c4d47ac25501afaf23720260255381bde3df003fecf01869af",
+            "license": "NVIDIA notices retained verbatim in file"
+          },
+          "OmniGlass_Opacity.mdl": {
+            "original_local_path": "/home/ly/Isaac/isaac-sim/kit/mdl/core/Base/OmniGlass_Opacity.mdl",
+            "sha256": "87facd037b11888d3052b663bb20e41367b769095bde4c9cf686925fa17eb2a4",
+            "license": "NVIDIA notices retained verbatim in file"
+          },
+          "OmniPBRBase.mdl": {
+            "original_local_path": "/home/ly/Isaac/isaac-sim/kit/mdl/core/Base/OmniPBRBase.mdl",
+            "sha256": "edcc669a238798a4d90ce36bd535282d23f88cddc544d68a532a5b732432788e",
+            "license": "NVIDIA notices retained verbatim in file"
+          }
+        },
+        "files": {
+          "mdl/OmniGlass.mdl": "c3f9555fbf8db2c4d47ac25501afaf23720260255381bde3df003fecf01869af",
+          "mdl/OmniGlass_Opacity.mdl": "87facd037b11888d3052b663bb20e41367b769095bde4c9cf686925fa17eb2a4",
+          "mdl/OmniPBRBase.mdl": "edcc669a238798a4d90ce36bd535282d23f88cddc544d68a532a5b732432788e",
+          "pet_water_bottle.usda": "f9e030e9d1e549f3bd32ae3861f12e7ba1d2958a6b7900f0cbcd2af9be965080",
+          "spring_label.png": "0d676c1f24dfca69318a2795068899b1ce26ea21742a5d9e8e7b69454b28e884"
+        }
+      },
+      "water_scope": "Rigid render volume/meniscus. No new fluid or collision simulation."
+    },
+    "room": {
+      "implementation_sha256": "6e0afb120eafa52fc42d5778f20bfcfaed8ddf33f7a1d6673d41cfdabc16a218",
+      "scope": "render-only material and noncollision surface details; existing measured/inferred geometry retained",
+      "modified_materials": [
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Oak",
+          "roughness": 0.48,
+          "metallic": 0.0,
+          "maps": {
+            "diffuseColor": "wood_table_001_Diffuse.jpg",
+            "roughness": "wood_table_001_Rough.jpg",
+            "normal": "wood_table_001_nor_gl.jpg"
+          },
+          "uv_scale_on_meter_coordinates": [
+            0.65,
+            0.65
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Floor",
+          "roughness": 0.52,
+          "metallic": 0.0,
+          "maps": {
+            "diffuseColor": "wood_floor_Diffuse.jpg",
+            "roughness": "wood_floor_Rough.jpg",
+            "normal": "wood_floor_nor_gl.jpg"
+          },
+          "uv_scale_on_meter_coordinates": [
+            0.55,
+            0.55
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Leather",
+          "roughness": 0.64,
+          "metallic": 0.0,
+          "maps": {
+            "diffuseColor": "leather_color.png",
+            "roughness": "leather_rough.png",
+            "normal": "leather_normal.png"
+          },
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Wall",
+          "roughness": 0.92,
+          "metallic": 0.0,
+          "maps": {
+            "roughness": "paint_rough.png",
+            "normal": "paint_normal.png"
+          },
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Ceiling",
+          "roughness": 0.95,
+          "metallic": 0.0,
+          "maps": {
+            "normal": "paint_normal.png"
+          },
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/DoorWhite",
+          "roughness": 0.58,
+          "metallic": 0.0,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Black",
+          "roughness": 0.57,
+          "metallic": 0.0,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Chrome",
+          "roughness": 0.27,
+          "metallic": 1.0,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Silver",
+          "roughness": 0.32,
+          "metallic": 1.0,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/WindowFrame",
+          "roughness": 0.39,
+          "metallic": 0.8,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Key",
+          "roughness": 0.62,
+          "metallic": 0.0,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Paper",
+          "roughness": 0.88,
+          "metallic": 0.0,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Fabric",
+          "roughness": 0.89,
+          "metallic": 0.0,
+          "maps": {
+            "normal": "fabric_normal.png",
+            "roughness": "fabric_rough.png"
+          },
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Ceramic",
+          "roughness": 0.32,
+          "metallic": 0.0,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Soil",
+          "roughness": 0.99,
+          "metallic": 0.0,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "material": "/World/envs/env_0/Office/Room/Looks/Leaf",
+          "roughness": 0.59,
+          "metallic": 0.0,
+          "maps": {},
+          "uv_scale_on_meter_coordinates": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "added_noncollision_meshes": [
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_0_0/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_0_1/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_0_2/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_0_3/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_0_4/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_0_5/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_0_6/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_1_0/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_1_1/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_1_2/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_1_3/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_1_4/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_1_5/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_1_6/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_2_0/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_2_1/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_2_2/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_2_3/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_2_4/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_2_5/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book0_2_6/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_0_0/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_0_1/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_0_2/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_0_3/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_0_4/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_0_5/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_0_6/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_1_0/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_1_1/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_1_2/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_1_3/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_1_4/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_1_5/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_1_6/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_2_0/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_2_1/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_2_2/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_2_3/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_2_4/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_2_5/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book1_2_6/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_0_0/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_0_1/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_0_2/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_0_3/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_0_4/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_0_5/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_0_6/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_1_0/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_1_1/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_1_2/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_1_3/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_1_4/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_1_5/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_1_6/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_2_0/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_2_1/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_2_2/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_2_3/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_2_4/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_2_5/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Furniture/Storage1/Book2_2_6/_VisualRoomSpine",
+        "/World/envs/env_0/Office/Room/Props/Notebook/Pages/_VisualRoomPageEdgeFront",
+        "/World/envs/env_0/Office/Room/Props/Notebook/Pages/_VisualRoomPageEdgeBack",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_0/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_1/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_2/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_3/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_4/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_5/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_6/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_7/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_8/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_9/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key0_10/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_0/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_1/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_2/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_3/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_4/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_5/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_6/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_7/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_8/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_9/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key1_10/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_0/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_1/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_2/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_3/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_4/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_5/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_6/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_7/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_8/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_9/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key2_10/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_0/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_1/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_2/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_3/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_4/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_5/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_6/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_7/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_8/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_9/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/Key3_10/_VisualRoomLegend",
+        "/World/envs/env_0/Office/Room/Props/Laptop/ScreenPivot/Display/_VisualRoomDesktop"
+      ],
+      "original_physical_prims_verified_unchanged": 425,
+      "physics_signature_sha256": "84fc9bfffb5e12bf7fd702884fce7cc03b3c3440690ba64a6f4d3d4bc7f4dfb9",
+      "human_robot_bottles_untouched": true,
+      "lights_camera_unchanged": true,
+      "photoreal_scan_claim": false,
+      "asset_credit": "Powered by Poly Haven; wood PBR assets CC0, procedural microdetail and generic in-world decals authored locally"
+    },
+    "extra_details": {
+      "implementation_sha256": "9fcd9d053dfaca17f94ab789f34c67cbaf48e8b57ce3b5657f2d4ef420f4cf0a",
+      "scope": "Noncollision curved leaf surfaces, stems/petioles and pot rim only",
+      "hidden_original_noncollision_prims": [
+        "/World/envs/env_0/Office/Room/Props/Plant/Stem0",
+        "/World/envs/env_0/Office/Room/Props/Plant/Leaf0/Visual",
+        "/World/envs/env_0/Office/Room/Props/Plant/Stem1",
+        "/World/envs/env_0/Office/Room/Props/Plant/Leaf1/Visual",
+        "/World/envs/env_0/Office/Room/Props/Plant/Stem2",
+        "/World/envs/env_0/Office/Room/Props/Plant/Leaf2/Visual",
+        "/World/envs/env_0/Office/Room/Props/Plant/Stem3",
+        "/World/envs/env_0/Office/Room/Props/Plant/Leaf3/Visual",
+        "/World/envs/env_0/Office/Room/Props/Plant/Stem4",
+        "/World/envs/env_0/Office/Room/Props/Plant/Leaf4/Visual",
+        "/World/envs/env_0/Office/Room/Props/Plant/Stem5",
+        "/World/envs/env_0/Office/Room/Props/Plant/Leaf5/Visual",
+        "/World/envs/env_0/Office/Room/Props/Plant/Stem6",
+        "/World/envs/env_0/Office/Room/Props/Plant/Leaf6/Visual",
+        "/World/envs/env_0/Office/Room/Props/Plant/Stem7",
+        "/World/envs/env_0/Office/Room/Props/Plant/Leaf7/Visual",
+        "/World/envs/env_0/Office/Room/Props/Plant/Stem8",
+        "/World/envs/env_0/Office/Room/Props/Plant/Leaf8/Visual"
+      ],
+      "new_leaf_meshes": [
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf0",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf1",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf2",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf3",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf4",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf5",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf6",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf7",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf8",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf9",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf10",
+        "/World/envs/env_0/Office/Room/Props/Plant/_VisualFoliageV2/Leaf11"
+      ],
+      "wood_display_adjustments": {
+        "floor_uv_scale": [
+          1.1,
+          1.1
+        ],
+        "oak_linear_color_multiplier": 1.4
+      },
+      "leaf_mesh_topology": "24x12 curved UV surface quads; no rectangular block leaves",
+      "original_physical_prims_verified_unchanged": 425,
+      "original_applied_schemas_unchanged": true,
+      "original_pot_collision_geometry_untouched": true,
+      "millimeter_bevels_added": false,
+      "bevel_reason": "Most existing room Visual meshes already use rounded_geometry; no redundant replacements applied",
+      "scanned_or_botanically_calibrated_asset": false,
+      "runtime_body_state_or_force_writes": false,
+      "Kit_started_by_helper": false
+    },
+    "table": {
+      "scope": "Original light Oak albedo network restored only on Table1/Table0, with weak same-grain inferred roughness/normal",
+      "source_stage": "/home/ly/saferobot/scene_variants/seated_delivery_v3_reactive/office_delivery_slip.usda",
+      "source_stage_sha256": "35c74ea39d2fca84c58beb16022791cfb809e07a082c71ca61f2d0b28e5e9479",
+      "source_material": "/Office/Room/Looks/Oak",
+      "original_material_layers": [
+        {
+          "path": "/home/ly/saferobot/training/dual_bottle/assets/aisle_plus45_v1/office_content_plane.usdc",
+          "sha256": "895810413521bbf7d378af36b40f29ab19615caeaa8df26194b5e9dff36e0222"
+        }
+      ],
+      "original_albedo_network_preserved": true,
+      "original_scalar_roughness": 0.46,
+      "original_normal_texture_present": false,
+      "added_subtle_microsurface_channels": [
+        {
+          "channel": "roughness",
+          "path": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/restore_table_assets/original_oak_roughness.png",
+          "sha256": "71acc4ed774a611a73f6d8b6ffffaadacb7af19f908260997922bae44c95d9d5"
+        },
+        {
+          "channel": "normal",
+          "path": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/restore_table_assets/original_oak_micro_normal.png",
+          "sha256": "00e682654f9c9dbdf8cd615534a96b4b6e50e984fdce642a4b3d9053d3c71337"
+        }
+      ],
+      "microsurface_is_inferred_not_measured": true,
+      "restored_material": "/World/envs/env_0/Office/Room/Looks/OriginalTableOak",
+      "original_network_attributes_verified": 23,
+      "bound_visual_prims": [
+        "/World/envs/env_0/Office/Room/Furniture/Table1/Top/Visual",
+        "/World/envs/env_0/Office/Room/Furniture/Table1/Side0/Visual",
+        "/World/envs/env_0/Office/Room/Furniture/Table1/Side1/Visual",
+        "/World/envs/env_0/Office/Room/Furniture/Table1/ModestyPanel/Visual",
+        "/World/envs/env_0/Office/Room/Furniture/Table0/Top/Visual"
+      ],
+      "source_textures": [
+        {
+          "path": "/home/ly/saferobot/completed_scene/layouts/20261112_aisle_plus45_v1/textures/oak.png",
+          "sha256": "0d9b4f4748fe2b48c0d6f2629f95a4b946c1e93ac448cde30375a96f1793c3e5"
+        }
+      ],
+      "original_physical_prims_verified_unchanged": 425,
+      "shared_Oak_material_modified": false,
+      "cabinet_materials_modified": false,
+      "physics_purpose_bindings_unchanged": true,
+      "implementation_sha256": "b51e9ac71252aa9a16f012018a2f0dc5ebbad762dbcf21b05d1c468a4fa1524e",
+      "Kit_started": false
+    },
+    "water": {
+      "version": 7,
+      "physics_writes": false,
+      "method": "native-contact ballistic visual droplets + static opaque clearcoat wet wood",
+      "gravity_m_s2": 9.81,
+      "grid_max_edge_m": 0.006,
+      "foot_clearance_margin_m": 0.001,
+      "sole_activation_height_m": 0.003,
+      "active_droplets": 0,
+      "total_emitted": 0,
+      "masked_triangles": 0,
+      "simulated_seconds": null,
+      "droplet_radius_m": 0.0038,
+      "recent_trigger_events": [],
+      "recent_emit_events": [],
+      "foot_hull_vertex_counts": [
+        1235,
+        1248
+      ],
+      "implementation_sha256": "c0538f259028ff3eff693049a712ae53a94928690af043cf6229cb4bcba5afc0",
+      "no_dynamic_footprint_cutout": true,
+      "opaque_clearcoat": true,
+      "v3_implementation_sha256": "972c915c348f53911fcb9508137fd61701e4e46ed6695e6720268a44ae675f7e",
+      "film_model": "Non-refractive submillimeter wet-film approximation: same-UV wet wood with clearcoat; independent closed-glass ballistic droplets",
+      "refractive_film_visible": false,
+      "static_refractive_film_count": 9,
+      "wet_wood_roughness": 0.055,
+      "wet_wood_clearcoat": 1.0,
+      "wet_wood_clearcoat_roughness": 0.035,
+      "wet_wood_ior": 1.333,
+      "v4_implementation_sha256": "107cecaf19abc8ae5b9a98d53473a41c16ee401ae274b1cb63df7165787cb5c7",
+      "visual_material_diagnostics_only": true,
+      "geometry_or_instanceability_changes": false,
+      "wetwood_force_opaque": true,
+      "rubber_feet_enabled": true,
+      "all_water_surfaces_visible": true,
+      "rubber_feet_material": {
+        "diffuseColor": [
+          0.25,
+          0.27,
+          0.28
+        ],
+        "roughness": 0.65,
+        "metallic": 0.0,
+        "opacity": 1.0
+      },
+      "diagnostic_scope": "Reversible shading and static-water visibility only; does not repair or hide native geometry penetration",
+      "v5_implementation_sha256": "a2b5b182ba41cf082264466ffef882ad3a8307943653bb890cb6b4f576c727a8",
+      "droplet_birth_center_height_m": 0.0039,
+      "wet_wood_overlay_height_m": 0.0003,
+      "wet_wood_source_rgb_multiplier": 0.6,
+      "particle_retirement": "centerZ>=floorZ+radius; age<0.30s",
+      "native_emission_triggers_v0_and_gravity_unchanged": true,
+      "v6_implementation_sha256": "ab43d1cbcc1a1261a1f7a99b08d5fe9ac3558759451be0a18d01ee830a9dbd2b",
+      "visual_water_xy_scale": 1.2,
+      "visual_water_area_multiplier": 1.44,
+      "water_visual_bounds_world_m": [
+        [
+          1.5419479608535767,
+          -0.3149999976158142,
+          9.84615326160565e-05
+        ],
+        [
+          2.275622606277466,
+          0.29636693000793457,
+          0.0005499999970197678
+        ]
+      ],
+      "physical_tile_margin_m": 0.005,
+      "visual_water_xy_translation_m": [
+        0.0,
+        0.03893595743179318
+      ],
+      "world_floor_uv_preserved": true,
+      "physical_slip_tile_unchanged": true
+    },
+    "lighting": {
+      "schema": "native_interior_lighting_v1",
+      "source_sha256": "6f977ad5c6a81fe232042ca76a7a3ac3523572220c98d48afbaa3e6c735f5220",
+      "original_dome_intensity": 1000.0,
+      "dome_intensity": 1000.0,
+      "lights": [
+        {
+          "path": "/World/PresentationLights/WindowA",
+          "position": [
+            0.44,
+            -2.44,
+            1.48
+          ],
+          "rotation_xyz_deg": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "width_m": 1.02,
+          "height_m": 1.85,
+          "intensity": 850.0,
+          "color": [
+            0.9,
+            0.95,
+            1.0
+          ]
+        },
+        {
+          "path": "/World/PresentationLights/WindowB",
+          "position": [
+            2.25,
+            -2.47,
+            1.48
+          ],
+          "rotation_xyz_deg": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "width_m": 0.98,
+          "height_m": 1.85,
+          "intensity": 850.0,
+          "color": [
+            0.9,
+            0.95,
+            1.0
+          ]
+        },
+        {
+          "path": "/World/PresentationLights/CeilingA",
+          "position": [
+            1.325,
+            0.505,
+            2.6
+          ],
+          "rotation_xyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "width_m": 0.8,
+          "height_m": 0.8,
+          "intensity": 1000.0,
+          "color": [
+            1.0,
+            0.96,
+            0.89
+          ]
+        },
+        {
+          "path": "/World/PresentationLights/CeilingB",
+          "position": [
+            1.565,
+            -1.445,
+            2.6
+          ],
+          "rotation_xyz_deg": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "width_m": 0.8,
+          "height_m": 0.8,
+          "intensity": 1000.0,
+          "color": [
+            1.0,
+            0.96,
+            0.89
+          ]
+        }
+      ],
+      "physical_state_or_material_changes": false,
+      "generated_intermediate_video_frames": false,
+      "hdri": "/home/ly/saferobot/scene_variants/seated_delivery_v4_continuous/lighting_assets/urban_courtyard_02_2k.hdr",
+      "hdri_sha256": "e948119143c4170d32ff16bdb7faa6c94db117eb6335980941c229cb4d484358",
+      "actual_refraction_bounces": 12
+    },
+    "camera": {
+      "path": "/World/RightBottlePreviewCamera",
+      "eye": [
+        1.5,
+        1.95,
+        2.35
+      ],
+      "look": [
+        1.8,
+        -0.05,
+        0.58
+      ],
+      "fixed_native_camera": true
+    },
+    "physics_signature_unchanged": true,
+    "hd_isolation": {
+      "schema": "native_hd_visual_isolation.v1",
+      "hidden_nonphysical_debug_prims": [
+        "/World/envs/env_0/Office/SlipTestFloor/Boundary0",
+        "/World/envs/env_0/Office/SlipTestFloor/Boundary1",
+        "/World/envs/env_0/Office/SlipTestFloor/Boundary2",
+        "/World/envs/env_0/Office/SlipTestFloor/Boundary3"
+      ],
+      "before_physics_signature_sha256": "84fc9bfffb5e12bf7fd702884fce7cc03b3c3440690ba64a6f4d3d4bc7f4dfb9",
+      "after_physics_signature_sha256": "84fc9bfffb5e12bf7fd702884fce7cc03b3c3440690ba64a6f4d3d4bc7f4dfb9",
+      "buffers_before": {
+        "episode_length_buf": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "reset_terminated": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "reset_time_outs": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "reset_buf": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "actions": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "leg_ids": {
+          "shape": [
+            12
+          ],
+          "dtype": "torch.int64",
+          "sha256": "b484eab2fc78ddfe6000426203537a1ed15996fab61eb39692587418d745655b"
+        },
+        "nohand_ids": {
+          "shape": [
+            29
+          ],
+          "dtype": "torch.int64",
+          "sha256": "e42d489f38967946c76d4b6b973c8e39a27e76d27de5c2965da378848c97d587"
+        },
+        "hand_ids": {
+          "shape": [
+            14
+          ],
+          "dtype": "torch.int64",
+          "sha256": "42b7507b0812d71f8eee2d3e86b13eafa142555157c5637c2a5f64c3f345b68c"
+        },
+        "teacher_raw": {
+          "shape": [
+            1,
+            12
+          ],
+          "dtype": "torch.float32",
+          "sha256": "9942f3011decf0eb562576fdb563b3bddb462217043c1469d5602c3014037e9c"
+        },
+        "teacher_scale": {
+          "shape": [
+            12
+          ],
+          "dtype": "torch.float32",
+          "sha256": "d1d3286cd05275d0f034ad47e4e526ea1c7981293b8c02eaeab512d478ef3b47"
+        },
+        "low": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "93105f97e87e0013c25cdaa19e9e93e88f3d4308de24ce4a2560d6677a8fabde"
+        },
+        "high": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "f5ceea97776f07de780d2636cb53e515238eda7a894580e1263e4462bf96218b"
+        },
+        "start_target": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+        },
+        "targets": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+        },
+        "previous_actions": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "arm_nominal_reference": {
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "torch.float32",
+          "sha256": "b3efc36b473930ca176fa5a7d5a835a3ca898082e6e0db173f16636561a03dd7"
+        },
+        "leg_residual_command": {
+          "shape": [
+            1,
+            12
+          ],
+          "dtype": "torch.float32",
+          "sha256": "17b0761f87b081d5cf10757ccc89f12be355c70e2e29df288b65b30710dcbcd1"
+        },
+        "scale": {
+          "shape": [
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "3a3348ee51fbc3879037ff08885a8c01b0c2994ae86ef755376ad263748c1913"
+        },
+        "slew": {
+          "shape": [
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "e80c7ed22023db18ebdeb59872718905faf807fa232182152b315eb983085b47"
+        },
+        "contact_clear_remaining": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "contacts_disabled": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "prefix_clock": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "safety_active": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "clock": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "support_time": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "support_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "table_hand_duration": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "torch.float32",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "table_hand_seen": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "torch.bool",
+          "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+        },
+        "adaptive_support_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "release_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "unsafe_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "stand_time": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "peak_human": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "peak_bottle_human": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "human_impulse": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "bottle_human_impulse": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "fall_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "difficulty": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+        },
+        "target_palm": {
+          "shape": [
+            1,
+            2,
+            3
+          ],
+          "dtype": "torch.float32",
+          "sha256": "bcbfd79352c44e08c46b5b33d94cef6ac08595e7cf32f8154042296dfb6b8a0e"
+        },
+        "target_quat": {
+          "shape": [
+            1,
+            2,
+            4
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2d63e3dddfc245423366b941991cc8bde976d530fce9db9ad25d0d799ec4fc77"
+        },
+        "peak_support": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "torch.float32",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "last_floor_values": {
+          "shape": [
+            1,
+            3
+          ],
+          "dtype": "torch.float32",
+          "sha256": "79a48569b1efb0d9bf9bacd0c802a2d672630bdb412759ea5d35e15042b7116f"
+        },
+        "schedule": {
+          "shape": [
+            918,
+            3
+          ],
+          "dtype": "torch.float32",
+          "sha256": "06653de5b4e9622d87b10f9387daf3e1b2d11516b39477f5d90fb48a74a3318e"
+        },
+        "success": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "failure": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_height_command": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68"
+        },
+        "recovery_stage": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "recovery_stable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_clear_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_bimanual_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_support_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_bimanual_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_angular_unstable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_brace_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_rest_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_rest_arm_reference": {
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "torch.float32",
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+        },
+        "candidate_valid": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "robot.root_state_w": {
+          "shape": [
+            1,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "208c1f4fbcacdaf36e29e68ecdf34120128bae65c4191c24bcad2eb3cce79227"
+        },
+        "robot.joint_pos": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "3d77bdb788ab82150d0b504dd90c505dc39ce4cb0fafef9c4d4010357ca34e93"
+        },
+        "robot.joint_vel": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "21e3636ae63a19531fbccbe6a53feeb897a2043e892df380d1eb54794172a317"
+        },
+        "robot.joint_pos_target": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+        },
+        "robot.joint_vel_target": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "robot.joint_effort_target": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "chair.root_state_w": {
+          "shape": [
+            1,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "e15d66f79398bdb01f0bef7b89866144f015e27fb12fbf7d1b3679606d07c3d7"
+        },
+        "chair.joint_pos": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "8e31d1285adde746444b51802eb8c2ea8b6e23859e3ecac4920feaaa1e32add9"
+        },
+        "chair.joint_vel": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "b4dd9008b3c206ba0330e48ddb3eddec53663f7d937cf8492c61711c6ed4f37b"
+        },
+        "chair.joint_pos_target": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+        },
+        "chair.joint_vel_target": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+        },
+        "chair.joint_effort_target": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+        },
+        "human.object_state_w": {
+          "shape": [
+            1,
+            16,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "cd9aa25ec0d29298616a115f308cb35f3e69fdacd4369ea881f85c6aef63d618"
+        },
+        "left.root_state_w": {
+          "shape": [
+            1,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "9c34ae3473bd6a3fc2f465a40263e16e03185f79921f73e9ebee3c294e328111"
+        },
+        "right.root_state_w": {
+          "shape": [
+            1,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ad9ef24d20da543337775080ceafbbd9c7261fe1088666955b00b841bd358b35"
+        },
+        "stand_hold.active": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "stand_hold.stable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "stand_hold.heading": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "stand_hold.yaw_command": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "settled_balance.active": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "settled_balance.elapsed": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "settled_balance.entry_residual": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "settled_balance.held_arm_targets": {
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "torch.float32",
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+        },
+        "recovery_controller.stage": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "recovery_controller.stable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_controller.clear_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_controller.bimanual_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_controller.support_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_controller.bimanual_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_controller.angular_unstable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_controller.foot_unstable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "arm_rest.seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "arm_rest.reference": {
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "torch.float32",
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+        }
+      },
+      "buffers_after": {
+        "episode_length_buf": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "reset_terminated": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "reset_time_outs": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "reset_buf": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "actions": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "leg_ids": {
+          "shape": [
+            12
+          ],
+          "dtype": "torch.int64",
+          "sha256": "b484eab2fc78ddfe6000426203537a1ed15996fab61eb39692587418d745655b"
+        },
+        "nohand_ids": {
+          "shape": [
+            29
+          ],
+          "dtype": "torch.int64",
+          "sha256": "e42d489f38967946c76d4b6b973c8e39a27e76d27de5c2965da378848c97d587"
+        },
+        "hand_ids": {
+          "shape": [
+            14
+          ],
+          "dtype": "torch.int64",
+          "sha256": "42b7507b0812d71f8eee2d3e86b13eafa142555157c5637c2a5f64c3f345b68c"
+        },
+        "teacher_raw": {
+          "shape": [
+            1,
+            12
+          ],
+          "dtype": "torch.float32",
+          "sha256": "9942f3011decf0eb562576fdb563b3bddb462217043c1469d5602c3014037e9c"
+        },
+        "teacher_scale": {
+          "shape": [
+            12
+          ],
+          "dtype": "torch.float32",
+          "sha256": "d1d3286cd05275d0f034ad47e4e526ea1c7981293b8c02eaeab512d478ef3b47"
+        },
+        "low": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "93105f97e87e0013c25cdaa19e9e93e88f3d4308de24ce4a2560d6677a8fabde"
+        },
+        "high": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "f5ceea97776f07de780d2636cb53e515238eda7a894580e1263e4462bf96218b"
+        },
+        "start_target": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+        },
+        "targets": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+        },
+        "previous_actions": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "arm_nominal_reference": {
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "torch.float32",
+          "sha256": "b3efc36b473930ca176fa5a7d5a835a3ca898082e6e0db173f16636561a03dd7"
+        },
+        "leg_residual_command": {
+          "shape": [
+            1,
+            12
+          ],
+          "dtype": "torch.float32",
+          "sha256": "17b0761f87b081d5cf10757ccc89f12be355c70e2e29df288b65b30710dcbcd1"
+        },
+        "scale": {
+          "shape": [
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "3a3348ee51fbc3879037ff08885a8c01b0c2994ae86ef755376ad263748c1913"
+        },
+        "slew": {
+          "shape": [
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "e80c7ed22023db18ebdeb59872718905faf807fa232182152b315eb983085b47"
+        },
+        "contact_clear_remaining": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "contacts_disabled": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "prefix_clock": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "safety_active": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a"
+        },
+        "clock": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "support_time": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "support_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "table_hand_duration": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "torch.float32",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "table_hand_seen": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "torch.bool",
+          "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+        },
+        "adaptive_support_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "release_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "unsafe_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "stand_time": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "peak_human": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "peak_bottle_human": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "human_impulse": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "bottle_human_impulse": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "fall_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "difficulty": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "e00e5eb9444182f352323374ef4e08ebcb784725fdd4fd612d7730540b3e0c8c"
+        },
+        "target_palm": {
+          "shape": [
+            1,
+            2,
+            3
+          ],
+          "dtype": "torch.float32",
+          "sha256": "bcbfd79352c44e08c46b5b33d94cef6ac08595e7cf32f8154042296dfb6b8a0e"
+        },
+        "target_quat": {
+          "shape": [
+            1,
+            2,
+            4
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2d63e3dddfc245423366b941991cc8bde976d530fce9db9ad25d0d799ec4fc77"
+        },
+        "peak_support": {
+          "shape": [
+            1,
+            2
+          ],
+          "dtype": "torch.float32",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "last_floor_values": {
+          "shape": [
+            1,
+            3
+          ],
+          "dtype": "torch.float32",
+          "sha256": "79a48569b1efb0d9bf9bacd0c802a2d672630bdb412759ea5d35e15042b7116f"
+        },
+        "schedule": {
+          "shape": [
+            918,
+            3
+          ],
+          "dtype": "torch.float32",
+          "sha256": "06653de5b4e9622d87b10f9387daf3e1b2d11516b39477f5d90fb48a74a3318e"
+        },
+        "success": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "failure": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_height_command": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68"
+        },
+        "recovery_stage": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "recovery_stable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_clear_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_bimanual_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_support_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_bimanual_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_angular_unstable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_brace_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_rest_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_rest_arm_reference": {
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "torch.float32",
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+        },
+        "candidate_valid": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "robot.root_state_w": {
+          "shape": [
+            1,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "208c1f4fbcacdaf36e29e68ecdf34120128bae65c4191c24bcad2eb3cce79227"
+        },
+        "robot.joint_pos": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "3d77bdb788ab82150d0b504dd90c505dc39ce4cb0fafef9c4d4010357ca34e93"
+        },
+        "robot.joint_vel": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "21e3636ae63a19531fbccbe6a53feeb897a2043e892df380d1eb54794172a317"
+        },
+        "robot.joint_pos_target": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "34fc220ca59ddbcba727be8c6351115f28a70d90ff44b868d3a0a99c0fb7f18a"
+        },
+        "robot.joint_vel_target": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "robot.joint_effort_target": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "chair.root_state_w": {
+          "shape": [
+            1,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "e15d66f79398bdb01f0bef7b89866144f015e27fb12fbf7d1b3679606d07c3d7"
+        },
+        "chair.joint_pos": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "8e31d1285adde746444b51802eb8c2ea8b6e23859e3ecac4920feaaa1e32add9"
+        },
+        "chair.joint_vel": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "b4dd9008b3c206ba0330e48ddb3eddec53663f7d937cf8492c61711c6ed4f37b"
+        },
+        "chair.joint_pos_target": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+        },
+        "chair.joint_vel_target": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+        },
+        "chair.joint_effort_target": {
+          "shape": [
+            1,
+            10
+          ],
+          "dtype": "torch.float32",
+          "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb"
+        },
+        "human.object_state_w": {
+          "shape": [
+            1,
+            16,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "cd9aa25ec0d29298616a115f308cb35f3e69fdacd4369ea881f85c6aef63d618"
+        },
+        "left.root_state_w": {
+          "shape": [
+            1,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "9c34ae3473bd6a3fc2f465a40263e16e03185f79921f73e9ebee3c294e328111"
+        },
+        "right.root_state_w": {
+          "shape": [
+            1,
+            13
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ad9ef24d20da543337775080ceafbbd9c7261fe1088666955b00b841bd358b35"
+        },
+        "stand_hold.active": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "stand_hold.stable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "stand_hold.heading": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "stand_hold.yaw_command": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "settled_balance.active": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "settled_balance.elapsed": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "settled_balance.entry_residual": {
+          "shape": [
+            1,
+            43
+          ],
+          "dtype": "torch.float32",
+          "sha256": "58f218aeb259309eeb545345a8f5c715987967b0ec724806d448394da578d0b0"
+        },
+        "settled_balance.held_arm_targets": {
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "torch.float32",
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+        },
+        "recovery_controller.stage": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.int64",
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "recovery_controller.stable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_controller.clear_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_controller.bimanual_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_controller.support_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_controller.bimanual_seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "recovery_controller.angular_unstable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "recovery_controller.foot_unstable_s": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.float32",
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        "arm_rest.seen": {
+          "shape": [
+            1
+          ],
+          "dtype": "torch.bool",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+        },
+        "arm_rest.reference": {
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "torch.float32",
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb"
+        }
+      },
+      "physics_signature_equal": true,
+      "physical_and_control_buffers_equal": true,
+      "physics_steps_added": 0,
+      "body_state_writes": 0,
+      "collision_materials_or_geometry_edits": 0,
+      "render_settings": {
+        "/rtx-transient/resourcemanager/enableTextureStreaming": true,
+        "/rtx-transient/resourcemanager/texturestreaming/memoryBudget": 0.25,
+        "/rtx-transient/resourcemanager/maxMipCount": 13,
+        "/rtx/translucency/enabled": true,
+        "/rtx/reflections/enabled": true,
+        "/rtx/indirectDiffuse/enabled": true,
+        "/rtx/ambientOcclusion/enabled": true,
+        "/rtx-transient/dlssg/enabled": false
+      },
+      "camera_eye": [
+        1.5,
+        1.95,
+        2.35
+      ],
+      "camera_look": [
+        1.8,
+        -0.05,
+        0.58
+      ],
+      "water_reflection_and_existing_contact_droplets_retained": true
+    }
+  },
+  "wall_s": 22.561943292617798
+}

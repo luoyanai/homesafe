@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "no_Kit": true,
+  "only_new_runtime_override": "recovery_time_limit_s=24",
+  "prior20s_control_observation_formula_unchanged_by_time_limit": true,
+  "time_limit_source_references": [
+    {
+      "file": "env.py",
+      "line": 79,
+      "text": "recovery_time_limit_s=20."
+    },
+    {
+      "file": "env.py",
+      "line": 90,
+      "text": "if cfg.recovery_feedback:cfg.episode_length_s=cfg.recovery_time_limit_s"
+    },
+    {
+      "file": "env.py",
+      "line": 594,
+      "text": "limit=self.cfg.recovery_time_limit_s if self.cfg.recovery_feedback else 12."
+    }
+  ],
+  "time_limit_effect": "cfg episode_length_s constructor + _get_dones timeout only; control/observation do not read this field",
+  "full_observation_steps": 1198,
+  "qualified_does_not_claim_original20s": true
+}
